@@ -16,6 +16,7 @@ Common function basically is a composite operator which consists of some existin
 MAJOR CHANGES:
 1.	Adding one field into GraphProto to carry customized functions a graph refers to.
 https://github.com/linkerzhang/onnx/blob/kezhan/add_function/onnx/onnx.in.proto#L259
+Note that this field is used to incorporate the definitions of user-defined functions into the model. Definitions of ONNX standard functions should not be included in the model.
 2.	Adding one field into AttributeProto to represent an AttributeProto reference.
 https://github.com/linkerzhang/onnx/blob/kezhan/add_function/onnx/onnx.in.proto#L105
 3.	Function related protobuf design.
