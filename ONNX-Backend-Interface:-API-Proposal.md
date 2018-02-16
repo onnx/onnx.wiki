@@ -4,21 +4,23 @@
 
 Leading hardware and systems vendors offer highly optimized software to run neural network graphs. These software can deliver order-of-magnitude speedups compared to generic implementations, but their integration with deep learning frameworks and applications is complicated by large variety in vendor-specific interfaces, and subtle incompatibilities with the software stack of high-level applications.
 
-The problem of offline conversion of neural network models between different high-level frameworks and vendor-specific libraries is successfully solved by the ONNX format. In this proposal, we analyze how ONNX ecosystem could be enriched to enable runtime discovery and selection of high-performance graph execution backends, and online conversion of ONNX graph to internal representations of these implementations.
+So far, ONNX format targets the problem of offline conversion of neural network models between different high-level frameworks and vendor-specific libraries through offline translation. In this proposal, we analyze how ONNX ecosystem could be enriched to enable runtime discovery and selection of high-performance graph execution backends, and online conversion of ONNX graph to internal representations of these implementations.
 
 ## Ultimate Goal
 
-We should reach consensus on a library API to discover optimized backends and offload ONNX graphs to these high-performance hardware and software implementation. The API should enable wide interoperability between high-level deep learning frameworks, software implementations of optimized graph runtimes, and existing and upcoming neural network acceleration hardware.
+We should strive for consensus on a library API to interface with optimized backends and offload parts of ONNX graphs to these high-performance hardware and software implementation. The API should enable wide interoperability between high-level deep learning frameworks, software implementations of optimized graph runtimes, and existing and upcoming neural network acceleration hardware.
+
+Such API can be used for on-the-fly decision making of which optimized backends should be used on particular device. Standardizing the interface can make it easier to integrate new optimized backends in the future. In the future, such API can be also extended to provide performance information back and thus feed performance-guided backend selection.
 
 ## Proposed Interface
 
 We propose a small C-based API, which includes the following functionality:
 
-* Enumerate, query, initialize, and deinitialize high-performance backends
+* Provde metadata about, initialize, and deinitialize high-performance backends
 * Query if a backend supports an ONNX graph (which can consist of the only operator)
-* Convert an ONNX graph to the internal representation of a backend
-* Specify locations and metadata about graph inputs and outputs
-* Run an ONNX graph, converted to internal representation
+* Convert an ONNX graph to the internal representation of a backend and provide a handle
+* Specify memory locations and metadata about graph inputs and outputs
+* Run an ONNX graph, converted to internal representation via a handle
 * Release the backend-specific internal representation of a graph
 
 ## Conclusion
