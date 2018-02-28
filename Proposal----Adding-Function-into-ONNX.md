@@ -1,6 +1,5 @@
 Motivation: 
-1.	To stabilize core primitive OP set quickly in ONNX, otherwise it’s harder and harder for vendors to follow ONNX, especially for hardware vendors.
-For example, FC operator, instead of declaring it as a new operator, it should be declared as a common function consists of common ops (matmul and add). Convolution with bias can also be implemented as Conv(x) + b.
+1. To make it easier for hardware vendors to follow ONNX, we want to make it possible to define operators in terms of more primitive operators, reducing the number of kernels which must be directly implemented.  For example, FC should be declared to be a composition MatMul and Add; Convolution with bias should be declared as `Conv(x) + b`.
 2.	To provide a mechanism of doing graph optimization, say, kernel fusion (merge a subgraph into one node with generated efficient kernel codes).
 This will in turn help HW acceleration, since common-patterns of kernel fusion may be pre-defined as common functions in ONNX and no sub-graph (function) finding needed for kernel fusion anymore.
 3.	To do custom OP for experimentation.
