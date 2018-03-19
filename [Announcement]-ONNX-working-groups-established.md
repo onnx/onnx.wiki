@@ -12,7 +12,7 @@ The goal of the working group is to enable dynamic control structures including 
 
 ***Test and Compliance***
 Leader: Lu Fang lufang@fb.com
-The goal of the group is to ensure models using the .onnx format, meet and comply with the ONNX specification. The Test and Compliance working group will create tools, tests and apis to provide interoperability across the ecosystem.
+The Test and Compliance working group will create tools, tests and apis to provide interoperability across the ONNX ecosystem. The goal of the group is to ensure models using the .onnx format, meet and comply with the ONNX specification and that testing is in place for supported backend frameworks.
 
 ***Training***
 Leader: Sukwon Kim sukwokim@amazon.com
