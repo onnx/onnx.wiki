@@ -5,7 +5,7 @@ We are excited to announce the formation of community working groups.  Working g
 ***Quantization***
 Leader: Ke Zhang kezhan@microsoft.com
 The goal of the group is to enhance ONNX to support quantized data types and operators on a variety of runtimes and hardware devices.
-Feel free to join gitter room for more discussion if you're interested in this group. https://gitter.im/onnx/quantization?utm_source=share-link&utm_medium=link&utm_campaign=share-link
+Feel free to join [Quantization Gitter Room](https://gitter.im/onnx/quantization?utm_source=share-link&utm_medium=link&utm_campaign=share-link) for more discussion if you're interested in this group. 
 
 ***RNNs and Control Flow***
 Leader: James Reed jamesreed@fb.com
