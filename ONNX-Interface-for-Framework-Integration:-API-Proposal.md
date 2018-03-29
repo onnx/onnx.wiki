@@ -1,4 +1,4 @@
-# ONNX Backend Interface: API Proposal
+# ONNX Interface for Framework Integration (ONNXIFI): API Proposal
 
 ## Background
 
