@@ -37,9 +37,7 @@ We propose a small C-based API, which includes the following functionality:
 * Run an ONNX graph, converted to vendor-specific representation (`onnxRunGraph`)
 * Release the vendor-specific representation of a graph and associated resources (`onnxReleaseGraph`)
 
-## Using ONNX Interface for Framework Integration
-
-### General Use Pattern for Deep Learning Frameworks
+## General Use Pattern for Deep Learning Frameworks
 
 1. The user (deep learning framework) iterates operators in a model graph one-by-one, convert them to ONNX, and calls `onnxGetBackendCompatibility` to check which of the operators can be offloaded to the backend.
 2. The user constructs connected subgraphs of operators that can be offloaded to the backend.
