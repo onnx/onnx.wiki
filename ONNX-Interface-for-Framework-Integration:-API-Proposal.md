@@ -1,4 +1,4 @@
-# ONNX Interface for Framework Integration (ONNXIFI): API Proposal
+# ONNX Interface for Framework Integration: API Proposal
 
 ## Background
 
@@ -36,3 +36,22 @@ We propose a small C-based API, which includes the following functionality:
 * Specify memory locations and metadata about graph inputs and outputs (`onnxSetGraphIO`)
 * Run an ONNX graph, converted to vendor-specific representation (`onnxRunGraph`)
 * Release the vendor-specific representation of a graph and associated resources (`onnxReleaseGraph`)
+
+## Using ONNX Interface for Framework Integration
+
+### General Use Pattern for Deep Learning Frameworks
+
+1. The user (deep learning framework) iterates operators in a model graph one-by-one, convert them to ONNX, and calls `onnxGetBackendCompatibility` to check which of the operators can be offloaded to the backend.
+2. The user constructs connected subgraphs of operators that can be offloaded to the backend.
+3. (Optional) For each subgraph, the user estimates if it is beneficial to offload it to the optimized backend:
+
+    a. The user queries the backend about it high-level performance characteristics using `ONNX_BACKEND_MACS_*` and `ONNX_BACKEND_MEMORY_BANDWIDTH` information queries. These data let the user build a simple roofline model of backend performance.
+
+    b. For every subgraph the user estimates time to do inference using the roofline model.
+
+    c. The user additionally estimates time to transfer subgraph inputs to the backend using `ONNX_BACKEND_CPU_MEMORY_READ_BANDWIDTH` information query and to transfer subgraph outputs from the backend using `ONNX_BACKEND_CPU_MEMORY_WRITE_BANDWIDTH`. 
+
+    d. If predicted time to transfer inputs to the backend, do inference, and transfer outputs from the backend exceeds predicted time to do the inference on default engine (e.g. CPU), the user falls back to a different ONNX backend, or to the default engine.
+
+
+4. The user initialized the backend, and offloads the subgraph execution to the ONNX backend by calling `onnxInitGraph`, `onnxSetGraphIO` and `onnxRunGraph`
