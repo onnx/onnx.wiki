@@ -21,6 +21,7 @@ The standardized API should reduce friction in deploying neural network models f
 - Neural network graphs are passed as serialized ONNX ModelProto messages. To avoid serialization overhead, weights can be passed as raw memory blobs.
 - Input and output tensors are allocated by the caller and use NCHW layout.
 - Intermediate tensors are allocated by the vendor implementation, and can use any layout.
+- Backends (software implementations and hardware accelerators) are discovered, selected, and initialized on-demand in run-time. Multiple backends can be used in the same application simultaneously.
 - There is no minimal set of ONNX operators to implement. The implementer and the user (a deep learning framework) of the API decide which operators can and will be offloaded in runtime.
 - The proposal includes the minimal functionality to let deep learning frameworks and vendor libraries work together. Several extension mechanisms can be used for more efficient vendor- or platform-specific functionality.
 
