@@ -93,3 +93,12 @@ typedef MyGraph* onnxGraph;
 ```
 
 Magic is an arbitrary 32-bit integer unique for a library implementing the API. It should be used to verify that the backend object passed to `onnxInitGraph` was created by `onnxInitBackend` in the same library. Magic for a graph object should be different from magic of a backend object of the same library.
+
+### onnxGetNumBackends
+
+Implementation of `onnxGetNumBackends` would count the number of hardware devices in the system with required characteristics, e.g.:
+- A CPU implementation would return `1`.
+- A CUDA-based implementation would call `cudaGetDeviceCount` to get the number of CUDA-enabled devices, then 
+ call `cudaGetDeviceProperties` for each device, and count the number of CUDA devices which have the minimum required functionality, such as compute capability.
+- An OpenCL-based implementation for a mobile GPU would try to load OpenCL library, call `clGetPlatformIDs` and `clGetPlatformInfo` to find a supported platform, then call `clGetDeviceIDs` and `clGetDeviceInfo` to find a supported GPU device, and return 1 if such device is found and 0 otherwise.
+- An implementation for hardware neural network accelerators would call vendor-specific driver API to get the number of accelerator devices installed in the system.
