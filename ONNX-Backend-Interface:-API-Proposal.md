@@ -16,7 +16,7 @@ Such API can be used for on-the-fly decision making of which optimized backends 
 
 We propose a small C-based API, which includes the following functionality:
 
-* Provde metadata about, initialize, and deinitialize high-performance backends
+* Provide metadata about, initialize, and deinitialize high-performance backends
 * Query if a backend supports an ONNX graph (which can consist of the only operator)
 * Convert an ONNX graph to the internal representation of a backend and provide a handle
 * Specify memory locations and metadata about graph inputs and outputs
