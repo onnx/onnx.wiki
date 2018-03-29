@@ -107,6 +107,8 @@ We recommend that library initialization is triggered on the first call to `onnx
 
 ### onnxGetNumBackends
 
+Implementation would [initialize the library](#library-initialization), if it wasn't initialized already, and return the number `n` of available backends.
 
 ### onnxGetBackendInfo
 
+Implementation would [initialize the library](#library-initialization), if it wasn't initialized already, and query information about the backend using vendor- or platform-specific API (e.g. `cudaGetDeviceProperties`, `clGetDeviceInfo`, CPUID instruction). Implementation can cache this information when it is first queried or during initialization, and return the cached value.
