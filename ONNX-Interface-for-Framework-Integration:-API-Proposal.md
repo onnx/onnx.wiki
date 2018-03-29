@@ -94,11 +94,19 @@ typedef MyGraph* onnxGraph;
 
 Magic is an arbitrary 32-bit integer unique for a library implementing the API. It should be used to verify that the backend object passed to `onnxInitGraph` was created by `onnxInitBackend` in the same library. Magic for a graph object should be different from magic of a backend object of the same library.
 
+### Library initialization
+
+During one-time library initialization, the implementation of the API would detect `n` supported devices and map them to backend indices in `0...(n-1)` range. The implementation of device discovery and checking required device characteristics is highly vendor- and platform-specific, e.g.:
+- A CPU implementation may always expose 1 device.
+- A CUDA-based implementation may call `cudaGetDeviceCount` to get the number of CUDA-enabled devices, then 
+ call `cudaGetDeviceProperties` for each device, and map CUDA devices which satisfy the minimum required functionality, such as compute capability, to backend indices.
+- An OpenCL-based implementation for a mobile GPU would try to load OpenCL library, call `clGetPlatformIDs` and `clGetPlatformInfo` to find a supported platform, then call `clGetDeviceIDs` and `clGetDeviceInfo` to find a supported GPU device, and map it to the only exposed backend if such device exists, or expose 0 devices otherwise.
+- An implementation for hardware neural network accelerators would call vendor-specific driver API to discover accelerator devices installed in the system and map them to backend indices.
+
+We recommend that library initialization is triggered on the first call to `onnxGetNumBackends`, `onnxGetBackendInfo`, or `onnxInitBackend`. Using a global static C++ object for initialization may hurt portability if library initialization involves loading other shared libraries (DLLs): on Windows `LoadLibrary` function can't be used in initializers of global static objects.
+
 ### onnxGetNumBackends
 
-Implementation of `onnxGetNumBackends` would count the number of hardware devices in the system with required characteristics, e.g.:
-- A CPU implementation would return `1`.
-- A CUDA-based implementation would call `cudaGetDeviceCount` to get the number of CUDA-enabled devices, then 
- call `cudaGetDeviceProperties` for each device, and count the number of CUDA devices which have the minimum required functionality, such as compute capability.
-- An OpenCL-based implementation for a mobile GPU would try to load OpenCL library, call `clGetPlatformIDs` and `clGetPlatformInfo` to find a supported platform, then call `clGetDeviceIDs` and `clGetDeviceInfo` to find a supported GPU device, and return 1 if such device is found and 0 otherwise.
-- An implementation for hardware neural network accelerators would call vendor-specific driver API to get the number of accelerator devices installed in the system.
+
+### onnxGetBackendInfo
+
