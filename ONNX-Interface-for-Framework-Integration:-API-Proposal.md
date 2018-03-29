@@ -53,3 +53,43 @@ We propose a small C-based API, which includes the following functionality:
 
 
 4. The user initialized the backend, and offloads the subgraph execution to the ONNX backend by calling `onnxInitGraph`, `onnxSetGraphIO` and `onnxRunGraph`
+
+## Implementation Notes
+
+### Backend object
+
+Backend is a combination of software library and hardware device. The same device (e.g. "NVIDIA Tesla P100 on CUDA index #0" accessed though different software libraries would be seen as different backends. A single software library can expose multiple backends, one per device  (e.g. each CUDA GPU in a system is exposed as a separate backend, or CPU, GPU, and DSP on a mobile chipset are exposed as three different backends).
+
+We recommend that vendors make the backend object reference-counted, and use `uint32_t magic` as the first data field of the object:
+
+```c
+struct MyBackend {
+  uint32_t magic;
+  uint64_t referenceCount;
+  ...
+};
+
+/* This line won't compile, but gives you an idea of relation between MyBackend structure and onnxBackend type. */
+typedef MyBackend* onnxBackend;
+```
+
+Magic is an arbitrary 32-bit integer unique for a library implementing the API. It should be used to verify that the backend object passed to `onnxInitGraph` was created by `onnxInitBackend` in the same library.
+
+### Graph object
+
+Graph object is a vendor-specific representation of ONNX ModelProto message. Graph is logically related to the backend used to create it, and a typical implementation of a graph object would hold a reference to its backend object.
+
+We recommend that vendors use `uint32_t magic` as the first data field of the graph object:
+
+```c
+struct MyGraph {
+  uint32_t magic;
+  struct MyBackend* backend;
+  ...
+};
+
+/* This line won't compile, but gives you an idea of relation between MyGraph structure and onnxGraph type. */
+typedef MyGraph* onnxGraph;
+```
+
+Magic is an arbitrary 32-bit integer unique for a library implementing the API. It should be used to verify that the backend object passed to `onnxInitGraph` was created by `onnxInitBackend` in the same library. Magic for a graph object should be different from magic of a backend object of the same library.
