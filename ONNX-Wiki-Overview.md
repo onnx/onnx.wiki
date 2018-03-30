@@ -1,1 +1,0 @@
-Welcome to the ONNX wiki! Here you'll find community announcements as well as docs describing how we as a community operate, make decisions and proposals for major improvements to the project. Feel free to drop a proposal into the wiki or start with a discussion on the [ONNX Gitter page](https://gitter.im/onnx/Lobby).  
