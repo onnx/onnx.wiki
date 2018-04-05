@@ -9,13 +9,9 @@ To provide a mechanism of doing graph optimization, say, kernel fusion (merge a 
 To define a library of RNN cells and allow the user to write a custom one. 
 
 MAJOR CHANGES:
-1.	Adding one field into GraphProto to carry customized functions a graph refers to.
-https://github.com/linkerzhang/onnx/blob/kezhan/add_function/onnx/onnx.in.proto#L259
-Note that this field is used to incorporate the definitions of user-defined functions into the model. Definitions of ONNX standard functions should not be included in the model.
-2.	Adding one field into AttributeProto to represent an AttributeProto reference.
-https://github.com/linkerzhang/onnx/blob/kezhan/add_function/onnx/onnx.in.proto#L105
-3.	Function related protobuf design.
-https://github.com/linkerzhang/onnx/blob/kezhan/add_function/onnx/onnx.in.proto#L500
+1.	FunctionProto added to represent a function.
+2.	FunctionSetProto added to represent a function set.
+3.	AttributeProto updated to support function attribute type and allow attribute reference.
+4.      ModelProto updated to contain customized function set.
 
-OPEN QUESTIONS:
-1.	
+Prototype details at https://github.com/linkerzhang/onnx/blob/kezhan/add_function_private/onnx/onnx.in.proto
