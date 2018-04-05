@@ -1,8 +1,9 @@
-Reduce number of primitive operators in ONNX 
+Motivation:
+1.  Reduce number of primitive operators in ONNX 
 To make it easier for hardware vendors to follow ONNX, we want to make it possible to define composite operators in terms of more primitive operators, reducing the number of kernels which must be directly implemented. For example, FC should be declared to be a composition MatMul and Add. 
-Expose customize function capability for graph optimization. 
+2. Expose customize function capability for graph optimization. 
 To provide a mechanism of doing graph optimization, say, kernel fusion (merge a subgraph into one node with generated efficient kernel codes). This will in turn help HW acceleration, since common-patterns of kernel fusion may be pre-defined as common functions in ONNX and no sub-graph (function) finding needed for kernel fusion anymore. For example, subgraph having "Add", "Sigmoid", "Tanh", "Mul" nodes could be merged into one fusion node with generated cuda kernel containing "+", "sigmoidf", "tanhf", "*". 
-Provide a flexible RNN implementation. 
+3. Provide a flexible RNN implementation. 
 To define a library of RNN cells and allow the user to write a custom one. 
 
 MAJOR CHANGES:
