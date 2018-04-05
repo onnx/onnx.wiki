@@ -12,6 +12,6 @@ MAJOR CHANGES:
 1.	FunctionProto added to represent a function.
 2.	FunctionSetProto added to represent a function set.
 3.	AttributeProto updated to support function attribute type and allow attribute reference.
-4.      ModelProto updated to contain customized function set.
+4.	ModelProto updated to contain customized function set.
 
 Prototype details at https://github.com/linkerzhang/onnx/blob/kezhan/add_function_private/onnx/onnx.in.proto
