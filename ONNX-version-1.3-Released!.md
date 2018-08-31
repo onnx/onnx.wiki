@@ -11,7 +11,8 @@ How do I get the latest ONNX?
 
 You can simply pip upgrade using the following command or of course build from source from the latest on Github (https://github.com/onnx/onnx)(our source of the truth):
 
-'''pip install onnx --upgrade'''
+```pip install onnx --upgrade
+```
 
 Quick update on what's happened since our last release:
 
