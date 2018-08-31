@@ -1,6 +1,6 @@
 We are excited to announce the v1.3 release of ONNX is now available! For those who aren't aware of or know about the ONNX, you can learn more about the project, who is involved and what tools are available at the onnx.ai (http://onnx.ai/) site. 
 
-Huge shout out to @bddppq for owning this release and @raymondxyang for solving all of the nasty segfault issues!! 
+Huge shout out to Junjie(@bddppq) for owning this release and Raymond (@raymondxyang) for solving all of the nasty segfault issues!! 
 
 TL;DR
 
