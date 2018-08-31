@@ -13,7 +13,7 @@ You can simply pip upgrade using the following command or of course build from s
 
 ```pip install onnx --upgrade```
 
-Quick update on what's happened since our last release:
+Quick update on what's happened in the community since our last release:
 
 July 23, 2018 -* ONNX Model Zoo: Developing a face recognition application with ONNX models*
 Today, Amazon Web Services (AWS), Facebook and Microsoft are pleased to announce that the Open Neural Network Exchange (ONNX) Model Zoo (https://github.com/onnx/models) is publicly available. ONNX (https://onnx.ai/) is an open standard format for deep learning models that enables interoperability between deep learning frameworks such as Apache MXNet, Caffe2, Microsoft Cognitive Toolkit, and PyTorch. ONNX Model Zoo enables developers to easily and quickly get started with deep learning using any framework supporting ONNX. READ MORE (https://medium.com/apache-mxnet/onnx-model-zoo-developing-a-face-recognition-application-with-onnx-models-64eeeddb9c7a)
