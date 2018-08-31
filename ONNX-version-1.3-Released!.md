@@ -4,7 +4,7 @@ Huge shout out to @bddppq for owning this release and @raymondxyang for solving 
 
 TL;DR
 
-* This release added several big features including ONNXIFI 1.0 (a C-Backend for accelerators), an updated Operator set (v8), experimental support for Functions (composable operators), enhanced shape inference, additional optimization passes, added backend tests and a new Opset converter to help users convert models across different Operator sets like a time machine! (Shout out to Akshay and Lu!)
+* This release added several big features including ONNXIFI 1.0 (a C-Backend for accelerators), an updated Operator set (v8), experimental support for Functions (composable operators), enhanced shape inference, additional optimization passes, added backend tests and a new Opset converter to help users convert models across different Operator sets like a time machine! (Shout out to Akshay(@Ac2zoom) and Lu (@HouseRoad)!)
 * All told this release included *147* merged pull requests (with the most prominent ones called out in the details below)  
 
 How do I get the latest ONNX?
