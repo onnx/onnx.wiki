@@ -13,31 +13,6 @@ You can simply pip upgrade using the following command or of course build from s
 
 ```pip install onnx --upgrade```
 
-Quick update on what's happened in the community since our last release:
-
-July 23, 2018 -* ONNX Model Zoo: Developing a face recognition application with ONNX models*
-Today, Amazon Web Services (AWS), Facebook and Microsoft are pleased to announce that the Open Neural Network Exchange (ONNX) Model Zoo (https://github.com/onnx/models) is publicly available. ONNX (https://onnx.ai/) is an open standard format for deep learning models that enables interoperability between deep learning frameworks such as Apache MXNet, Caffe2, Microsoft Cognitive Toolkit, and PyTorch. ONNX Model Zoo enables developers to easily and quickly get started with deep learning using any framework supporting ONNX. READ MORE (https://medium.com/apache-mxnet/onnx-model-zoo-developing-a-face-recognition-application-with-onnx-models-64eeeddb9c7a)
-
-July 12, 2018 - *Vespa introduces ONNX support*
-ONNX (Open Neural Network Exchange) is an open format for the sharing of neural network and other machine learned models between various machine learning and deep learning frameworks. As the open big data serving engine, Vespa aims to make it simple to evaluate machine learned models at serving time at scale. READ MORE (http://blog.vespa.ai/post/175233055656/introducing-onnx-support)
-
-July 9, 2018 - *Announcing ML.NET 0.3 with support for ONNX*
-Two months ago, at //Build 2018 (https://blogs.msdn.microsoft.com/dotnet/2018/05/07/introducing-ml-net-cross-platform-proven-and-open-source-machine-learning-framework/), Microsoft released ML.NET 0.1, a cross-platform, open source machine learning framework for .NET developers. Today they are happy to announce the latest version: ML.NET 0.3. This release supports exporting models to the ONNX format, enables creating new types of models with Factorization Machines, LightGBM, Ensembles, and LightLDA, and addressing a variety of issues and feedback received from the community. READ MORE (https://blogs.msdn.microsoft.com/dotnet/2018/07/09/announcing-ml-net-0-3/)
-
-July 3, 2018 - *MathWorks joins the Open Neural Network Exchange*
-AI/ML researchers and developers can now export a trained MathWorks Neural Network Toolbox deep learning network to the ONNX (Open Neural Network Exchange) model format. They can then import the ONNX model to other deep learning frameworks that support ONNX model import. READ MORE (https://www.mathworks.com/matlabcentral/fileexchange/67296-neural-network-toolbox-converter-for-onnx-model-format)
-
-June 7, 2018 - *BITMAIN partners with Skymizer on an open source compiler for ONNX to speed up AI development*
-BITMAIN and Skymizer today announced their cooperation for ONNC, an open source compiler aiming to connect ONNX to all AI ASICs. Sophon, BITMAIN’s AI ASIC solution, would be the first hardware platform for ONNC development. It would greatly benefit the broad ONNX audience to utilize Sophon for their deep learning inference work. READ MORE (https://sophon.ai/post/19.html)
-
-June 6, 2018 -* Python type annotations for ONNX now supported*
-At Facebook, we work with community best practices to ensure high code quality, readability and reliability. In line with this, we just added type annotations to our python code to help ONNX developers more easily contribute to the project.
-These type annotations are used by mypy within the ONNX CI systems to ensure a continuously high code quality standard. We also have type annotations for our APIs, which means your tools built on top of the ONNX APIs can use static analysis tools like mypy to ensure they are using the APIs correctly. READ MORE (https://github.com/onnx/onnx/wiki/Type-annotations-for-ONNX)
-
-June 5, 2018 - *HPE to join the Open Neural Network Exchange*
-Hewlett Packard Enterprise is joining ONNX to work alongside industry leaders in pushing open AI standards. They will be joining Microsoft, Facebook, and Amazon, the founders of ONNX, and ONNX partners like AMD, NVIDIA, IBM and other industry leaders to push open artificial intelligence (AI) standards forward in the coming years. READ MORE (https://news.hpe.com/hpe-to-join-the-open-neural-network-exchange/)
-
-
 Most prominent PRs for those who want the deets:
 
 * *ONNXIFI*
