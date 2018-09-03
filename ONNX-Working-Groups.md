@@ -8,23 +8,21 @@ If there is a topic you'd like to explore in a working group, let us know in the
 
 ## Active working groups
 
-| Working Group      | Objectives    | Coordinator | Gitter Room |
-| ------------------ | ------------- | ------------| ----------- |
-| Quantization       | Enhance ONNX to support quantized data types and operators on a variety of runtimes and hardware devices | [Ke Zhang](mailto:kezhan@microsoft.com) ([@linkerzhang](https://github.com/linkerzhang)) | https://gitter.im/onnx/quantization |
-| Testing/Compliance | Create tools, tests and APIs to provide interoperability across the ONNX ecosystem by ensuring models using the .onnx format comply with the ONNX specification and that compliance tooling is in place for supported backend frameworks. | [Lu Fang](mailto:lufang@fb.com) ([@houseroad](https://github.com/houseroad)) | https://gitter.im/onnx/test_compliance |
-| Data Pipelines     | Models rarely operate on data as it exists in the wild. Data engineers and scientists spend significant effort on the pre- and post-processing of the data that goes in and comes out of the training algorithm, and we want to enable ONNX for capturing the outcome of that effort as part of the deployable model asset. | [Niklas Gustafsson](mailto:Niklas.Gustafsson@microsoft.com) ([@NiklasGustafsson](https://github.com/NiklasGustafsson)) | https://gitter.im/onnx/pipelines |
-| Edge/Mobile/IoT    | Enable deployment of ONNX models to edge platforms by identifying the ONNX operators that must be supported by mobile and IoT runtimes, defining tool chain requirements, and contributing to ONNX compatibility tests |    [Vin Sharma](mailto:vinarm@amazon.com) ([@ciphr](https://github.com/ciphr)) | https://gitter.im/onnx/edge |
+| Working Group      | Objectives    | Coordinator |
+| ------------------ | ------------- | ----------- |
+| [Quantization](https://gitter.im/onnx/quantization) | Enhance ONNX to support quantized data types and operators on a variety of runtimes and hardware devices | [Ke Zhang](mailto:kezhan@microsoft.com) ([@linkerzhang](https://github.com/linkerzhang)) |
+| [Testing/Compliance](https://gitter.im/onnx/test_compliance) | Create tools, tests and APIs to provide interoperability across the ONNX ecosystem by ensuring models using the .onnx format comply with the ONNX specification and that compliance tooling is in place for supported backend frameworks. | [Lu Fang](mailto:lufang@fb.com) ([@houseroad](https://github.com/houseroad)) |
+| [Data Pipelines](https://gitter.im/onnx/pipelines) | Models rarely operate on data as it exists in the wild. Data engineers and scientists spend significant effort on the pre- and post-processing of the data that goes in and comes out of the training algorithm, and we want to enable ONNX for capturing the outcome of that effort as part of the deployable model asset. | [Niklas Gustafsson](mailto:Niklas.Gustafsson@microsoft.com) ([@NiklasGustafsson](https://github.com/NiklasGustafsson)) |
+| [Edge/Mobile/IoT](https://gitter.im/onnx/edge) | Enable deployment of ONNX models to edge platforms by identifying the ONNX operators that must be supported by mobile and IoT runtimes, defining tool chain requirements, and contributing to ONNX compatibility tests |    [Vin Sharma](mailto:vinarm@amazon.com) ([@ciphr](https://github.com/ciphr)) |
 
 ## Completed working groups
 
-| Working Group      | Objectives    | Coordinator | Gitter Room | Status |
-| ------------------ | ------------- | ------------| ----------- | ------ |
-| Control Flow and Loops | Enable dynamic control structures to enable advanced models for NLP, speech, and video/image processing | [Emad Barsoum](mailto:ebarsoum@microsoft.com) ([@ebarsoum](https://github.com/ebarsoum)) | https://gitter.im/onnx/ControlFlowWG | Completed - If, Loop, and Scan operators were added in ONNX 1.3 release. |
+| Working Group      | Objectives    | Coordinator | Status |
+| ------------------ | ------------- | ------------| ------ |
+| [Control Flow and Loops](https://gitter.im/onnx/ControlFlowWG) | Enable dynamic control structures to enable advanced models for NLP, speech, and video/image processing | [Emad Barsoum](mailto:ebarsoum@microsoft.com) ([@ebarsoum](https://github.com/ebarsoum)) | Completed - If, Loop, and Scan operators were added in ONNX 1.3 release. |
 
 ## Inactive working groups
 
-| Working Group      | Objectives    | Coordinator | Gitter Room | Status |
-| ------------------ | ------------- | ------------| ----------- | ------ |
-| Training | Expand ONNX to support training as well as inference | TBD | https://gitter.im/onnx/training| Paused until 2019 |
-
-
+| Working Group      | Objectives    | Coordinator | Status |
+| ------------------ | ------------- | ------------| ------ |
+| [Training](https://gitter.im/onnx/training) | Expand ONNX to support training as well as inference | TBD | Paused until 2019 |
