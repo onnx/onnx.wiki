@@ -1,3 +1,5 @@
+# THIS WIKI IS DEPRECATED AND WILL BE REMOVED SOON. PLEASE SEE https://github.com/onnx/onnx/blob/master/community/working-groups.md FOR LATEST
+
 The ONNX Working Groups bring together ONNX partners and community members to help steer the direction of ONNX. Each working group focuses on an area of enhancement or clarification. Working groups are created when there is sufficient interest in an area and someone volunteers to be the coordinator for the group. The coordinator facilitates the discussion and helps synthesize proposals and decisions. Working groups are closed when their objective is achieved or when there is insufficient participation or otherwise no longer needed. We look forward to innovating with you in the working groups!
 
 ## Joining a working group
