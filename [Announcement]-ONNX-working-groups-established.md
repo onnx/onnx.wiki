@@ -1,3 +1,5 @@
+# THIS WIKI IS DEPRECATED. PLEASE SEE https://github.com/onnx/onnx/blob/master/community/working-groups.md FOR LATEST
+
 ## ONNX Working Groups
 
 We are excited to announce the formation of community working groups.  Working groups will bring together ONNX partners and members of the community to help steer the direction of ONNX.  We have created 4 new working groups to provide guidance and feedback on the topics of Quantization, RNNs and Control Flow, Test and Compliance, and Training. If you are interested in participating in one of these working groups, please contact the group leader directly.  As the project evolves we plan to announce more working groups, so if there is a topic you'd like to explore in a working group, let us know.  We look forward to innovating with you in the working groups!
