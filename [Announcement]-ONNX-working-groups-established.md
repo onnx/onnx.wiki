@@ -1,4 +1,4 @@
-# THIS WIKI IS DEPRECATED. PLEASE SEE https://github.com/onnx/onnx/blob/master/community/working-groups.md FOR LATEST
+# THIS WIKI IS DEPRECATED AND WILL BE REMOVED SOON. PLEASE SEE https://github.com/onnx/onnx/blob/master/community/working-groups.md FOR LATEST
 
 ## ONNX Working Groups
 
