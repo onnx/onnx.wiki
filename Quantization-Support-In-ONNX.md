@@ -20,3 +20,7 @@ Goals of this design:
 2.	Add a small set of operators to further enable ONNX to represent other quantization schemas. 
 3.	Add quantization information as model level annotation for easy model verification.
 
+Status:
+1. To support 8 bit linear (scale/zero_point) quantization, QuantizeLinear/DequantizeLinear/QLinearConv/QLinearMatmul were added.
+2. To enable other quantization schemas, ConvInteger/MatmulInteger were added.
+3. More operators/quantized data types will be added as needed.
