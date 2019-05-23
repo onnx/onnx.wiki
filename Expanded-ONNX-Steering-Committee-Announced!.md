@@ -24,7 +24,7 @@ This SIG will be led by [Lu Fang](https://github.com/houseroad) (Facebook) and [
 
 This SIG will be led by [Michał Karzyński](https://github.com/postrational) (Intel) and [Emad Barsoum](https://github.com/ebarsoum) (Microsoft).
 
-*Converters* – This SIG is responsible for developing and maintaining the various converter repositories under ONNX.
+**Converters** – This SIG is responsible for developing and maintaining the various converter repositories under ONNX.
 
 This SIG will be led by [Chin Huang](https://github.com/chinhuang007) (IBM) and [Guenther Schmuelling](https://github.com/guschmue) (Microsoft).
 
