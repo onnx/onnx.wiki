@@ -40,8 +40,6 @@ In addition to SIGs, and as called out in the [ONNX governance](https://github.c
 
 [Edge/Mobile](https://gitter.im/onnx/edge) - Enable deployment of ONNX models to edge platforms by identifying the ONNX operators that must be supported by mobile and IoT runtimes, defining tool chain requirements, and contributing to ONNX compatibility tests.
 
-[Data Pipelines](https://gitter.im/onnx/pipelines) - Define new operators for processing the data that goes in and comes out.
-
 
 
 Congrats to everyone involved and thank you for your contributions to the ONNX project!
