@@ -8,7 +8,7 @@ In addition to Facebook, Microsoft and AWS, Intel and NVIDIA will join the steer
 
 * [Prasanth Pulavarthi](https://github.com/prasanthpul) (Microsoft)
 * [Joe Spisak](https://github.com/jspisak) (Facebook)
-* Vin Sharma (Amazon)
+* [Vin Sharma](https://github.com/ciphr) (Amazon)
 * [Harry Kim](https://github.com/harryskim) (Intel)
 * Dilip Sequeira (Nvidia)
 
