@@ -10,7 +10,7 @@ In addition to Facebook, Microsoft and AWS, Intel and NVIDIA will join the steer
 * [Joe Spisak](https://github.com/jspisak) (Facebook)
 * [Vin Sharma](https://github.com/ciphr) (Amazon)
 * [Harry Kim](https://github.com/harryskim) (Intel)
-* Dilip Sequeira (Nvidia)
+* [Dilip Sequeira](https://github.com/DilipSequeira) (Nvidia)
 
 #### SIG Leaders
 
