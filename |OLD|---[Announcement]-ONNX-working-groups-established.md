@@ -5,7 +5,7 @@
 We are excited to announce the formation of community working groups.  Working groups will bring together ONNX partners and members of the community to help steer the direction of ONNX.  We have created 4 new working groups to provide guidance and feedback on the topics of Quantization, RNNs and Control Flow, Test and Compliance, and Training. If you are interested in participating in one of these working groups, please contact the group leader directly.  As the project evolves we plan to announce more working groups, so if there is a topic you'd like to explore in a working group, let us know.  We look forward to innovating with you in the working groups!
 
 ### Quantization
-Leader: Ke Zhang kezhan@microsoft.com
+Leader: Ke Zhang linkerzhang@yeah.net
 
 Discussion: [Quantization Gitter Room](https://gitter.im/onnx/quantization?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
