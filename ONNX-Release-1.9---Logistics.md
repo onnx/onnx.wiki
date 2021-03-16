@@ -31,3 +31,26 @@
 |------------------------------|:------------:|:------------:|
 |    |           | |
 
+
+# ONNX release notes template
+# Key Updates
+
+## Opset version n
+[call out new ops vs updated ops and functions]
+
+## API
+[any changes affecting ONNX APIs]
+
+## Infrastructure
+[any architectural or infra related changes, including CIs, tests, etc]
+
+## Bug fixes
+[list of notable bug fixes not covered in sections above]
+
+# Notes
+[known issues/workarounds, installation/usage changes, dependency updates, etc]
+
+# Contributors
+Thanks to these individuals for their contributions in this release:
+[list of contributors during release period]
+
