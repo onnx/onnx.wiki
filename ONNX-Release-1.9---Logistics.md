@@ -26,7 +26,7 @@
 |Validate release packages     |           | |
 |Create release summary     |           | |
 
-## Summary or operator updates for opset 14
+## Summary - operator updates for opset 14
 | Op Name | PR | Validation status (whether it is validated with a runtime)
 |------------------------------|:------------:|:------------:|
 |    |           | |
