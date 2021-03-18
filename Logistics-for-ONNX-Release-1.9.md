@@ -15,7 +15,7 @@
 |External Data Helper Updates      | Ready for review          | https://github.com/onnx/onnx/pull/3280|
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
 |BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
-|ConvInteger test data fix      | Needs a PR           | |
+|ConvInteger test data fix      | In review           | https://github.com/onnx/onnx/pull/3340 |
 |Add python 3.9      | Needs a PR           | |
 
 ## Work items
