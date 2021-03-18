@@ -39,7 +39,7 @@
 |GRU | Not Started | https://github.com/onnx/onnx/pull/3217
 |LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
 |RNN | Not Started | https://github.com/onnx/onnx/pull/3217
-|Trilu | Not Started | https://github.com/onnx/onnx/pull/3217
+|Trilu | Not Started | https://github.com/onnx/onnx/pull/3291
 
 
 
