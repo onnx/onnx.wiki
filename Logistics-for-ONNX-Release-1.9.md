@@ -17,7 +17,10 @@
 |BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
 |ConvInteger test data fix      | In review           | https://github.com/onnx/onnx/pull/3340 |
 |Add python 3.9      | Needs a PR           | |
+|Deprecate python 3.5      | Needs a PR           | |
 |Reduce package size for Linux and Mac | PR ready to review | https://github.com/onnx/onnx/pull/3337
+|Hardswish op | PR ready to review | https://github.com/onnx/onnx/pull/3332
+
 
 ## Work items
 | Desc | Owner | Status
@@ -28,9 +31,16 @@
 |Create release summary     |           | |
 
 ## Summary - operator updates for opset 14
-| Op Name | PR | Validation status (whether it is validated with a runtime)
+| Op Name | Validation status | PR
 |------------------------------|:------------:|:------------:|
-|    |           | |
+|CumSum | Not Started | https://github.com/onnx/onnx/pull/3195
+|Relu | Not Started  | https://github.com/onnx/onnx/pull/3141
+|Reshape | Not Started | https://github.com/onnx/onnx/pull/3113
+|GRU | Not Started | https://github.com/onnx/onnx/pull/3217
+|LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
+|RNN | Not Started | https://github.com/onnx/onnx/pull/3217
+|Trilu | Not Started | https://github.com/onnx/onnx/pull/3217
+
 
 
 ## ONNX release notes template
