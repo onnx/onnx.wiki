@@ -17,6 +17,7 @@
 |BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
 |ConvInteger test data fix      | In review           | https://github.com/onnx/onnx/pull/3340 |
 |Add python 3.9      | Needs a PR           | |
+|Reduce package size for Linux and Mac | PR ready to review | https://github.com/onnx/onnx/pull/3337
 
 ## Work items
 | Desc | Owner | Status
