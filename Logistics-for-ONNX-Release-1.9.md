@@ -16,8 +16,8 @@
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
 |BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
 |ConvInteger test data fix      | In review           | https://github.com/onnx/onnx/pull/3340 |
-|Add python 3.9      | Needs a PR           | |
-|Deprecate python 3.5      | Needs a PR           | |
+|Add python 3.9      | PR ready            | https://github.com/onnx/onnx/pull/3352 |
+|Deprecate python 3.5      | PR ready           | https://github.com/onnx/onnx/pull/3353 |
 |Reduce package size for Linux and Mac | PR ready to review | https://github.com/onnx/onnx/pull/3337
 |Hardswish op | PR ready to review | https://github.com/onnx/onnx/pull/3332
 
