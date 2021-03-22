@@ -15,11 +15,11 @@
 |External Data Helper Updates      | Ready for review          | https://github.com/onnx/onnx/pull/3280|
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
 |BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
-|ConvInteger test data fix      | In review           | https://github.com/onnx/onnx/pull/3340 |
+|ConvInteger test data fix      | Needs OP SIG sign off           | https://github.com/onnx/onnx/pull/3340 |
 |Add python 3.9      | PR ready            | https://github.com/onnx/onnx/pull/3352 |
-|Deprecate python 3.5      | PR ready           | https://github.com/onnx/onnx/pull/3353 |
 |Reduce package size for Linux and Mac | PR ready to review | https://github.com/onnx/onnx/pull/3337
-|Hardswish op | PR ready to review | https://github.com/onnx/onnx/pull/3332
+|Hardswish op | Done | https://github.com/onnx/onnx/pull/3332 |
+|Deprecate python 3.5      | Done           | https://github.com/onnx/onnx/pull/3353 |
 
 
 ## Work items
