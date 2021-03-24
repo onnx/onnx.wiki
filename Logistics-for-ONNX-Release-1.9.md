@@ -34,14 +34,13 @@
 ## Summary - operator updates for opset 14
 | Op Name | Validation status | PR
 |------------------------------|:------------:|:------------:|
-|CumSum | Not Started | https://github.com/onnx/onnx/pull/3195
-|Relu | Not Started  | https://github.com/onnx/onnx/pull/3141
 |Reshape | Not Started | https://github.com/onnx/onnx/pull/3113
 |GRU | Not Started | https://github.com/onnx/onnx/pull/3217
 |LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
 |RNN | Not Started | https://github.com/onnx/onnx/pull/3217
-|Trilu | Not Started | https://github.com/onnx/onnx/pull/3291
-
+|CumSum | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
+|Relu | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
+|Trilu | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
 
 
 ## ONNX release notes template
