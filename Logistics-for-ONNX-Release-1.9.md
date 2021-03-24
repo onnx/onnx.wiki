@@ -12,7 +12,6 @@
 | Desc                         | Status       | PR       
 |------------------------------|:------------:|:------------:|
 |ONNX Parser    | In process          | https://github.com/onnx/onnx/pull/3194|
-|External Data Helper Updates      | Ready for review          | https://github.com/onnx/onnx/pull/3280|
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
 |BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
 |Reduce package size for Linux and Mac | Done | https://github.com/onnx/onnx/pull/3337
@@ -20,6 +19,7 @@
 |Deprecate python 3.5      | Done           | https://github.com/onnx/onnx/pull/3353 |
 |ConvInteger test data fix      | Done | https://github.com/onnx/onnx/pull/3340 |
 |Add python 3.9      | Done | https://github.com/onnx/onnx/pull/3352 |
+|External Data Helper Updates      | Done | https://github.com/onnx/onnx/pull/3280|
 
 
 
