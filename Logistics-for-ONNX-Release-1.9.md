@@ -11,9 +11,9 @@
 ## Pending PRs
 | Desc                         | Status       | PR       
 |------------------------------|:------------:|:------------:|
-|ONNX Parser    | In process          | https://github.com/onnx/onnx/pull/3194|
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
-|BatchNorm op update      | In process           | https://github.com/onnx/onnx/pull/3333|
+|ONNX Parser    | Done          | https://github.com/onnx/onnx/pull/3194|
+|BatchNorm op update      | Done           | https://github.com/onnx/onnx/pull/3333|
 |Reduce package size for Linux and Mac | Done | https://github.com/onnx/onnx/pull/3337
 |Hardswish op | Done | https://github.com/onnx/onnx/pull/3332 |
 |Deprecate python 3.5      | Done           | https://github.com/onnx/onnx/pull/3353 |
