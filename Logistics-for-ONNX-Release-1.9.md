@@ -38,7 +38,10 @@
 |Reshape | Not Started | https://github.com/onnx/onnx/pull/3113
 |GRU | Not Started | https://github.com/onnx/onnx/pull/3217
 |LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
-|RNN | Not Started | https://github.com/onnx/onnx/pull/3217
+|Hardswish | Not Started | https://github.com/onnx/onnx/pull/3332 
+|Math ops | Not started | https://github.com/onnx/onnx/pull/3334
+|RNN | Done on private branch | https://github.com/onnx/onnx/pull/3217
+|BatchNorm | Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3217
 |CumSum | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
 |Relu | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
 |Trilu | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
