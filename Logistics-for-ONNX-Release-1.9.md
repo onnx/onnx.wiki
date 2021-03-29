@@ -20,6 +20,7 @@
 |ConvInteger test data fix      | Done | https://github.com/onnx/onnx/pull/3340 |
 |Add python 3.9      | Done | https://github.com/onnx/onnx/pull/3352 |
 |External Data Helper Updates      | Done | https://github.com/onnx/onnx/pull/3280|
+|Extend dtype support for math operators | Done | https://github.com/onnx/onnx/pull/3334|
 
 
 
