@@ -42,7 +42,7 @@
 |GRU | Added support for batchwise operations |In Progress | https://github.com/onnx/onnx/pull/3217
 |LSTM | Added support for batchwise operations |Done on private branch | https://github.com/onnx/onnx/pull/3217
 |RNN | Added support for batchwise operations | Done on private branch | https://github.com/onnx/onnx/pull/3217
-|BatchNorm | Adds training mode and a few other updates |  Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3217
+|BatchNorm | Adds training mode and a few other updates |  Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3333
 |Hardswish | New function op | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3332 
 |Trilu | New Op | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
 |Identity | Add support for sequence data type |In Progress | https://github.com/onnx/onnx/pull/3366
