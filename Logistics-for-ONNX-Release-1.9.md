@@ -38,17 +38,17 @@
 ## Summary - operator updates for opset 14
 | Op Name | Description |Validation status | ONNX PR 
 |------------------------------|:------:|:------------:|:------------:|
-|Reshape | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
-|Identity | In Progress | https://github.com/onnx/onnx/pull/3366
-|GRU | In Progress | https://github.com/onnx/onnx/pull/3217
-|LSTM | Done on private branch | https://github.com/onnx/onnx/pull/3217
-|Hardswish | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3332 
-|Add, Mul, Sub, Div | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3334
-|RNN | Done on private branch | https://github.com/onnx/onnx/pull/3217
-|BatchNorm | Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3217
-|CumSum | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
-|Relu | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
-|Trilu | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
+|Reshape | |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
+|Identity | |In Progress | https://github.com/onnx/onnx/pull/3366
+|GRU | |In Progress | https://github.com/onnx/onnx/pull/3217
+|LSTM | |Done on private branch | https://github.com/onnx/onnx/pull/3217
+|Hardswish | | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3332 
+|Add, Mul, Sub, Div | | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3334
+|RNN |  | Done on private branch | https://github.com/onnx/onnx/pull/3217
+|BatchNorm | |  Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3217
+|CumSum | | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
+|Relu |  | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
+|Trilu | | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
 
 
 ## ONNX release notes template
