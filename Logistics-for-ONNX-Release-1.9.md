@@ -36,7 +36,7 @@
 |Create release summary     |           | |
 
 ## Summary - operator updates for opset 14
-| Op Name | Validation status | PR
+| Op Name | Validation status | ONNX PR 
 |------------------------------|:------------:|:------------:|
 |Reshape | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
 |Identity | In Progress | https://github.com/onnx/onnx/pull/3366
