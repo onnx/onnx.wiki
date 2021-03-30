@@ -38,8 +38,8 @@
 ## Summary - operator updates for opset 14
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|Reshape | Added new attribute allowzero to support numpy like behavior |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
-|GRU | Added support for batchwise operations |In Progress | https://github.com/onnx/onnx/pull/3217
+|Reshape | Added new attribute allowzero to support numpy like behavior |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113 |
+|GRU | Added support for batchwise operations |In Progress | https://github.com/onnx/onnx/pull/3217 |
 |LSTM | Added support for batchwise operations |Done on private branch | https://github.com/onnx/onnx/pull/3217
 |RNN | Added support for batchwise operations | Done on private branch | https://github.com/onnx/onnx/pull/3217
 |BatchNorm | Adds training mode and a few other updates |  Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3333
