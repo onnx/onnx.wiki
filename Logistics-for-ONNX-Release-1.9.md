@@ -38,7 +38,7 @@
 ## Summary - operator updates for opset 14
 | Op Name | Validation status | PR
 |------------------------------|:------------:|:------------:|
-|Reshape | Done In private branch | https://github.com/onnx/onnx/pull/3113
+|Reshape | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
 |Identity | In Progress | https://github.com/onnx/onnx/pull/3366
 |GRU | In Progress | https://github.com/onnx/onnx/pull/3217
 |LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
