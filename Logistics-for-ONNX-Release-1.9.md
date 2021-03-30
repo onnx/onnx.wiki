@@ -21,6 +21,7 @@
 |Add python 3.9      | Done | https://github.com/onnx/onnx/pull/3352 |
 |External Data Helper Updates      | Done | https://github.com/onnx/onnx/pull/3280|
 |Extend dtype support for math operators | Done | https://github.com/onnx/onnx/pull/3334|
+|Update Identity Op with Sequence type | Done | https://github.com/onnx/onnx/pull/3366
 
 
 
@@ -37,6 +38,7 @@
 | Op Name | Validation status | PR
 |------------------------------|:------------:|:------------:|
 |Reshape | Not Started | https://github.com/onnx/onnx/pull/3113
+|Identity | In Progress | https://github.com/onnx/onnx/pull/3366
 |GRU | In Progress | https://github.com/onnx/onnx/pull/3217
 |LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
 |Hardswish | Done on private branch | https://github.com/onnx/onnx/pull/3332 
