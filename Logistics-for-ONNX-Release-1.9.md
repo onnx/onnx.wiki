@@ -28,6 +28,7 @@
 | Desc | Owner | Status
 |------------------------------|:------------:|:------------:|
 |Validate opset 14 with ORT    | Ashwini Khade          | |
+|Validate Pypi test packages     | Jacky Chen           | |
 |Cut release branch     |           | |
 |Validate release packages     |           | |
 |Create release summary     |           | |
