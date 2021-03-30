@@ -11,7 +11,7 @@
 ## Pending PRs
 | Desc                         | Status       | PR       
 |------------------------------|:------------:|:------------:|
-|Fix Identity op test data | Needs a PR | 
+|Fix Identity op test data | In review | https://github.com/onnx/onnx/pull/3372
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
 |ONNX Parser    | Done          | https://github.com/onnx/onnx/pull/3194|
 |BatchNorm op update      | Done           | https://github.com/onnx/onnx/pull/3333|
@@ -37,7 +37,7 @@
 
 ## Summary - operator updates for opset 14
 | Op Name | Description |Validation status | ONNX PR 
-|------------------------------|:------:|:------------:|:------------:|
+|---------|:-------------------------:|:------------:|:------------:|
 |Reshape | Added new attribute allowzero to support numpy like behavior |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
 |GRU | Added support for batchwise operations |In Progress | https://github.com/onnx/onnx/pull/3217
 |LSTM | Added support for batchwise operations |Done on private branch | https://github.com/onnx/onnx/pull/3217
