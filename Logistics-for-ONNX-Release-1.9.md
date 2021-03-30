@@ -36,10 +36,10 @@
 | Op Name | Validation status | PR
 |------------------------------|:------------:|:------------:|
 |Reshape | Not Started | https://github.com/onnx/onnx/pull/3113
-|GRU | Not Started | https://github.com/onnx/onnx/pull/3217
+|GRU | In Progress | https://github.com/onnx/onnx/pull/3217
 |LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
 |Hardswish | Done on private branch | https://github.com/onnx/onnx/pull/3332 
-|Math ops | Not started | https://github.com/onnx/onnx/pull/3334
+|Math ops | In Progress | https://github.com/onnx/onnx/pull/3334
 |RNN | Done on private branch | https://github.com/onnx/onnx/pull/3217
 |BatchNorm | Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3217
 |CumSum | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
