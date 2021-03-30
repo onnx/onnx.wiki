@@ -41,7 +41,7 @@
 |Reshape | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
 |Identity | In Progress | https://github.com/onnx/onnx/pull/3366
 |GRU | In Progress | https://github.com/onnx/onnx/pull/3217
-|LSTM | Not Started | https://github.com/onnx/onnx/pull/3217
+|LSTM | Done on private branch | https://github.com/onnx/onnx/pull/3217
 |Hardswish | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3332 
 |Add, Mul, Sub, Div | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3334
 |RNN | Done on private branch | https://github.com/onnx/onnx/pull/3217
