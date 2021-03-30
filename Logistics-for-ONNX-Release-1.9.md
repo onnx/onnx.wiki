@@ -38,17 +38,18 @@
 ## Summary - operator updates for opset 14
 | Op Name | Description |Validation status | ONNX PR 
 |------------------------------|:------:|:------------:|:------------:|
-|Reshape | |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
-|Identity | |In Progress | https://github.com/onnx/onnx/pull/3366
+|Reshape | Added new attribute allowzero to support numpy like behavior |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3113
 |GRU | |In Progress | https://github.com/onnx/onnx/pull/3217
 |LSTM | |Done on private branch | https://github.com/onnx/onnx/pull/3217
-|Hardswish | | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3332 
-|Add, Mul, Sub, Div | | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3334
 |RNN |  | Done on private branch | https://github.com/onnx/onnx/pull/3217
 |BatchNorm | |  Inference validations done. Training not started  | https://github.com/onnx/onnx/pull/3217
-|CumSum | | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
-|Relu |  | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
-|Trilu | | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
+|Hardswish | New function op | Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3332 
+|Trilu | New Op | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3291
+|Identity | Add support for sequence data type |In Progress | https://github.com/onnx/onnx/pull/3366
+|Add, Mul, Sub, Div | Added more data types (uint8, int8, int16, uint16)| Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3334
+|CumSum | Added data types | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
+|Relu | Added data types | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
+
 
 
 ## ONNX release notes template
