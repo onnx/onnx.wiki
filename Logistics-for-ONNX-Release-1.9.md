@@ -3,7 +3,7 @@
 **Target Release date:** Week of 04/12/21
 
 ## Timeline
-03/25 - finish implementation of opset14 in ORT  
+03/25 - finish validation for opset14 in ORT  
 03/31 - Cut ONNX release branch, update ORT to commitid of release branch  
 04/02 - ONNX release candidate published in pypi test| validation in ORT | community validation | converters validation  
 04/12 - Ready for ONNX release  
