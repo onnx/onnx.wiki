@@ -11,7 +11,7 @@
 ## Pending PRs
 | Desc                         | Status       | PR       
 |------------------------------|:------------:|:------------:|
-|Proto utils bug fix      | In review           | https://github.com/onnx/onnx/pull/3373 |
+|Proto utils bug fix      | Done           | https://github.com/onnx/onnx/pull/3373 |
 |Selective Schema Loading      | Done           | https://github.com/onnx/onnx/pull/3266|
 |Fix Identity op test data | Done | https://github.com/onnx/onnx/pull/3372
 |ONNX Parser    | Done          | https://github.com/onnx/onnx/pull/3194|
