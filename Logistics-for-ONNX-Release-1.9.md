@@ -8,6 +8,15 @@
 04/02 - ONNX release candidate published in pypi test| validation in ORT | community validation | converters validation  
 04/12 - Ready for ONNX release  
 
+## Planned cherry picks
+| Desc                         | Status       | PR | Notes       
+|------------------------------|:------------:|:------------:|:------:|
+| Proto utils bug fix      | Ready           | https://github.com/onnx/onnx/pull/3373 |
+| Add content of Readme to package description      | Ready           | https://github.com/onnx/onnx/pull/3376 |
+| Upgrade protobuf-compiler in Linux-CI      | Ready           | https://github.com/onnx/onnx/pull/3378 |
+| Update to BatchNorm Op | Waiting for PR | | During validation in ORT we found some shortcomings in the spec and are planning to revise it. PR should be ready soon
+
+
 ## Pending PRs
 | Desc                         | Status       | PR       
 |------------------------------|:------------:|:------------:|
