@@ -3,10 +3,10 @@
 **Target Release date:** Week of 04/12/21
 
 ## Timeline
-03/25 - finish validation for opset14 in ORT  (GRU and BatchNorm remaining. Rest all done) 
-03/31 - Cut ONNX release branch (Done) 
-03/31 to 04/02  - Cherry picks, release branch stabilization 
-04/02 - ONNX release candidate published in pypi test| validation in ORT | community validation | converters validation  
+03/25 - finish validation for opset14 in ORT  (GRU and BatchNorm remaining. Rest all done)     
+03/31 - Cut ONNX release branch (Done)   
+03/31 to 04/02  - Cherry picks, release branch stabilization  
+04/02 - ONNX release candidate published in pypi test| validation in ORT | community validation | converters validation   
 04/12 - Ready for ONNX release  
 
 ## Planned cherry picks
