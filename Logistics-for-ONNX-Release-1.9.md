@@ -45,7 +45,7 @@
 |GRU | Added support for batchwise operations |In Progress | https://github.com/onnx/onnx/pull/3217 |
 |LSTM | Added support for batchwise operations |Done on private branch | https://github.com/onnx/onnx/pull/3217
 |RNN | Added support for batchwise operations | Done on private branch | https://github.com/onnx/onnx/pull/3217
-|Identity | Add support for sequence data type |In Progress | https://github.com/onnx/onnx/pull/3366
+|Identity | Add support for sequence data type |Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3366
 |Add, Mul, Sub, Div | Added data types (uint8, int8, int16, uint16)| Done https://github.com/microsoft/onnxruntime/pull/7177 | https://github.com/onnx/onnx/pull/3334
 |CumSum | Added data types | Done https://github.com/microsoft/onnxruntime/pull/7102 | https://github.com/onnx/onnx/pull/3195
 |Relu | Added data types | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
