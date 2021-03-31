@@ -11,7 +11,7 @@
 ## Pending PRs
 | Desc                         | Status       | PR       
 |------------------------------|:------------:|:------------:|
-|Fix Identity op test data | In review | https://github.com/onnx/onnx/pull/3372
+|Fix Identity op test data | Done | https://github.com/onnx/onnx/pull/3372
 |Selective Schema Loading      | In review           | https://github.com/onnx/onnx/pull/3266|
 |ONNX Parser    | Done          | https://github.com/onnx/onnx/pull/3194|
 |BatchNorm op update      | Done           | https://github.com/onnx/onnx/pull/3333|
