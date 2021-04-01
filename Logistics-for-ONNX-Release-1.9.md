@@ -12,10 +12,10 @@
 ## Planned cherry picks
 | Desc                         | Status       | PR | Notes       
 |------------------------------|:------------:|:------------:|:------:|
-| Proto utils bug fix      | Ready           | https://github.com/onnx/onnx/pull/3373 |
-| Add content of Readme to package description      | Ready           | https://github.com/onnx/onnx/pull/3376 |
-| Upgrade protobuf-compiler in Linux-CI      | Ready           | https://github.com/onnx/onnx/pull/3378 |
-| Update to BatchNorm Op | PR ready. Needs review |https://github.com/onnx/onnx/pull/3379 | During validation in ORT we found some shortcomings in the spec and are planning to revise it. PR should be ready soon
+| Update to BatchNorm Op | PR ready. Needs review |https://github.com/onnx/onnx/pull/3379 | During validation in ORT we found some shortcomings in the spec and decided to revise it.
+| Proto utils bug fix      | Done           | https://github.com/onnx/onnx/pull/3373 |
+| Add content of Readme to package description      | Done           | https://github.com/onnx/onnx/pull/3376 |
+| Upgrade protobuf-compiler in Linux-CI      | Done           | https://github.com/onnx/onnx/pull/3378 |
 
 
 ## Pending PRs
