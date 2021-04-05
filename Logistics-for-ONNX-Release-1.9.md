@@ -12,8 +12,8 @@
 ## Planned cherry picks
 | Desc                         | Status       | PR | Notes       
 |------------------------------|:------------:|:------------:|:------:|
-| Update shape inference for Non Zero | Ready to be cherry picked | https://github.com/onnx/onnx/pull/3364 | Nice to add it to release. Will benefit runtimes
-| Update shape inference for Shape | Ready to be cherry picked | https://github.com/onnx/onnx/pull/3394 |Nice to add it to release. Will benefit runtimes
+| Update shape inference for Non Zero | Done | https://github.com/onnx/onnx/pull/3364 | Nice to add it to release. Will benefit runtimes
+| Update shape inference for Shape | Done | https://github.com/onnx/onnx/pull/3394 |Nice to add it to release. Will benefit runtimes
 | Update to BatchNorm Op | Done |https://github.com/onnx/onnx/pull/3379 | During validation in ORT we found some shortcomings in the spec and decided to revise it.
 | Proto utils bug fix      | Done           | https://github.com/onnx/onnx/pull/3373 |
 | Add content of Readme to package description      | Done           | https://github.com/onnx/onnx/pull/3376 |
