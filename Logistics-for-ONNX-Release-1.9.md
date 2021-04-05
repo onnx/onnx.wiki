@@ -40,11 +40,11 @@
 ## Work items
 | Desc | Owner | Status
 |------------------------------|:------------:|:------------:|
-|Validate opset 14 with ORT    | Ashwini Khade          | |
-|Validate Pypi test packages     | Jacky Chen           | |
-|Cut release branch     |           | |
+|Validate opset 14 with ORT    | Ashwini Khade          | Done (need to close on training tests for batchnorm. Everything else done)|
+|Validate Pypi test packages     | Jacky Chen\Michal\Ewa           | |
+|Cut release branch     | Michal\Ewa          | Done |
 |Validate release packages     |           | |
-|Create release summary     |           | |
+|Create release summary     | Ewa          | Done |
 
 ## Summary - operator updates for opset 14
 | Op Name | Description |Validation status | ONNX PR 
