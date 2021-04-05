@@ -64,6 +64,12 @@
 |Relu | Added data types | Done https://github.com/microsoft/onnxruntime/pull/7102  | https://github.com/onnx/onnx/pull/3141
 
 
+## TODO: Add manual verification into pipelines
+ONNX release pipelines can add the following testing after producing the wheel to let release manager be aware of.
+1. Test with the latest ORT with onnx/test/test_with_ort.py
+2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one. 
+3. Test with converters (e.g., tensorflow-onnx uses ONNX package)
+
 
 ## ONNX release notes template
 _# Key Updates_
