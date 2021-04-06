@@ -67,8 +67,7 @@
 ## TODO: Add manual verification into pipelines
 The following testing can be added into release pipelines after producing the wheel to let release manager be aware.
 1. Test with the latest ORT with onnx/test/test_with_ort.py
-2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one. 
-3. Test with converters (e.g., tensorflow-onnx uses ONNX package)
+2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one.
 
 
 ## ONNX release notes template
