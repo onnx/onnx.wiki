@@ -21,7 +21,7 @@
 |--------------------------------------|:------:|:------------:|:------------:|
 | Function ops for `Dim` | PR - Rama/Ashwini? | WIP | |
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | TBD - Ashwini | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate). |
-| Update protobuf version to 3.16 | https://github.com/onnx/onnx/pull/3571 | Review |  ORT already switched to 3.16 |
+| Update protobuf version to 3.16 | [#3571](https://github.com/onnx/onnx/pull/3571) | Review |  ORT already switched to 3.16 |
 | Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | Review | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | |
 | Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | Review | |
