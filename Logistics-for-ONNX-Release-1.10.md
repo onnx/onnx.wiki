@@ -19,16 +19,16 @@
 ## Enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Upgrade protobuf to 3.16 | PR - Ashwini | WIP |  ORT already switched to 3.16 |
 | Function ops for `Dim` | PR - Rama/Ashwini? | WIP | |
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | TBD - Ashwini | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate). |
+| Update protobuf version to 3.16 | https://github.com/onnx/onnx/pull/3571 | Review |  ORT already switched to 3.16 |
 | Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | Review | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | |
 | Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | Review | |
 | Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | Review | Ashwini to check if we can validate this with ORT/aarch64, Rajeev to check other options (Jetson). |
+| New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | Review | Lot of interest in using version converters. Prefer to include in release. |
 | Checker updates for model local functions | [#3569](https://github.com/onnx/onnx/pull/3569) | **Merged** | |
 | `bfloat16` support for `Pow` operator | [#3412](https://github.com/onnx/onnx/pull/3412) | **Merged** | |
-| New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | Review | Lot of interest in using version converters. Prefer to include in release. |
 | Symbolic shapes #1 - symbol generation | [#3518](https://github.com/onnx/onnx/pull/3518) | **Merged** | [Symbolic shape inference](https://github.com/onnx/onnx/issues/3506) |
 | Export parser methods to python | [#3540](https://github.com/onnx/onnx/pull/3540) | **Merged** | |
 | Extend model proto to include model local functions | [#3532](https://github.com/onnx/onnx/pull/3532) | **Merged** | |
