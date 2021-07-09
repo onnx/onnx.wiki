@@ -8,10 +8,11 @@
 * 07/09 - Create [v1.10.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.10) with release schedule. (Done)
 * 07/09 - Document all planned work items for the release in wiki. See [#3490](https://github.com/onnx/onnx/issues/3490) for reference. (WIP)
 * 07/15 - Code freeze. All PRs must be validated and merged by this date.
-* 07/16 - Validate all new ops with ORT.
+* 07/16 - Validate all new ops with ORT. Flush CI/CD pipeline.
 * 07/19 - Resolve pipeline failures, if any, and integrate any critical late PRs.
 * 07/20 - Cut the release branch.
-* 07/20 - Create test packages for partner validation.
+* 07/20 - Create test packages.
+* 07/20 - Request partner validation of test packages
 * 07/30 - Complete ORT/partner/converters/community validation and approvals. Ready for release.
 * 07/31 - ONNX v1.10.0 release and announcements.
 
