@@ -18,28 +18,36 @@
 ## Enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Upgrade protobuf to 3.16 | PR - Ashwini | ORT already switched to 3.16 |
+| Function ops for `Dim` | PR - Rama/Ashwini? | WIP | |
+| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | TBD - Ashwini | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate). |
+| Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | Review | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | |
-| Add `CastLike` operator | [#3558](https://github.com/onnx/onnx/pull/3558) | Review | |
-| Add `GridSampler` operator | [#3557](https://github.com/onnx/onnx/pull/3557) | Review | Popular, used in torch transformers. No known tf equivalent. Unsure if we should include this in 1.10 |
-| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate) |
-| Add `bfloat16` support to `Pow` | [#3412](https://github.com/onnx/onnx/pull/3412) | **Merged** | |
+| Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | Review | |
+| Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | Review | Ashwini to check if we can validate this with ORT/aarch64, Rajeev to check other options (Jetson). |
+| Checker updates for model local functions | [#3569](https://github.com/onnx/onnx/pull/3569) | **Merged** | |
+| `bfloat16` support for `Pow` operator | [#3412](https://github.com/onnx/onnx/pull/3412) | **Merged** | |
 | New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | Review | Lot of interest in using version converters. Prefer to include in release. |
 | Symbolic shapes #1 - symbol generation | [#3518](https://github.com/onnx/onnx/pull/3518) | **Merged** | [Symbolic shape inference](https://github.com/onnx/onnx/issues/3506) |
 | Export parser methods to python | [#3540](https://github.com/onnx/onnx/pull/3540) | **Merged** | |
 | Extend model proto to include model local functions | [#3532](https://github.com/onnx/onnx/pull/3532) | **Merged** | |
-| Add shape inference for dynamic `QuantizeLinear` | [#3539](https://github.com/onnx/onnx/pull/3539) | **Merged** | |
-| Add `Bernoulli` operator | [#3431](https://github.com/onnx/onnx/pull/3431) | **Merged** | Required for HuggingFace Transformer model export from ORTModule. |
+| Add new `Bernoulli` function operator | [#3431](https://github.com/onnx/onnx/pull/3431) | **Merged** | Required for HuggingFace Transformer model export from ORTModule. |
 | Introduce `Optional` type | [#3407](https://github.com/onnx/onnx/pull/3407) | **Merged** | |
 | Add `UnionShape` for `SparseTensor` | [#3461](https://github.com/onnx/onnx/pull/3461) | **Merged** | |
 | Allow checker and shape inference for serialized models | [#3403](https://github.com/onnx/onnx/pull/3403) | **Merged** | |
 | Extend `strict_model` for ONNX checker | [#3348](https://github.com/onnx/onnx/pull/3348) | **Merged** | |
 | Introduce `SparseTensor` type | [#3398](https://github.com/onnx/onnx/pull/3398) | **Merged** | |
-| `NonZero` shape inference | [#3364](https://github.com/onnx/onnx/pull/3364) | **Merged** | |
 
-## Bugfixes & Infra improvements
+## Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Fix shape inference of `Squeeze` | [#3516](https://github.com/onnx/onnx/pull/3516) | **Merged** | |
+| Add shape inference for `NonZero` | [#3364](https://github.com/onnx/onnx/pull/3364) | **Merged** | |
+| Add shape inference for dynamic `QuantizeLinear` | [#3539](https://github.com/onnx/onnx/pull/3539) | **Merged** | |
+
+## Other Bugfixes & Infra improvements
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
 | Version converter support for recursion into subgraphs | [#3474](https://github.com/onnx/onnx/pull/3474) | **Merged** | |
 | Fix shape inference for `Squeeze` without axes | [#3465](https://github.com/onnx/onnx/pull/3465) | **Merged** | |
 | Update ONNX examples to python3 | [#3450](https://github.com/onnx/onnx/pull/3450) | **Merged** | |
@@ -55,7 +63,8 @@ Note: work items captured in https://github.com/onnx/onnx/issues/3490.
 ## Work items
 | Description | Owner | Status
 |------------------------------|:------------:|:------------:|
-| Validate Opset 15 with ORT | Rajeev Rao, Ashwini Khade | |
+| Validate Opset 15 with ORT | Rajeev Rao, Ashwini Khade | Ashwini, please provide PRs for new ops/validation in ORT |
+| Run local sanity tests | Rajeev Rao | |
 | Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen| |
 | Cut v1.10 release branch | Rajeev Rao | |
 | Validate release packages | | |
@@ -64,11 +73,11 @@ Note: work items captured in https://github.com/onnx/onnx/issues/3490.
 ## Summary - operator updates for opset 15
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-| `Scatter`/`Gather` | Accumulate for Scatter/Gather | N/A | [#3484](https://github.com/onnx/onnx/pull/3484) |
-| `CastLike` | Add `CastLike` operator | N/A | [#3558](https://github.com/onnx/onnx/pull/3558) |
-| `GridSampler` | Add `GridSampler` operator | N/A | [#3557](https://github.com/onnx/onnx/pull/3557) |
-| `Bernoulli` | Add `Bernoulli` operator | N/A | [#3431](https://github.com/onnx/onnx/pull/3431) |
-| `Pow` | Add `bfloat16` support to `Pow` | N/A | [#3412](https://github.com/onnx/onnx/pull/3412) |
+| `Optional` | Add new operators for `Optional` type | N/A | [#3567](https://github.com/onnx/onnx/pull/3567) |
+| `CastLike` | Add new `CastLike` function operator | N/A | [#3558](https://github.com/onnx/onnx/pull/3558) |
+| `Bernoulli` | Add new `Bernoulli` function operator | N/A | [#3431](https://github.com/onnx/onnx/pull/3431) |
+| `Scatter`/`Gather` | Accumulate for `Scatter`/`Gather` | N/A | [#3484](https://github.com/onnx/onnx/pull/3484) |
+| `Pow` | `bfloat16` support for `Pow` operator | N/A | [#3412](https://github.com/onnx/onnx/pull/3412) |
 
 ## TODO: Add manual verification into pipelines
 The following testing can be added into release pipelines after producing the wheel to let release manager be aware.
