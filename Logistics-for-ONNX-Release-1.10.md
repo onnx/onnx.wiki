@@ -18,7 +18,7 @@
 ## Enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Upgrade protobuf to 3.16 | PR - Ashwini | ORT already switched to 3.16 |
+| Upgrade protobuf to 3.16 | PR - Ashwini | WIP |  ORT already switched to 3.16 |
 | Function ops for `Dim` | PR - Rama/Ashwini? | WIP | |
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | TBD - Ashwini | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate). |
 | Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | Review | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
