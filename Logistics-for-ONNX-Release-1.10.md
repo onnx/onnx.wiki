@@ -21,11 +21,13 @@
 |--------------------------------------|:------:|:------------:|:------------:|
 | Function ops for `Dim` | PR - Rama/Ashwini? | WIP | |
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | TBD - Ashwini | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate). |
-| Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | Review | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | |
-| Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | Review | |
 | Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | Review | Ashwini to check if we can validate this with ORT/aarch64, Rajeev to check other options (Jetson). |
-| New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | Review | Lot of interest in using version converters. Prefer to include in release. |
+| Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | **Merged** | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
+| Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | **Merged** | |
+| New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | **Merged** | Lot of interest in using version converters. Prefer to include in release. |
+| Update spec documentation for model local functions | [#3575](https://github.com/onnx/onnx/pull/3575) | **Merged** | Change expected behavior when name conflict arises between an operator and a model local function with a specified domain. |
+| Add additional type constraints for `scale` and `bias` in `BatchNormalization` | [#3545](https://github.com/onnx/onnx/pull/3545) | **Merged** | |
 | Update protobuf version to 3.16 | [#3571](https://github.com/onnx/onnx/pull/3571) | **Merged** |  ORT did as well |
 | Checker updates for model local functions | [#3569](https://github.com/onnx/onnx/pull/3569) | **Merged** | |
 | `bfloat16` support for `Pow` operator | [#3412](https://github.com/onnx/onnx/pull/3412) | **Merged** | |
