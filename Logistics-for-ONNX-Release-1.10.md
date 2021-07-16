@@ -27,6 +27,7 @@
 | Add requirements.txt to onnx repo | [#3448](https://github.com/onnx/onnx/pull/3448) | Review | Jacky |
 | onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
 | Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
+| Update ONNX release, IR, and opset versions for v1.10.0 | [#3587](https://github.com/onnx/onnx/pull/3587) | Review | Rajeev, Ashwini, Jacky |
 
 ## Enhancements
 | Description | PR | Status | Notes |      
