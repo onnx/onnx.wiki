@@ -97,25 +97,28 @@ The following testing can be added into release pipelines after producing the wh
 2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one.
 
 
-## ONNX release notes template
-_# Key Updates_
+## ONNX v1.10.0 Release Notes
 
-_## Opset version n_
-_[call out new ops vs updated ops and functions]_
+ONNX v1.10.0 is now available with exciting new features! We would like to thank everyone who contributed to this release! 
+Please visit [onnx.ai](https://onnx.ai) to learn more about ONNX and associated projects.
 
-_## API_
-_[any changes affecting ONNX APIs]_
+# Key Updates
 
-_## Infrastructure_
-_[any architectural or infra related changes, including CIs, tests, etc]_
+## Opset version 15
+[call out new ops vs updated ops and functions]
 
-_## Bug fixes_
-_[list of notable bug fixes not covered in sections above]_
+## API
+[any changes affecting ONNX APIs]
 
-_# Notes_
-_[known issues/workarounds, installation/usage changes, dependency updates, etc]_
+## Infrastructure
+[any architectural or infra related changes, including CIs, tests, etc]
 
-_# Contributors_
-_Thanks to these individuals for their contributions in this release:_
-_[list of contributors during release period]_
+## Bug fixes
+[list of notable bug fixes not covered in sections above]
 
+# Notes
+[known issues/workarounds, installation/usage changes, dependency updates, etc]
+
+# Contributors
+Thanks to these individuals for their contributions in this release:
+@jcwchen, @askhade, @gramalingam, @neginraoof, @matteosal, @postrational, @garymm, @yuslepukhin, @fdwr, @jackwish, @manbearian, @etusien, @impactaky, @rajeevsrao, @prasanthpul, @take-cheeze, @chudegao, @mindest, @yufenglee, @annajung, @hwangdeyu, @calvinmccarter-at-lightmatter, @ashbhandare, @xuzijian629, @IceTDrinker, @mrry
