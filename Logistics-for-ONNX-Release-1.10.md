@@ -6,8 +6,8 @@
 
 ## Timetable
 * 07/09 - Create [v1.10.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.10) with release schedule. (Done)
-* 07/09 - Document all planned work items for the release in wiki. See [#3490](https://github.com/onnx/onnx/issues/3490) for reference. (WIP)
-* 07/15 - Code freeze. All PRs must be validated and merged by this date.
+* 07/09 - Document all [1.10 planned work items](https://github.com/onnx/onnx/milestone/5) for the release in this wiki. See [#3490](https://github.com/onnx/onnx/issues/3490) for reference. (Done)
+* 07/15 - Code freeze. All PRs must be validated and merged by this date. (TBD)
 * 07/16 - Validate all new ops with ORT. Flush CI/CD pipeline.
 * 07/19 - Resolve pipeline failures, if any, and integrate any critical late PRs.
 * 07/20 - Cut the release branch.
@@ -16,13 +16,21 @@
 * 07/30 - Complete ORT/partner/converters/community validation and approvals. Ready for release.
 * 07/31 - ONNX v1.10.0 release and announcements.
 
+## Open PRs
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
+| Function ops for `Dim` | [#3574](https://github.com/onnx/onnx/pull/3574) | TBD | Ashwini - is this effectively replaced by [#3580](https://github.com/onnx/onnx/pull/3580) |
+| Extend `Shape` op to add optional attributes start/end | [#3580](https://github.com/onnx/onnx/pull/3580) | Review| |
+| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
+| Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | Jacky. Part of [#3506](https://github.com/onnx/onnx/issues/3506) |
+| Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | Review | Ashwini - can we validate this with ORT/aarch64, Rajeev - ran pytest on Jetson. |
+| Add requirements.txt to onnx repo | [#3448](https://github.com/onnx/onnx/pull/3448) | Review | Jacky |
+| onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
+| Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
+
 ## Enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Function ops for `Dim` | PR - Rama/Ashwini? | WIP | |
-| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | TBD - Ashwini | Ambiguity around handling of duplicated indices. Perhaps best separated into two PRs (spec clarification, support accumulate). |
-| Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | |
-| Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | Review | Ashwini to check if we can validate this with ORT/aarch64, Rajeev to check other options (Jetson). |
 | Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | **Merged** | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | **Merged** | |
 | New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | **Merged** | Lot of interest in using version converters. Prefer to include in release. |
@@ -51,6 +59,7 @@
 ## Other Bugfixes & Infra improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Spec clarification for `MatMulInteger` and `QLinearMatMul` (#3585)
 | Version converter support for recursion into subgraphs | [#3474](https://github.com/onnx/onnx/pull/3474) | **Merged** | |
 | Fix shape inference for `Squeeze` without axes | [#3465](https://github.com/onnx/onnx/pull/3465) | **Merged** | |
 | Update ONNX examples to python3 | [#3450](https://github.com/onnx/onnx/pull/3450) | **Merged** | |
@@ -68,7 +77,7 @@ Note: work items captured in https://github.com/onnx/onnx/issues/3490.
 |------------------------------|:------------:|:------------:|
 | Validate Opset 15 with ORT | Rajeev Rao, Ashwini Khade | Ashwini, please provide PRs for new ops/validation in ORT |
 | Run local sanity tests | Rajeev Rao | |
-| Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen| |
+| Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | |
 | Cut v1.10 release branch | Rajeev Rao | |
 | Validate release packages | | |
 | Create release summary | Rajeev Rao | |
