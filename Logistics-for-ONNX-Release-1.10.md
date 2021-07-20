@@ -19,12 +19,9 @@
 ## Open PRs
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Function ops for `Dim` | [#3574](https://github.com/onnx/onnx/pull/3574) | TBD | Ashwini - is this effectively replaced by [#3580](https://github.com/onnx/onnx/pull/3580) |
-| Extend `Shape` op to add optional attributes start/end | [#3580](https://github.com/onnx/onnx/pull/3580) | Review| |
+| Symbolic shape inference support-3: more ops for data propagation | [#3593](https://github.com/onnx/onnx/pull/3593) | Review | Jacky |
+| Update reshape shape inference | [#3592](https://github.com/onnx/onnx/pull/3592) | Review | Ashwini |
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
-| Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | Review | Jacky. Part of [#3506](https://github.com/onnx/onnx/issues/3506) |
-| Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | Review | Ashwini - can we validate this with ORT/aarch64, Rajeev - ran pytest on Jetson. |
-| Add requirements.txt to onnx repo | [#3448](https://github.com/onnx/onnx/pull/3448) | Review | Jacky |
 | onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
 | Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
 | Update ONNX release, IR, and opset versions for v1.10.0 | [#3587](https://github.com/onnx/onnx/pull/3587) | Review | Rajeev, Ashwini, Jacky |
@@ -32,6 +29,7 @@
 ## Enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Extend `Shape` op to add optional attributes start/end | [#3580](https://github.com/onnx/onnx/pull/3580) | **Merged** | |
 | Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | **Merged** | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | **Merged** | |
 | New version converter tests | [#3344](https://github.com/onnx/onnx/pull/3344) | **Merged** | Lot of interest in using version converters. Prefer to include in release. |
@@ -41,6 +39,7 @@
 | Checker updates for model local functions | [#3569](https://github.com/onnx/onnx/pull/3569) | **Merged** | |
 | `bfloat16` support for `Pow` operator | [#3412](https://github.com/onnx/onnx/pull/3412) | **Merged** | |
 | Symbolic shapes #1 - symbol generation | [#3518](https://github.com/onnx/onnx/pull/3518) | **Merged** | [Symbolic shape inference](https://github.com/onnx/onnx/issues/3506) |
+| Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | **Merged** | |
 | Export parser methods to python | [#3540](https://github.com/onnx/onnx/pull/3540) | **Merged** | |
 | Extend model proto to include model local functions | [#3532](https://github.com/onnx/onnx/pull/3532) | **Merged** | |
 | Add new `Bernoulli` function operator | [#3431](https://github.com/onnx/onnx/pull/3431) | **Merged** | Required for HuggingFace Transformer model export from ORTModule. |
@@ -60,6 +59,8 @@
 ## Other Bugfixes & Infra improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Add requirements.txt to onnx repo | [#3448](https://github.com/onnx/onnx/pull/3448) | **Merged** | |
+| Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | **Merged** | |
 | Spec clarification for `MatMulInteger` and `QLinearMatMul` (#3585)
 | Version converter support for recursion into subgraphs | [#3474](https://github.com/onnx/onnx/pull/3474) | **Merged** | |
 | Fix shape inference for `Squeeze` without axes | [#3465](https://github.com/onnx/onnx/pull/3465) | **Merged** | |
