@@ -20,7 +20,6 @@
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Symbolic shape inference support-3: more ops for data propagation | [#3593](https://github.com/onnx/onnx/pull/3593) | Review | Jacky |
-| Update reshape shape inference | [#3592](https://github.com/onnx/onnx/pull/3592) | Review | Ashwini |
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
 | onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
 | Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
@@ -52,6 +51,7 @@
 ## Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Update `Reshape` shape inference | [#3592](https://github.com/onnx/onnx/pull/3592) | **Merged** | |
 | Fix shape inference of `Squeeze` | [#3516](https://github.com/onnx/onnx/pull/3516) | **Merged** | |
 | Add shape inference for `NonZero` | [#3364](https://github.com/onnx/onnx/pull/3364) | **Merged** | |
 | Add shape inference for dynamic `QuantizeLinear` | [#3539](https://github.com/onnx/onnx/pull/3539) | **Merged** | |
