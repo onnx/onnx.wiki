@@ -11,7 +11,7 @@
 * 07/16 - Validate all new ops with ORT. Flush CI/CD pipeline. (Ashwini?)
 * 07/19 - Resolve pipeline failures, if any, and integrate any critical late PRs. (Done)
 * 07/20 - Cut the release branch. (Done - 07/21)
-* 07/20 - Create test packages. (Done - 07/21)
+* 07/20 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/) (Done - 07/21)
 * 07/20 - Request partner validation of test packages. (WIP)
 * 07/30 - Complete ORT/partner/converters/community validation and approvals. Ready for release.
 * 07/31 - ONNX v1.10.0 release and announcements.
