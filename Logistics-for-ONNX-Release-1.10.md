@@ -7,27 +7,19 @@
 ## Timetable
 * 07/09 - Create [v1.10.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.10) with release schedule. (Done)
 * 07/09 - Document all [1.10 planned work items](https://github.com/onnx/onnx/milestone/5) for the release in this wiki. See [#3490](https://github.com/onnx/onnx/issues/3490) for reference. (Done)
-* 07/15 - Code freeze. All PRs must be validated and merged by this date. (TBD)
-* 07/16 - Validate all new ops with ORT. Flush CI/CD pipeline.
-* 07/19 - Resolve pipeline failures, if any, and integrate any critical late PRs.
-* 07/20 - Cut the release branch.
-* 07/20 - Create test packages.
-* 07/20 - Request partner validation of test packages
+* 07/15 - Code freeze. All PRs must be validated and merged by this date. (Done)
+* 07/16 - Validate all new ops with ORT. Flush CI/CD pipeline. (Ashwini?)
+* 07/19 - Resolve pipeline failures, if any, and integrate any critical late PRs. (Done)
+* 07/20 - Cut the release branch. (Done - 07/21)
+* 07/20 - Create test packages. (Done - 07/21)
+* 07/20 - Request partner validation of test packages. (WIP)
 * 07/30 - Complete ORT/partner/converters/community validation and approvals. Ready for release.
 * 07/31 - ONNX v1.10.0 release and announcements.
-
-## Open PRs
-| Description | PR | Status | Notes |      
-|--------------------------------------|:------:|:------------:|:------------:|
-| Symbolic shape inference support-3: more ops for data propagation | [#3593](https://github.com/onnx/onnx/pull/3593) | Review | Jacky |
-| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
-| onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
-| Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
-| Update ONNX release, IR, and opset versions for v1.10.0 | [#3587](https://github.com/onnx/onnx/pull/3587) | Review | Rajeev, Ashwini, Jacky |
 
 ## Enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Update ONNX release, IR, and opset versions for v1.10.0 | [#3587](https://github.com/onnx/onnx/pull/3587) | **Merged** | |
 | Extend `Shape` op to add optional attributes start/end | [#3580](https://github.com/onnx/onnx/pull/3580) | **Merged** | |
 | Add new operators for `Optional` type | [#3567](https://github.com/onnx/onnx/pull/3567) | **Merged** | `Optional()`, `OptionalHasElement`, `OptionalGetElement` - for enabling export of customer models with optional type. |
 | Add new `CastLike` function operator | [#3558](https://github.com/onnx/onnx/pull/3558) | **Merged** | |
@@ -39,6 +31,7 @@
 | `bfloat16` support for `Pow` operator | [#3412](https://github.com/onnx/onnx/pull/3412) | **Merged** | |
 | Symbolic shapes #1 - symbol generation | [#3518](https://github.com/onnx/onnx/pull/3518) | **Merged** | [Symbolic shape inference](https://github.com/onnx/onnx/issues/3506) |
 | Symbolic shapes #2 - data propagation | [#3551](https://github.com/onnx/onnx/pull/3551) | **Merged** | |
+| Symbolic shape inference support-3: more ops for data propagation | [#3593](https://github.com/onnx/onnx/pull/3593) | **Merged** | |
 | Export parser methods to python | [#3540](https://github.com/onnx/onnx/pull/3540) | **Merged** | |
 | Extend model proto to include model local functions | [#3532](https://github.com/onnx/onnx/pull/3532) | **Merged** | |
 | Add new `Bernoulli` function operator | [#3431](https://github.com/onnx/onnx/pull/3431) | **Merged** | Required for HuggingFace Transformer model export from ORTModule. |
@@ -59,6 +52,7 @@
 ## Other Bugfixes & Infra improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| Make symbol generation optional | [#3599](https://github.com/onnx/onnx/pull/3599) | **Merged** | |
 | Add requirements.txt to onnx repo | [#3448](https://github.com/onnx/onnx/pull/3448) | **Merged** | |
 | Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | **Merged** | |
 | Spec clarification for `MatMulInteger` and `QLinearMatMul` (#3585)
@@ -72,17 +66,22 @@
 | Add README contents to package description | [#3376](https://github.com/onnx/onnx/pull/3376) | **Merged** | |
 | Bugfix for proto utils and update checker error messages | [#3373](https://github.com/onnx/onnx/pull/3373) | **Merged**| |
 
-Note: work items captured in https://github.com/onnx/onnx/issues/3490.
+## Skipped PRs
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
+| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
+| onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
+| Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
 
 ## Work items
 | Description | Owner | Status
 |------------------------------|:------------:|:------------:|
 | Validate Opset 15 with ORT | Rajeev Rao, Ashwini Khade | Ashwini, please provide PRs for new ops/validation in ORT |
-| Run local sanity tests | Rajeev Rao | |
-| Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | |
-| Cut v1.10 release branch | Rajeev Rao | |
-| Validate release packages | | |
+| Run local sanity tests | Rajeev Rao | Done |
+| Cut v1.10 release branch | Rajeev Rao | Done |
+| Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | WIP |
 | Create release summary | Rajeev Rao | |
+| Validate release packages | Rajeev Rao | |
 
 ## Summary - operator updates for opset 15
 | Op Name | Description |Validation status | ONNX PR 
