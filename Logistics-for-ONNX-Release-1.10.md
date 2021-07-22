@@ -12,11 +12,22 @@
 * 07/19 - Resolve pipeline failures, if any, and integrate any critical late PRs. (Done)
 * 07/20 - Cut the release branch. (Done - 07/21)
 * 07/20 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/) (Done - 07/21)
-* 07/20 - Request partner validation of test packages. (WIP)
-* 07/30 - Complete ORT/partner/converters/community validation and approvals. Ready for release.
+* 07/20 - Request partner validation of test packages. (Done)
+* 07/30 - Complete ORT/partner/converters/community validation and approvals. Ready for release. (WIP)
 * 07/31 - ONNX v1.10.0 release and announcements.
 
-## Enhancements
+## Changelog
+
+### Operator updates in opset 15
+| Op Name | Description |Validation status | ONNX PR 
+|---------|:-------------------------:|:------------:|:------------:|
+| `Optional` | Add new operators for `Optional` type | N/A | [#3567](https://github.com/onnx/onnx/pull/3567) |
+| `CastLike` | Add new `CastLike` function operator | N/A | [#3558](https://github.com/onnx/onnx/pull/3558) |
+| `Bernoulli` | Add new `Bernoulli` function operator | N/A | [#3431](https://github.com/onnx/onnx/pull/3431) |
+| `Scatter`/`Gather` | Accumulate for `Scatter`/`Gather` | N/A | [#3484](https://github.com/onnx/onnx/pull/3484) |
+| `Pow` | `bfloat16` support for `Pow` operator | N/A | [#3412](https://github.com/onnx/onnx/pull/3412) |
+
+### New functionality
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Update ONNX release, IR, and opset versions for v1.10.0 | [#3587](https://github.com/onnx/onnx/pull/3587) | **Merged** | |
@@ -41,7 +52,7 @@
 | Extend `strict_model` for ONNX checker | [#3348](https://github.com/onnx/onnx/pull/3348) | **Merged** | |
 | Introduce `SparseTensor` type | [#3398](https://github.com/onnx/onnx/pull/3398) | **Merged** | |
 
-## Shape inference enhancements
+### Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Update `Reshape` shape inference | [#3592](https://github.com/onnx/onnx/pull/3592) | **Merged** | |
@@ -49,7 +60,7 @@
 | Add shape inference for `NonZero` | [#3364](https://github.com/onnx/onnx/pull/3364) | **Merged** | |
 | Add shape inference for dynamic `QuantizeLinear` | [#3539](https://github.com/onnx/onnx/pull/3539) | **Merged** | |
 
-## Other Bugfixes & Infra improvements
+### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Make symbol generation optional | [#3599](https://github.com/onnx/onnx/pull/3599) | **Merged** | |
@@ -66,37 +77,40 @@
 | Add README contents to package description | [#3376](https://github.com/onnx/onnx/pull/3376) | **Merged** | |
 | Bugfix for proto utils and update checker error messages | [#3373](https://github.com/onnx/onnx/pull/3373) | **Merged**| |
 
-## Skipped PRs
+### Skipped PRs
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
 | onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
 | Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
 
-## Work items
+## Summary
+
+### Work items
 | Description | Owner | Status
 |------------------------------|:------------:|:------------:|
 | Validate Opset 15 with ORT | Rajeev Rao, Ashwini Khade | Ashwini, please provide PRs for new ops/validation in ORT |
 | Run local sanity tests | Rajeev Rao | Done |
 | Cut v1.10 release branch | Rajeev Rao | Done |
-| Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | WIP |
+| Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | Done |
+| Partner validation of test packages | | | 
 | Create release summary | Rajeev Rao | |
-| Validate release packages | Rajeev Rao | |
+| Publish ONNX v1.10.0 | Rajeev Rao | |
 
-## Summary - operator updates for opset 15
-| Op Name | Description |Validation status | ONNX PR 
-|---------|:-------------------------:|:------------:|:------------:|
-| `Optional` | Add new operators for `Optional` type | N/A | [#3567](https://github.com/onnx/onnx/pull/3567) |
-| `CastLike` | Add new `CastLike` function operator | N/A | [#3558](https://github.com/onnx/onnx/pull/3558) |
-| `Bernoulli` | Add new `Bernoulli` function operator | N/A | [#3431](https://github.com/onnx/onnx/pull/3431) |
-| `Scatter`/`Gather` | Accumulate for `Scatter`/`Gather` | N/A | [#3484](https://github.com/onnx/onnx/pull/3484) |
-| `Pow` | `bfloat16` support for `Pow` operator | N/A | [#3412](https://github.com/onnx/onnx/pull/3412) |
+### Partner validation requests
+* [pytorch](https://github.com/pytorch/pytorch/issues/62039) - WIP
+* [onx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/952) - WIP
+* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/1623) - WIP
+* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues/688) - WIP
+* [onnxmltools](https://github.com/onnx/onnxmltools/issues/483) - WIP
+* [keras-onnx](https://github.com/onnx/keras-onnx/issues/734) - WIP
+* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/720) - WIP
+* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/587) - WIP
 
-## TODO: Add manual verification into pipelines
+### TODO: Add manual verification into pipelines
 The following testing can be added into release pipelines after producing the wheel to let release manager be aware.
 1. Test with the latest ORT with onnx/test/test_with_ort.py
 2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one.
-
 
 ## ONNX v1.10.0 Release Notes
 
