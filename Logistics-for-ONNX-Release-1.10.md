@@ -85,37 +85,37 @@
 ### Skipped PRs
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ashwini - do we keep this? Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
-| onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Jacky. Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
-| Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | Ashwini |
+| Accumulate for Scatter/Gather | [#3484](https://github.com/onnx/onnx/pull/3484) | Review | Ambiguity around handling of duplicated indices; perhaps best separated into two PRs (spec clarification, support accumulate). |
+| onnx_proto symbols visibility clean-up | [#3371](https://github.com/onnx/onnx/pull/3371) | Review | Part of [#3319](https://github.com/onnx/onnx/issues/3319) |
+| Experimental operator debug spew to std::cerr | [#2239](https://github.com/onnx/onnx/issues/2239) | Review | |
+
+### TODO: Add manual verification into pipelines
+The following testing can be added into release pipelines after producing the wheel to let release manager be aware.
+1. Test with the latest ORT with onnx/test/test_with_ort.py
+2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one.
 
 ## Summary
 
 ### Work items
 | Description | Owner | Status
 |------------------------------|:------------:|:------------:|
-| Validate Opset 15 with ORT | Rajeev Rao, Ashwini Khade | Ashwini, please provide PRs for new ops/validation in ORT |
 | Run local sanity tests | Rajeev Rao | Done |
 | Cut v1.10 release branch | Rajeev Rao | Done |
 | Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | Done |
-| Partner validation of test packages | | | 
+| Partner validation of test packages | Various | WIP | 
+| Validate Opset 15 with ORT | Ashwini Khade | Ashwini to update status on wiki |
 | Create release summary | Rajeev Rao | |
 | Publish ONNX v1.10.0 | Rajeev Rao | |
 
 ### Partner validation requests
-* [pytorch](https://github.com/pytorch/pytorch/issues/62039) - WIP
-* [onx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/952) - WIP
-* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/1623) - WIP
-* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues/688) - WIP
-* [onnxmltools](https://github.com/onnx/onnxmltools/issues/483) - WIP
-* [keras-onnx](https://github.com/onnx/keras-onnx/issues/734) - WIP
-* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/720) - WIP
-* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/587) - WIP
-
-### TODO: Add manual verification into pipelines
-The following testing can be added into release pipelines after producing the wheel to let release manager be aware.
-1. Test with the latest ORT with onnx/test/test_with_ort.py
-2. Test with different versions of dependencies (protobuf, numpy). Take protobuf as an example: test with 3.11.3 and the latest one.
+* [pytorch](https://github.com/pytorch/pytorch/issues/62039) - WIP (Gary, Microsoft)
+* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/952) - **Verified** (Tom/Guenther, Microsoft)
+* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/1623) - **Verified** (Chin, IBM)
+* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues/688) - **Verified** (Xavier, Microsoft)
+* [onnxmltools](https://github.com/onnx/onnxmltools/issues/483) - **Verified** (Xavier, Microsoft)
+* [keras-onnx](https://github.com/onnx/keras-onnx/issues/734) - **Verified** (Tom/Faith, Microsoft)
+* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/720) - **Verified** (Rajeev, NVidia)
+* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/587) - Pinged for update
 
 ## ONNX v1.10.0 Release Notes
 
