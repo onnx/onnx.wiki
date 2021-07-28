@@ -67,6 +67,7 @@
 ### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
+| `make_sequence_value_info` API alias for backwards compatibility | [#3612](https://github.com/onnx/onnx/pull/3612) | **Review** | Ashwini, Jacky |
 | Make symbol generation optional | [#3599](https://github.com/onnx/onnx/pull/3599) | **Merged** | |
 | Add requirements.txt to onnx repo | [#3448](https://github.com/onnx/onnx/pull/3448) | **Merged** | |
 | Add aarch64 wheel build support | [#3414](https://github.com/onnx/onnx/pull/3414) | **Merged** | |
