@@ -29,6 +29,7 @@
 | `CastLike` | Add new `CastLike` function operator | Done PR(https://github.com/microsoft/onnxruntime/pull/8458) | [#3558](https://github.com/onnx/onnx/pull/3558) |
 | `Bernoulli` | Add new `Bernoulli` function operator | The test data is for informational purposes only. Validated the function expansion in ort. PR (https://github.com/microsoft/onnxruntime/pull/8458) | [#3431](https://github.com/onnx/onnx/pull/3431) |
 | `Pow` | `bfloat16` support for `Pow` operator | No changes to test data. Only data type addition. | [#3412](https://github.com/onnx/onnx/pull/3412) |
+| `Shape` | Extend shape op to return slice| Done (https://github.com/microsoft/onnxruntime/pull/8442)| [#3412](https://github.com/onnx/onnx/pull/3580) |
 
 ### New functionality
 | Description | PR | Status | Notes |      
