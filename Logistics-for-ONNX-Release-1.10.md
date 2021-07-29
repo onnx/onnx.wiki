@@ -26,10 +26,9 @@
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
 | `Optional` | Add new operators for `Optional` type | N/A | [#3567](https://github.com/onnx/onnx/pull/3567) |
-| `CastLike` | Add new `CastLike` function operator | N/A | [#3558](https://github.com/onnx/onnx/pull/3558) |
-| `Bernoulli` | Add new `Bernoulli` function operator | N/A | [#3431](https://github.com/onnx/onnx/pull/3431) |
-| `Scatter`/`Gather` | Accumulate for `Scatter`/`Gather` | N/A | [#3484](https://github.com/onnx/onnx/pull/3484) |
-| `Pow` | `bfloat16` support for `Pow` operator | N/A | [#3412](https://github.com/onnx/onnx/pull/3412) |
+| `CastLike` | Add new `CastLike` function operator | Done PR(https://github.com/microsoft/onnxruntime/pull/8458) | [#3558](https://github.com/onnx/onnx/pull/3558) |
+| `Bernoulli` | Add new `Bernoulli` function operator | The test data is for informational purposes only. Validated the function expansion in ort. PR (https://github.com/microsoft/onnxruntime/pull/8458) | [#3431](https://github.com/onnx/onnx/pull/3431) |
+| `Pow` | `bfloat16` support for `Pow` operator | No changes to test data. Only data type addition. | [#3412](https://github.com/onnx/onnx/pull/3412) |
 
 ### New functionality
 | Description | PR | Status | Notes |      
