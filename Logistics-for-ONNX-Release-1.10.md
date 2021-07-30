@@ -123,21 +123,66 @@ ONNX v1.10.0 is now available with exciting new features! We would like to thank
 Please visit [onnx.ai](https://onnx.ai) to learn more about ONNX and associated projects.
 
 # Key Updates
+- Added new `Optional` and `SparseTensor` types https://github.com/onnx/onnx/pull/3407 https://github.com/onnx/onnx/pull/3398
+- Shape inference enhancements for `Reshape`, `Squeeze`, `NonZero` and `QuantizeLinear`
+- Introduce symbolic shape inference support https://github.com/onnx/onnx/issues/3506
+- New version converter tests https://github.com/onnx/onnx/pull/3344
+- Add aarch64 wheel build support https://github.com/onnx/onnx/pull/3414
+- Update ONNX IR version to 8 and opset version to 15 https://github.com/onnx/onnx/pull/3587
 
 ## Opset version 15
-[call out new ops vs updated ops and functions]
+- New function operators:
+	- [Bernoulli](https://github.com/onnx/onnx/blob/master/docs/Operators.md#Bernoulli) https://github.com/onnx/onnx/pull/3431
+	- [CastLike](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#CastLike-15) https://github.com/onnx/onnx/pull/3558
+- Add new operators for Optional type https://github.com/onnx/onnx/pull/3567
+	- [Optional](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#optional-15)
+	- [OptionalGetElement](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#optionalgetelement-15)
+	- [OptionalHasElement](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#optionalhaselement-15)
+- Add additional type constraints in [BatchNormalization](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#BatchNormalization-15)
+	- `scale` and `bias` https://github.com/onnx/onnx/pull/3545
+	- `variance` and `mean` https://github.com/onnx/onnx/pull/3415
+- Add `bfloat16` support for [Pow](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#Pow-15) https://github.com/onnx/onnx/pull/3412
+- Extend [Shape](https://github.com/onnx/onnx/blob/master/docs/Changelog.md#Shape-15) to return a slice using optional attributes `start`,`end`. https://github.com/onnx/onnx/pull/3580
 
 ## API
-[any changes affecting ONNX APIs]
+- Symbolic shape inference support https://github.com/onnx/onnx/issues/3506
+	- Symbol generation https://github.com/onnx/onnx/pull/3518
+	- Data propagation https://github.com/onnx/onnx/pull/3551 https://github.com/onnx/onnx/pull/3593
+- Shape inference enhancements
+	- Add shape inference for `NonZero` https://github.com/onnx/onnx/pull/3364
+	- Add shape inference for dynamic `QuantizeLinear` https://github.com/onnx/onnx/pull/3539
+	- Update `Reshape` shape inference https://github.com/onnx/onnx/pull/3592
+	- Fix shape inference for `Squeeze` https://github.com/onnx/onnx/pull/3516
+    - Fix shape inference for `Squeeze` without axes https://github.com/onnx/onnx/pull/3465
+- Expose model parser API in Python (`onnx.parser`) https://github.com/onnx/onnx/pull/3540
+- Extend model proto to include model local functions https://github.com/onnx/onnx/pull/3532
+- Specify population variance for `BatchNormalization` https://github.com/onnx/onnx/pull/3402
 
 ## Infrastructure
-[any architectural or infra related changes, including CIs, tests, etc]
+- Update protobuf version to 3.16 https://github.com/onnx/onnx/pull/3571
+- Add README contents to package description https://github.com/onnx/onnx/pull/3376
+- Add requirements.txt to onnx repo https://github.com/onnx/onnx/pull/3448
+- Add aarch64 wheel build support https://github.com/onnx/onnx/pull/3414
+- Version converter support for recursion into subgraphs https://github.com/onnx/onnx/pull/3474
+- Update ONNX examples to python3 https://github.com/onnx/onnx/pull/3450
 
 ## Bug fixes
-[list of notable bug fixes not covered in sections above]
+- `make_sequence_value_info` API alias for backwards compatibility https://github.com/onnx/onnx/pull/3612
+- Make symbol generation optional https://github.com/onnx/onnx/pull/3599
+- Spec clarification for `MatMulInteger` and `QLinearMatMul` https://github.com/onnx/onnx/pull/3585
+- Extend `strict_model` for ONNX checker https://github.com/onnx/onnx/pull/3348
+- Add `UnionShape` for `SparseTensor` https://github.com/onnx/onnx/pull/3461
+- Update specification documentation for model local functions https://github.com/onnx/onnx/pull/3575
+- Always set the output of `Shape` to be rank-1 https://github.com/onnx/onnx/pull/3394
+- `BatchNormalization` outputs updated for training mode https://github.com/onnx/onnx/pull/3379
+- Bugfix for proto utils and update checker error messages https://github.com/onnx/onnx/pull/3373
+- Fix compilation warnings https://github.com/onnx/onnx/pull/3616
 
-# Notes
-[known issues/workarounds, installation/usage changes, dependency updates, etc]
+# Installation
+You can simply pip upgrade using the `pip install onnx` --upgrade or build from source following the instructions on Github.
+
+# Notes 
+- Be aware of protobuf version gap issue (like building onnx with protobuf>=3.12 is not compatible with older protobuf)
 
 # Contributors
 Thanks to these individuals for their contributions in this release:
