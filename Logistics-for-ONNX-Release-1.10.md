@@ -13,7 +13,7 @@
 * 07/20 - Cut the release branch. (Done - 07/21)
 * 07/20 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/) (Done - 07/21)
 * 07/20 - Request partner validation of test packages. (Done - 07/21)
-* 07/30 - Complete ORT/partner/converters/community validation and approvals. (WIP)
+* 07/30 - Complete ORT/partner/converters/community validation and approvals. (Done - 07/30)
 * 07/30 - ONNX v1.10.0 release and announcements.
 
 ### References
@@ -102,20 +102,20 @@ The following testing can be added into release pipelines after producing the wh
 | Run local sanity tests | Rajeev Rao | Done |
 | Cut v1.10 release branch | Rajeev Rao | Done |
 | Validate PyPI test packages | Rajeev Rao, Ashwini Khade, Jacky Chen | Done |
-| Partner validation of test packages | Various | WIP | 
-| Validate Opset 15 with ORT | Ashwini Khade | Ashwini to update status on wiki |
-| Create release summary | Rajeev Rao | |
+| Partner validation of test packages | Various | Done | 
+| Validate Opset 15 with ORT | Ashwini Khade | Ashwini Khade | Done |
+| Create release summary | Rajeev Rao | Done |
 | Publish ONNX v1.10.0 | Rajeev Rao | |
 
 ### Partner validation requests
-* [pytorch](https://github.com/pytorch/pytorch/issues/62039) - WIP (Gary, Microsoft)
+* [pytorch](https://github.com/pytorch/pytorch/issues/62039) - **Verified** (Gary, Microsoft)
 * [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/952) - **Verified** (Tom/Guenther, Microsoft)
 * [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/1623) - **Verified** (Chin, IBM)
 * [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues/688) - **Verified** (Xavier, Microsoft)
 * [onnxmltools](https://github.com/onnx/onnxmltools/issues/483) - **Verified** (Xavier, Microsoft)
 * [keras-onnx](https://github.com/onnx/keras-onnx/issues/734) - **Verified** (Tom/Faith, Microsoft)
 * [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/720) - **Verified** (Rajeev, NVidia)
-* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/587) - Pinged for update
+* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/587) - No update
 
 ## ONNX v1.10.0 Release Notes
 
