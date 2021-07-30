@@ -179,7 +179,7 @@ Please visit [onnx.ai](https://onnx.ai) to learn more about ONNX and associated 
 - Fix compilation warnings https://github.com/onnx/onnx/pull/3616
 
 # Installation
-You can simply pip upgrade using the `pip install onnx` --upgrade or build from source following the instructions on Github.
+You can upgrade to the latest release using `pip install onnx --upgrade` or build from source following the README [instructions](https://github.com/onnx/onnx/tree/rel-1.10.0#build-onnx-from-source).
 
 # Notes 
 - Be aware of protobuf version gap issue (like building onnx with protobuf>=3.12 is not compatible with older protobuf)
