@@ -30,6 +30,7 @@
 | `Bernoulli` | Add new `Bernoulli` function operator | The test data is for informational purposes only. Validated the function expansion in ort. PR (https://github.com/microsoft/onnxruntime/pull/8458) | [#3431](https://github.com/onnx/onnx/pull/3431) |
 | `Pow` | `bfloat16` support for `Pow` operator | No changes to test data. Only data type addition. | [#3412](https://github.com/onnx/onnx/pull/3412) |
 | `Shape` | Extend shape op to return slice| Done (https://github.com/microsoft/onnxruntime/pull/8442)| [#3412](https://github.com/onnx/onnx/pull/3580) |
+|`BatchNormalization| add additional type constraints for scale and bias in BN || [#3545](https://github.com/onnx/onnx/pull/3545) |
 
 ### New functionality
 | Description | PR | Status | Notes |      
