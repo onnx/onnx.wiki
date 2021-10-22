@@ -185,6 +185,24 @@ You can upgrade to the latest release using `pip install onnx --upgrade` or buil
 # Notes 
 - Be aware of protobuf version gap issue (like building onnx with protobuf>=3.12 is not compatible with older protobuf)
 
+## ONNX v1.10.1 Release Notes
+
+ONNX v1.10.1 is a patch release based on v1.10.0.
+
+Bug fix:
+
+* Include requirements.txt in source distribution ([#3623](https://github.com/onnx/onnx/pull/3623))
+
+## ONNX v1.10.2 Release Notes
+
+ONNX v1.10.2 is a patch release based on v1.10.1.
+
+Bug fixes included:
+
+* Fix compilation error on older compilers ([#3683](https://github.com/onnx/onnx/pull/3683))
+* Stricter check for Shape's input: check input type ([#3757](https://github.com/onnx/onnx/pull/3757))
+* Fix Linux aarch64 CI failure due to the latest pytest ([#3736](https://github.com/onnx/onnx/pull/3736))
+
 # Contributors
 Thanks to these individuals for their contributions in this release:
 @jcwchen, @askhade, @gramalingam, @neginraoof, @matteosal, @postrational, @garymm, @yuslepukhin, @fdwr, @jackwish, @manbearian, @etusien, @impactaky, @rajeevsrao, @prasanthpul, @take-cheeze, @chudegao, @mindest, @yufenglee, @annajung, @hwangdeyu, @calvinmccarter-at-lightmatter, @ashbhandare, @xuzijian629, @IceTDrinker, @mrry
