@@ -14,7 +14,7 @@
 * 01/31+ - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/)
 * 01/31+ - Request partner validation of test packages.
 * 01/31+ - Complete ORT/partner/converters/community validation and approvals.
-* 01/31+ - ONNX v1.10.0 release and announcements.
+* 01/31+ - ONNX v1.11.0 release and announcements.
 
 ### References
 * [Work items for ONNX 1.11.0](TBD)
@@ -48,7 +48,7 @@ The following testing can be added into release pipelines after producing the wh
 | Partner validation of test packages | Various | NOT STARTED | 
 | Validate Opset 16 with ORT | Liqun Fu | NOT STARTED |
 | Create release summary | Liqun Fu | NOT STARTED |
-| Publish ONNX v1.10.0 | Liqun Fu | |
+| Publish ONNX v1.11.0 | Liqun Fu | |
 
 ### Partner validation requests
 * [pytorch](https://github.com/pytorch/pytorch/issues/TBD)
