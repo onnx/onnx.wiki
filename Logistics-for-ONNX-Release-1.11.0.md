@@ -60,6 +60,7 @@
 | Enhance shape inference: ParseData/Transpose/QuantizeLinear | [#3806](https://github.com/onnx/onnx/pull/3806) | **Merged** | jcwchen |
 | Honor existing dim_param in shape inference | [#3896](https://github.com/onnx/onnx/pull/3896) | **Merged** | shinh |
 | Shapeinf for functions | [#3722](https://github.com/onnx/onnx/pull/3722) | **Merged** | askhade |
+| Use symbolic input for shape inference of ConstantOfShape | [#3784](https://github.com/onnx/onnx/pull/3784) | **Merged** | xuzijian629 |
 
 
 ### Bugfixes and infrastructure improvements
@@ -79,6 +80,13 @@
 | Fix weekly/Linux CI failures: correct skip list and remove old numpy related code | [#3916](https://github.com/onnx/onnx/pull/3916) | **Merged** | jcwchen |
 | Fix old ConvTranspose shape inference and softmax upgrader | [#3893](https://github.com/onnx/onnx/pull/3893) | **Merged** | matteosal |
 | Fix Linux i686 Release CI failure due to the latest NumPy | [#3918](https://github.com/onnx/onnx/pull/3918) | **Merged** | jcwchen |
+| Simplify function definition of context-dependent functions | [#3882](https://github.com/onnx/onnx/pull/3882) | **Merged** | gramalingam |
+| Migration to using main branch | [#3925](https://github.com/onnx/onnx/pull/3925) | **Merged** | jcwchen |
+| Append dim even both dim value and param are not set | [#3828](https://github.com/onnx/onnx/pull/3828) | **Merged** | xuzijian629 |
+| Bump to 10.15 in AzurePipeline because 10.14 was deprecated | [#3941](https://github.com/onnx/onnx/pull/3941) | **Merged** | jcwchen |
+| six: remove all references | [#3926](https://github.com/onnx/onnx/pull/3926) | **Merged** | stillmatic |
+| for issue 3849 to confirm that type check is performed during checker | [#3902](https://github.com/onnx/onnx/pull/3902) | **Merged** | liqunfu |
+| Remove testing ort-nightly for Mac Python 3.6 due to unsupported ort-nightly | [#3953](https://github.com/onnx/onnx/pull/3953) | **Merged** | jcwchen |
 
 ### Documentation update
 | Description | PR | Status | Notes |      
@@ -89,6 +97,7 @@
 | Sync build documentation in CONTRIBUTING.md | [#3859](https://github.com/onnx/onnx/pull/3859) | **Merged** | jcwchen |
 | [CI][Doc] Add CI Pipelines doc/node tests verification | [#3780](https://github.com/onnx/onnx/pull/3780) | **Merged** | jcwchen |
 | Remind release manager to remove old onnx-weekly packages after release | [#3923](https://github.com/onnx/onnx/pull/3923) | **Merged** | jcwchen |
+| Fix the bug of shape in docs | [#3927](https://github.com/onnx/onnx/pull/3927) | **Merged** | namasikanam |
 
 
 ### Skipped PRs (DBT)
