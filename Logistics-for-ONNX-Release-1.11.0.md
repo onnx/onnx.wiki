@@ -20,12 +20,25 @@
 * [Work items for ONNX 1.11.0](TBD)
 * [Drafting ONNX Releases](https://github.com/onnx/onnx/blob/master/docs/OnnxReleases.md)
 
+
 ## Changelog
 
 ### Operator updates in opset 16
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
 | `GridSample` | Add new operator | (TBD) | https://github.com/onnx/onnx/pull/3557
+| `Identity` | Add optional type support | (TBD) | https://github.com/onnx/onnx/pull/3607
+| `If` | Add optional data type support for output | (TBD) | https://github.com/onnx/onnx/pull/3607
+| `LeakyRelu` | Add bfloat16 type support | (TBD) | https://github.com/onnx/onnx/pull/3960
+| `Loop` | Add optional data type support for initial value and output | (TBD) | https://github.com/onnx/onnx/pull/3607
+| `PRelu` | Add bfloat16 type support | (TBD) | https://github.com/onnx/onnx/pull/3960
+| `RoiAlign` | add an attribute coordinate_transformation_mode, correct the default behavior | (TBD) | https://github.com/onnx/onnx/pull/3625
+| `Scan` | Add bfloat16 type support for output | (TBD) | https://github.com/onnx/onnx/pull/3960
+| `ScatterElements` | Add reduction attribute | (TBD) | https://github.com/onnx/onnx/pull/3484
+| `ScatterND` | Add reduction attribute | (TBD) | https://github.com/onnx/onnx/pull/3484
+| `Where` | Extend Where op to permit bfloat16 types | (TBD) | https://github.com/onnx/onnx/pull/3738
+| `GreaterOrEqual` | Add bfloat16 type support | (TBD) | https://github.com/onnx/onnx/pull/3960
+| `LessOrEqual` | Add bfloat16 type support | (TBD) | https://github.com/onnx/onnx/pull/3960
 
 ### New functionality (TBD)
 
