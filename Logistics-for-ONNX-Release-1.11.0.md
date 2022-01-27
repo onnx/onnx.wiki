@@ -87,6 +87,12 @@
 | six: remove all references | [#3926](https://github.com/onnx/onnx/pull/3926) | **Merged** | stillmatic |
 | for issue 3849 to confirm that type check is performed during checker | [#3902](https://github.com/onnx/onnx/pull/3902) | **Merged** | liqunfu |
 | Remove testing ort-nightly for Mac Python 3.6 due to unsupported ort-nightly | [#3953](https://github.com/onnx/onnx/pull/3953) | **Merged** | jcwchen |
+| mypy: update to 0.760 and remove vendored protobuf stubs | [#3939](https://github.com/onnx/onnx/pull/3939) | **Merged** | stillmatic |
+| Upgrade Windows version in AzurePipeline since 2017 was dep | [#3957](https://github.com/onnx/onnx/pull/3957) | **Merged** | jcwchen |
+| Version converter for Softmax should not produce empty shape | [#3861](https://github.com/onnx/onnx/pull/3861) | **Merged** | jcwchen |
+| Fix Cppcheck warning about memset on NULL backend_ids | [#3970](https://github.com/onnx/onnx/pull/3970) | **Merged** | cjvolzka |
+| Bugfix extractor misses local functions | [#3954](https://github.com/onnx/onnx/pull/3954) | **Merged** | liqunfu |
+| Add bfloat16 type to a few ops missing it | [#3960](https://github.com/onnx/onnx/pull/3960) | **Merged** | gramalingam |
 
 ### Documentation update
 | Description | PR | Status | Notes |      
@@ -98,6 +104,9 @@
 | [CI][Doc] Add CI Pipelines doc/node tests verification | [#3780](https://github.com/onnx/onnx/pull/3780) | **Merged** | jcwchen |
 | Remind release manager to remove old onnx-weekly packages after release | [#3923](https://github.com/onnx/onnx/pull/3923) | **Merged** | jcwchen |
 | Fix the bug of shape in docs | [#3927](https://github.com/onnx/onnx/pull/3927) | **Merged** | namasikanam |
+| Clean up README | [#3961](https://github.com/onnx/onnx/pull/3961) | **Merged** | garymm |
+| Remove documentation about Python 2 | [#3963](https://github.com/onnx/onnx/pull/3963) | **Merged** | garymm |
+
 
 
 ### Skipped PRs (DBT)
