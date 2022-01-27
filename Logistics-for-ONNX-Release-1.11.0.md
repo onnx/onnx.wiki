@@ -49,8 +49,26 @@
 ### New functionality (TBD)
 
 ### Shape inference enhancements (TBD)
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
+| Extend optional type inference | [#3756](https://github.com/onnx/onnx/pull/3756) | **Merged** | neginraoof |
 
-### Bugfixes and infrastructure improvements (TBD)
+
+### Bugfixes and infrastructure improvements
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
+| Use MSVC Runtime as dll for official ONNX Windows release | [#3644](https://github.com/onnx/onnx/pull/3644) | **Merged** | jcwchen |
+| Simplify common version converter adapter design patterns | [#3761](https://github.com/onnx/onnx/pull/3761) | **Merged** | gramalingam |
+| Use scalar for OneHot's depth to prevent confusion | [#3774](https://github.com/onnx/onnx/pull/3774) | **Merged** | jcwchen |
+| Correct wrong subgraph test example for If operator | [#3798](https://github.com/onnx/onnx/pull/3798) | **Merged** | jcwchen |
+| [Dup] Add SpaceToDepth test cases | [#3786](https://github.com/onnx/onnx/pull/3786) | **Merged** | jcwchen |
+
+### Documentation update
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
+| ONNX Hub Docs | [#3712](https://github.com/onnx/onnx/pull/3712) | **Merged** | mhamilton723 |
+| Clarify definition of a tensor in IR docs | [#3792](https://github.com/onnx/onnx/pull/3792) | **Merged** | TomWildenhain-Microsoft |
+
 
 ### Skipped PRs (DBT)
 
