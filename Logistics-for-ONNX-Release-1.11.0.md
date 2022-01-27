@@ -47,11 +47,19 @@
 | `TreeEnsembleRegressor` | support tensor as attributes | (TBD) | https://github.com/onnx/onnx/pull/3897
 
 ### New functionality (TBD)
+| Description | PR | Status | Notes |      
+|--------------------------------------|:------:|:------------:|:------------:|
+| Add compose utils | [#3820](https://github.com/onnx/onnx/pull/3820) | **Merged** | jantonguirao |
 
 ### Shape inference enhancements (TBD)
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Extend optional type inference | [#3756](https://github.com/onnx/onnx/pull/3756) | **Merged** | neginraoof |
+| Make shape inference handle MapProto | [#3772](https://github.com/onnx/onnx/pull/3772) | **Merged** | jcwchen |
+| Improve rank inference for Expand op | [#3807](https://github.com/onnx/onnx/pull/3807) | **Merged** | TomWildenhain-Microsoft |
+| Enhance shape inference: ParseData/Transpose/QuantizeLinear | [#3806](https://github.com/onnx/onnx/pull/3806) | **Merged** | jcwchen |
+| Honor existing dim_param in shape inference | [#3896](https://github.com/onnx/onnx/pull/3896) | **Merged** | shinh |
+| Shapeinf for functions | [#3722](https://github.com/onnx/onnx/pull/3722) | **Merged** | askhade |
 
 
 ### Bugfixes and infrastructure improvements
@@ -62,12 +70,25 @@
 | Use scalar for OneHot's depth to prevent confusion | [#3774](https://github.com/onnx/onnx/pull/3774) | **Merged** | jcwchen |
 | Correct wrong subgraph test example for If operator | [#3798](https://github.com/onnx/onnx/pull/3798) | **Merged** | jcwchen |
 | [Dup] Add SpaceToDepth test cases | [#3786](https://github.com/onnx/onnx/pull/3786) | **Merged** | jcwchen |
+| Fix error in Pad op convert | [#3778](https://github.com/onnx/onnx/pull/3778) | **Merged** | liuyu21 |
+| Fix some examples for ArgMax | [#3851](https://github.com/onnx/onnx/pull/3851) | **Merged** | yihonglyu |
+| Shape inference should not propagate missing optional outputs | [#3815](https://github.com/onnx/onnx/pull/3815) | **Merged** | jcwchen |
+| Check negative index for attributes of Slice-1 | [#3810](https://github.com/onnx/onnx/pull/3810) | **Merged** | jcwchen |
+| Cleanup type cast related warnings | [#3801](https://github.com/onnx/onnx/pull/3801) | **Merged** | gongsu832 |
+| replace whitelist by safelist | [#3900](https://github.com/onnx/onnx/pull/3900) | **Merged** | AlexandreEichenberger |
+| Fix weekly/Linux CI failures: correct skip list and remove old numpy related code | [#3916](https://github.com/onnx/onnx/pull/3916) | **Merged** | jcwchen |
+| Fix old ConvTranspose shape inference and softmax upgrader | [#3893](https://github.com/onnx/onnx/pull/3893) | **Merged** | matteosal |
+| Fix Linux i686 Release CI failure due to the latest NumPy | [#3918](https://github.com/onnx/onnx/pull/3918) | **Merged** | jcwchen |
 
 ### Documentation update
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | ONNX Hub Docs | [#3712](https://github.com/onnx/onnx/pull/3712) | **Merged** | mhamilton723 |
 | Clarify definition of a tensor in IR docs | [#3792](https://github.com/onnx/onnx/pull/3792) | **Merged** | TomWildenhain-Microsoft |
+| Document that Where supports multidirectional broadcasting | [#3827](https://github.com/onnx/onnx/pull/3827) | **Merged** | garymm |
+| Sync build documentation in CONTRIBUTING.md | [#3859](https://github.com/onnx/onnx/pull/3859) | **Merged** | jcwchen |
+| [CI][Doc] Add CI Pipelines doc/node tests verification | [#3780](https://github.com/onnx/onnx/pull/3780) | **Merged** | jcwchen |
+| Remind release manager to remove old onnx-weekly packages after release | [#3923](https://github.com/onnx/onnx/pull/3923) | **Merged** | jcwchen |
 
 
 ### Skipped PRs (DBT)
