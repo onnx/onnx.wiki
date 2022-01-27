@@ -23,7 +23,7 @@
 
 ## Changelog
 
-### Operator updates in opset 16
+### Operator updates in ai.onnx opset 16
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
 | `GridSample` | Add new operator | (TBD) | https://github.com/onnx/onnx/pull/3557
@@ -39,6 +39,12 @@
 | `Where` | Extend Where op to permit bfloat16 types | (TBD) | https://github.com/onnx/onnx/pull/3738
 | `GreaterOrEqual` | Add bfloat16 type support | (TBD) | https://github.com/onnx/onnx/pull/3960
 | `LessOrEqual` | Add bfloat16 type support | (TBD) | https://github.com/onnx/onnx/pull/3960
+
+### Operator updates in ai.onnx.ml opset 3
+| Op Name | Description |Validation status | ONNX PR 
+|---------|:-------------------------:|:------------:|:------------:|
+| `TreeEnsembleClassifier` | support tensor as attributes | (TBD) | https://github.com/onnx/onnx/pull/3897
+| `TreeEnsembleRegressor` | support tensor as attributes | (TBD) | https://github.com/onnx/onnx/pull/3897
 
 ### New functionality (TBD)
 
