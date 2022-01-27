@@ -22,7 +22,10 @@
 
 ## Changelog
 
-### Operator updates in opset 16 (TBD)
+### Operator updates in opset 16
+| Op Name | Description |Validation status | ONNX PR 
+|---------|:-------------------------:|:------------:|:------------:|
+| `GridSample` | Add new operator | (TBD) | https://github.com/onnx/onnx/pull/3557
 
 ### New functionality (TBD)
 
