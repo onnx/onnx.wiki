@@ -26,25 +26,25 @@
 ### Operator updates in ai.onnx opset 16
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-| `GridSample` | Add new operator | (TBD) | [#3557](https://github.com/onnx/onnx/pull/3557)
-| `Identity` | Add optional type support | (TBD) | [#3607](https://github.com/onnx/onnx/pull/3607)
-| `If` | Add optional data type support for output | (TBD) | [#3607](https://github.com/onnx/onnx/pull/3607)
-| `LeakyRelu` | Add bfloat16 type support | (TBD) | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `Loop` | Add optional data type support for initial value and output | (TBD) | [#3607](https://github.com/onnx/onnx/pull/3607)
-| `PRelu` | Add bfloat16 type support | (TBD) | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `RoiAlign` | add an attribute coordinate_transformation_mode, correct the default behavior | (TBD) | [#3625](https://github.com/onnx/onnx/pull/3625)
-| `Scan` | Add bfloat16 type support for output | (TBD) | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `ScatterElements` | Add reduction attribute | (TBD) | [#3484](https://github.com/onnx/onnx/pull/3484)
-| `ScatterND` | Add reduction attribute | (TBD) | [#3484](https://github.com/onnx/onnx/pull/3484)
-| `Where` | Extend Where op to permit bfloat16 types | (TBD) | [#3738](https://github.com/onnx/onnx/pull/3738)
-| `GreaterOrEqual` | Add bfloat16 type support | (TBD) | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `LessOrEqual` | Add bfloat16 type support | (TBD) | [#3960](https://github.com/onnx/onnx/pull/3960)
+| `GridSample` | Add new operator | (Not Implemented) | [#3557](https://github.com/onnx/onnx/pull/3557)
+| `Identity` | Add optional type support | passed | [#3607](https://github.com/onnx/onnx/pull/3607)
+| `If` | Add optional data type support for output | passed | [#3607](https://github.com/onnx/onnx/pull/3607)
+| `LeakyRelu` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
+| `Loop` | Add optional data type support for initial value and output | 2 passed, 1 failure | [#3607](https://github.com/onnx/onnx/pull/3607)
+| `PRelu` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
+| `RoiAlign` | add an attribute coordinate_transformation_mode, correct the default behavior | Not Implemented | [#3625](https://github.com/onnx/onnx/pull/3625)
+| `Scan` | Add bfloat16 type support for output | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
+| `ScatterElements` | Add reduction attribute | Not Implemented | [#3484](https://github.com/onnx/onnx/pull/3484)
+| `ScatterND` | Add reduction attribute | Not Implemented | [#3484](https://github.com/onnx/onnx/pull/3484)
+| `Where` | Extend Where op to permit bfloat16 types | NA | [#3738](https://github.com/onnx/onnx/pull/3738)
+| `GreaterOrEqual` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
+| `LessOrEqual` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
 
 ### Operator updates in ai.onnx.ml opset 3
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-| `TreeEnsembleClassifier` | support tensor as attributes | (TBD) | [#3897](https://github.com/onnx/onnx/pull/3897)
-| `TreeEnsembleRegressor` | support tensor as attributes | (TBD) | [#3897](https://github.com/onnx/onnx/pull/3897)
+| `TreeEnsembleClassifier` | support tensor as attributes | NA | [#3897](https://github.com/onnx/onnx/pull/3897)
+| `TreeEnsembleRegressor` | support tensor as attributes | NA | [#3897](https://github.com/onnx/onnx/pull/3897)
 
 ### New functionality (TBD)
 | Description | PR | Status | Notes |      
