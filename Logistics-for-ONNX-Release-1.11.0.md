@@ -6,15 +6,15 @@
 
 ## Timetable
 * 01/26 - Create [v1.11.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.11.0) with release schedule. (Done)
-* 01/26+ - Document all [1.11.0 planned work items](https://github.com/onnx/onnx/milestone/TBD) for the release in this wiki. (In Progress)
-* 01/31 - Code freeze. All PRs must be validated and merged by this date.
-* 01/31+ - Validate all new ops with ORT. Flush CI/CD pipeline.
-* 01/31+ - Resolve pipeline failures, if any, and integrate any critical late PRs.
-* 01/31+ - Cut the release branch.
-* 01/31+ - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/)
-* 01/31+ - Request partner validation of test packages.
-* 01/31+ - Complete ORT/partner/converters/community validation and approvals.
-* 01/31+ - ONNX v1.11.0 release and announcements.
+* 01/26 - Document all [1.11.0 planned work items](https://github.com/onnx/onnx/milestone/TBD) for the release in this wiki. (In Progress)
+* 02/03 - Code freeze. All PRs must be validated and merged by this date.
+* 02/07 - Validate all new ops with ORT. Flush CI/CD pipeline.
+* 02/07 - Resolve pipeline failures, if any, and integrate any critical late PRs.
+* 02/07 - Cut the release branch.
+* 02/08 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/)
+* 02/08 - Request partner validation of test packages.
+* 02/11 - Complete ORT/partner/converters/community validation and approvals.
+* 01/14 - ONNX v1.11.0 release and announcements.
 
 ### References
 * [Work items for ONNX 1.11.0](TBD)
@@ -24,6 +24,7 @@
 ## Changelog
 
 ### Operator updates in ai.onnx opset 16
+#### all new and updated operators are to be validated by https://github.com/microsoft/onnxruntime/pull/10441
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
 | `GridSample` | Add new operator | (Not Implemented) | [#3557](https://github.com/onnx/onnx/pull/3557)
@@ -121,11 +122,11 @@ The following testing can be added into release pipelines after producing the wh
 ### Work items
 | Description | Owner | Status
 |------------------------------|:------------:|:------------:|
-| Run local sanity tests | Liqun Fu | NOT STARTED |
-| Cut v1.11 release branch | Liqun FU | NOT STARTED |
+| Run local sanity tests | Liqun Fu | In progress |
+| Cut v1.11 release branch | Liqun FU | In progress |
 | Validate PyPI test packages | Liqun Fu, Ashwini Khade, Jacky Chen | NOT STARTED |
 | Partner validation of test packages | Various | NOT STARTED | 
-| Validate Opset 16 with ORT | Liqun Fu | NOT STARTED |
+| Validate Opset 16 with ORT | Liqun Fu | In progress |
 | Create release summary | Liqun Fu | NOT STARTED |
 | Publish ONNX v1.11.0 | Liqun Fu | |
 
