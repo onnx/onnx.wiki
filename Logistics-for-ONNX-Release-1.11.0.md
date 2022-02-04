@@ -6,12 +6,12 @@
 
 ## Timetable
 * 01/26 - Create [v1.11.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.11.0) with release schedule. (Done)
-* 01/26 - Document all [1.11.0 planned work items](https://github.com/onnx/onnx/milestone/TBD) for the release in this wiki. (In Progress)
-* 02/03 - Code freeze. All PRs must be validated and merged by this date.
-* 02/07 - Validate all new ops with ORT. Flush CI/CD pipeline.
-* 02/07 - Resolve pipeline failures, if any, and integrate any critical late PRs.
-* 02/07 - Cut the release branch.
-* 02/08 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/)
+* 01/26 - Document all [1.11.0 planned work items](https://github.com/onnx/onnx/milestone/TBD) for the release in this wiki. (Done)
+* 02/03 - Code freeze. All PRs must be validated and merged by this date. (Done)
+* 02/07 - Validate all new ops with ORT. Flush CI/CD pipeline. (In Progess)
+* 02/07 - Resolve pipeline failures, if any, and integrate any critical late PRs. (Done)
+* 02/07 - Cut the release branch. (In Progess)
+* 02/08 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/) (In Progess)
 * 02/08 - Request partner validation of test packages.
 * 02/11 - Complete ORT/partner/converters/community validation and approvals.
 * 01/14 - ONNX v1.11.0 release and announcements.
