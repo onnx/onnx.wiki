@@ -6,15 +6,15 @@
 
 ## Timetable
 * 01/26 - Create [v1.11.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.11.0) with release schedule. (Done)
-* 01/26 - Document all [1.11.0 planned work items](https://github.com/onnx/onnx/milestone/TBD) for the release in this wiki. (Done)
+* 01/26 - Document all [1.11.0 planned work items for the release in this wiki. (Done)
 * 02/03 - Code freeze. All PRs must be validated and merged by this date. (Done)
-* 02/07 - Validate all new ops with ORT. Flush CI/CD pipeline. (In Progess)
+* 02/07 - Validate all new ops with ORT. (Done) Flush CI/CD pipeline (what is this?)
 * 02/07 - Resolve pipeline failures, if any, and integrate any critical late PRs. (Done)
-* 02/07 - Cut the release branch. (In Progess)
-* 02/08 - Create test packages. See [onnx v1.9.100](https://test.pypi.org/project/onnx/1.9.100/) (In Progess)
-* 02/08 - Request partner validation of test packages.
-* 02/11 - Complete ORT/partner/converters/community validation and approvals.
-* 01/14 - ONNX v1.11.0 release and announcements.
+* 02/07 - Cut the release branch. (Done)
+* 02/08 - Create test packages. See [onnx v1.11.0rc](https://test.pypi.org/manage/project/onnx/release/1.11.0rc1/) (In Progess)
+* 02/08 - Request partner validation of test packages. (Done)
+* 02/11 - Complete ORT/partner/converters/community validation and approvals. (In Progess)
+* 01/14 - ONNX v1.11.0 release and announcements. (In Progess)
 
 ### References
 * [Work items for ONNX 1.11.0](TBD)
@@ -27,16 +27,16 @@
 #### all new and updated operators are to be validated by https://github.com/microsoft/onnxruntime/pull/10441
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-| `GridSample` | Add new operator | (Not Implemented) | [#3557](https://github.com/onnx/onnx/pull/3557)
+| `GridSample` | Add new operator | passed | [#3557](https://github.com/onnx/onnx/pull/3557)
 | `Identity` | Add optional type support | passed | [#3607](https://github.com/onnx/onnx/pull/3607)
 | `If` | Add optional data type support for output | passed | [#3607](https://github.com/onnx/onnx/pull/3607)
 | `LeakyRelu` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `Loop` | Add optional data type support for initial value and output | 2 passed, 1 failure | [#3607](https://github.com/onnx/onnx/pull/3607)
+| `Loop` | Add optional data type support for initial value and output | passed | [#3607](https://github.com/onnx/onnx/pull/3607)
 | `PRelu` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `RoiAlign` | add an attribute coordinate_transformation_mode, correct the default behavior | Not Implemented | [#3625](https://github.com/onnx/onnx/pull/3625)
+| `RoiAlign` | add an attribute coordinate_transformation_mode, correct the default behavior | passed | [#3625](https://github.com/onnx/onnx/pull/3625)
 | `Scan` | Add bfloat16 type support for output | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
-| `ScatterElements` | Add reduction attribute | Not Implemented | [#3484](https://github.com/onnx/onnx/pull/3484)
-| `ScatterND` | Add reduction attribute | Not Implemented | [#3484](https://github.com/onnx/onnx/pull/3484)
+| `ScatterElements` | Add reduction attribute | passed | [#3484](https://github.com/onnx/onnx/pull/3484)
+| `ScatterND` | Add reduction attribute | passed | [#3484](https://github.com/onnx/onnx/pull/3484)
 | `Where` | Extend Where op to permit bfloat16 types | NA | [#3738](https://github.com/onnx/onnx/pull/3738)
 | `GreaterOrEqual` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
 | `LessOrEqual` | Add bfloat16 type support | NA | [#3960](https://github.com/onnx/onnx/pull/3960)
@@ -123,11 +123,11 @@ The following testing can be added into release pipelines after producing the wh
 | Description | Owner | Status
 |------------------------------|:------------:|:------------:|
 | Run local sanity tests | Liqun Fu | In progress |
-| Cut v1.11 release branch | Liqun FU | In progress |
-| Validate PyPI test packages | Liqun Fu, Ashwini Khade, Jacky Chen | NOT STARTED |
-| Partner validation of test packages | Various | NOT STARTED | 
-| Validate Opset 16 with ORT | Liqun Fu | In progress |
-| Create release summary | Liqun Fu | NOT STARTED |
+| Cut v1.11 release branch | Liqun FU | done |
+| Validate PyPI test packages | Liqun Fu, Ashwini Khade, Jacky Chen | In progress |
+| Partner validation of test packages | Various | sent a testpipy rc link to partners for validation| 
+| Validate Opset 16 with ORT | Liqun Fu | done |
+| Create release summary | Liqun Fu | In progress |
 | Publish ONNX v1.11.0 | Liqun Fu | |
 
 ### Partner validation requests
