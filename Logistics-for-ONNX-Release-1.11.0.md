@@ -11,10 +11,12 @@
 * 02/07 - Validate all new ops with ORT. (Done) Flush CI/CD pipeline (what is this?)
 * 02/07 - Resolve pipeline failures, if any, and integrate any critical late PRs. (Done)
 * 02/07 - Cut the release branch. (Done)
-* 02/08 - Create test packages. See [onnx v1.11.0rc](https://test.pypi.org/manage/project/onnx/release/1.11.0rc1/) (In Progess)
+* 02/08 - Create test packages. See [onnx v1.11.0rc](https://test.pypi.org/manage/project/onnx/release/1.11.0rc1/)
 * 02/08 - Request partner validation of test packages. (Done)
-* 02/11 - Complete ORT/partner/converters/community validation and approvals. (In Progess)
-* 01/14 - ONNX v1.11.0 release and announcements. (In Progess)
+* 02/14 - Create second test packages. See [onnx v1.11.0rc](https://test.pypi.org/manage/project/onnx/release/1.11.0rc2/)
+* 02/14 - Request partner validation of the second test packages. (Done)
+* 02/16 - Complete ORT/partner/converters/community validation and approvals. (In Progess)
+* 01/16 - ONNX v1.11.0 release and announcements. (In Progess)
 
 ### References
 * [Work items for ONNX 1.11.0](TBD)
