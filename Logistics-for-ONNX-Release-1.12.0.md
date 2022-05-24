@@ -26,7 +26,7 @@
 #### all new and updated operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|SequenceMap|Increasing SequenceMap version to 17||[#4133] (https://github.com/onnx/onnx/pull/4133)|
+|SequenceMap|Increasing SequenceMap version to 17||[#4133](https://github.com/onnx/onnx/pull/4133)|
 |Scan| Remove unused type constraint I for newer Scan (opset 9+)||[#4112](https://github.com/onnx/onnx/pull/4012)|
 
 ### New functionality (TBD)
@@ -34,8 +34,8 @@
 ### Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Extend InferShapes to expose result of data propagation |[#3879] (https://github.com/onnx/onnx/pull/4879)|Merged||
-| Shape inference refactoring part 2 |[#4127] (https://github.com/onnx/onnx/pull/4127)|Merged||
+| Extend InferShapes to expose result of data propagation |[#3879](https://github.com/onnx/onnx/pull/4879)|Merged||
+| Shape inference refactoring part 2 |[#4127](https://github.com/onnx/onnx/pull/4127)|Merged||
 | Update shape inference for constant of shape |[#4141](https://github.com/onnx/onnx/pull/4141)|Merged||
 | Catch missing input type in function shape inference |[#4123](https://github.com/onnx/onnx/pull/4123)|Merged||
 | Refactor shape inference |[#4069](https://github.com/onnx/onnx/pull/4069)|Merged||
@@ -59,19 +59,19 @@
 ### Documentation update
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Add documentation about functions to IR.md |#4180|Merged||
-| Clarify add new op documentation |#4150|Merged||
-| Clarify NonZero behavior for scalar input in spec |#4113|Merged||
-| Update shape inference documentation |#4163|Merged||
-| Fix a minor typo in operator Gather documentation |#4125|Merged||
-| Fix typo in CIPipelines.md |#4157|Merged||
-| Fix typo in slice doc |#4117|Merged||
-| Fix grammar in documents |#4094|Merged||
-| Clearer description of Slice |#3908|Merged||
-| Add OperatorSetId definition in docs |#4039|Merged||
-| Clean up protocol buffer definitions |#4201|Merged||
-| Change the wrong words of second layer **`input`** |#4044|Merged||
-| Clarify that op_type is case sensitive |#4096|Merged||
+| Add documentation about functions to IR.md |[#4180](https://github.com/onnx/onnx/pull/4180)|Merged||
+| Clarify add new op documentation |[#4150](https://github.com/onnx/onnx/pull/4150)|Merged||
+| Clarify NonZero behavior for scalar input in spec |[#4113](https://github.com/onnx/onnx/pull/4113)|Merged||
+| Update shape inference documentation |[#4163](https://github.com/onnx/onnx/pull/4163)|Merged||
+| Fix a minor typo in operator Gather documentation |[#4125](https://github.com/onnx/onnx/pull/4125)|Merged||
+| Fix typo in CIPipelines.md |[#4157](https://github.com/onnx/onnx/pull/4157)|Merged||
+| Fix typo in slice doc |[#4117](https://github.com/onnx/onnx/pull/4117)|Merged||
+| Fix grammar in documents |[#4094](https://github.com/onnx/onnx/pull/4094)|Merged||
+| Clearer description of Slice |[#3908](https://github.com/onnx/onnx/pull/3908)|Merged||
+| Add OperatorSetId definition in docs |[#4039](https://github.com/onnx/onnx/pull/4039)|Merged||
+| Clean up protocol buffer definitions |[#4201](https://github.com/onnx/onnx/pull/4201)|Merged||
+| Change the wrong words of second layer **`input`** |[#4044](https://github.com/onnx/onnx/pull/4044)|Merged||
+| Clarify that op_type is case sensitive |[#4096](https://github.com/onnx/onnx/pull/4096)|Merged||
 
 ### Partner validation requests
 * [pytorch](https://github.com/pytorch/pytorch/issues/TBD)
