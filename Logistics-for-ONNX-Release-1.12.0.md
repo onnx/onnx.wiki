@@ -31,47 +31,47 @@
 
 ### New functionality (TBD)
 
-### Shape inference enhancements (TBD)
+### Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Extend InferShapes to expose result of data propagation |#3879|NA||
-| Shape inference refactoring part 2 |#4127|NA||
-| Update shape inference for constant of shape |#4141|NA||
-| Catch missing input type in function shape inference |#4123|NA||
-| Refactor shape inference |#4069|NA||
-| Add shape inference for Expand using symbolic shape input |#3789|NA||
-| Fix Expand shape inference: stop rank inference if the shape is symbolic |#4019|NA||
+| Extend InferShapes to expose result of data propagation |#3879|Merged||
+| Shape inference refactoring part 2 |#4127|Merged||
+| Update shape inference for constant of shape |#4141|Merged||
+| Catch missing input type in function shape inference |#4123|Merged||
+| Refactor shape inference |#4069|Merged||
+| Add shape inference for Expand using symbolic shape input |#3789|Merged||
+| Fix Expand shape inference: stop rank inference if the shape is symbolic |#4019|Merged||
 
 ### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-|Fix a bug in _get_initializer_tensors() |#4118|NA||
-|Fix bug of resizeShapeInference for Resize13 |#4140|NA||
-|Fix bug in SCE function body |#4038NA|NA||
-|Use correct pytest types in backend |#3994|NA||
-|Checker should validate the node's inputs/outputs have names when its formal parameter is Variadic  |#3979|NA||
-|Loose NumPy requirement to grant more flexibility |#4059|NA||
-|Fix crash: Skip unused value_info for version_converter |#4079|NA||
-|Use %d for integer in version_converter |#4182|NA||
-|Extend parser to handle other types |#4136|NA||
-|Define layer normalization as a function |#4076|NA||
+|Fix a bug in _get_initializer_tensors() |#4118|Merged||
+|Fix bug of resizeShapeInference for Resize13 |#4140|Merged||
+|Fix bug in SCE function body |#4038|Merged||
+|Use correct pytest types in backend |#3994|Merged||
+|Checker should validate the node's inputs/outputs have names when its formal parameter is Variadic  |#3979|Merged||
+|Loose NumPy requirement to grant more flexibility |#4059|Merged||
+|Fix crash: Skip unused value_info for version_converter |#4079|Merged||
+|Use %d for integer in version_converter |#4182|Merged||
+|Extend parser to handle other types |#4136|Merged||
+|Define layer normalization as a function |#4076|Merged||
 
 ### Documentation update
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Add documentation about functions to IR.md |#4180|NA||
-| Clarify add new op documentation |#4150|NA||
-| Clarify NonZero behavior for scalar input in spec |#4113|NA||
-| Update shape inference documentation |#4163|NA||
-| Fix a minor typo in operator Gather documentation |#4125|NA||
-| Fix typo in CIPipelines.md |#4157|NA||
-| Fix typo in slice doc |#4117|NA||
-| Fix grammar in documents |#4094|NA||
-| Clearer description of Slice |#3908|NA||
-| Add OperatorSetId definition in docs |#4039|NA||
-| Clean up protocol buffer definitions |#4201|NA||
-| Change the wrong words of second layer **`input`** |#4044|NA||
-| Clarify that op_type is case sensitive |#4096|NA||
+| Add documentation about functions to IR.md |#4180|Merged||
+| Clarify add new op documentation |#4150|Merged||
+| Clarify NonZero behavior for scalar input in spec |#4113|Merged||
+| Update shape inference documentation |#4163|Merged||
+| Fix a minor typo in operator Gather documentation |#4125|Merged||
+| Fix typo in CIPipelines.md |#4157|Merged||
+| Fix typo in slice doc |#4117|Merged||
+| Fix grammar in documents |#4094|Merged||
+| Clearer description of Slice |#3908|Merged||
+| Add OperatorSetId definition in docs |#4039|Merged||
+| Clean up protocol buffer definitions |#4201|Merged||
+| Change the wrong words of second layer **`input`** |#4044|Merged||
+| Clarify that op_type is case sensitive |#4096|Merged||
 
 ### Partner validation requests
 * [pytorch](https://github.com/pytorch/pytorch/issues/TBD)
