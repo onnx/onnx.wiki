@@ -26,35 +26,35 @@
 #### all new and updated operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|SequenceMap|Increasing SequenceMap version to 17|TBD|#4133|
-|Scan| Remove unused type constraint I for newer Scan (opset 9+)|TBD|TBD|
+|SequenceMap|Increasing SequenceMap version to 17||[#4133] (https://github.com/onnx/onnx/pull/4133)|
+|Scan| Remove unused type constraint I for newer Scan (opset 9+)||[#4112](https://github.com/onnx/onnx/pull/4012)|
 
 ### New functionality (TBD)
 
 ### Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Extend InferShapes to expose result of data propagation |#3879|Merged||
-| Shape inference refactoring part 2 |#4127|Merged||
-| Update shape inference for constant of shape |#4141|Merged||
-| Catch missing input type in function shape inference |#4123|Merged||
-| Refactor shape inference |#4069|Merged||
-| Add shape inference for Expand using symbolic shape input |#3789|Merged||
-| Fix Expand shape inference: stop rank inference if the shape is symbolic |#4019|Merged||
+| Extend InferShapes to expose result of data propagation |[#3879] (https://github.com/onnx/onnx/pull/4879)|Merged||
+| Shape inference refactoring part 2 |[#4127] (https://github.com/onnx/onnx/pull/4127)|Merged||
+| Update shape inference for constant of shape |[#4141](https://github.com/onnx/onnx/pull/4141)|Merged||
+| Catch missing input type in function shape inference |[#4123](https://github.com/onnx/onnx/pull/4123)|Merged||
+| Refactor shape inference |[#4069](https://github.com/onnx/onnx/pull/4069)|Merged||
+| Add shape inference for Expand using symbolic shape input |[#3789](https://github.com/onnx/onnx/pull/3789)|Merged||
+| Fix Expand shape inference: stop rank inference if the shape is symbolic |[#4019](https://github.com/onnx/onnx/pull/4019)|Merged||
 
 ### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-|Fix a bug in _get_initializer_tensors() |#4118|Merged||
-|Fix bug of resizeShapeInference for Resize13 |#4140|Merged||
-|Fix bug in SCE function body |#4038|Merged||
-|Use correct pytest types in backend |#3994|Merged||
-|Checker should validate the node's inputs/outputs have names when its formal parameter is Variadic  |#3979|Merged||
-|Loose NumPy requirement to grant more flexibility |#4059|Merged||
-|Fix crash: Skip unused value_info for version_converter |#4079|Merged||
-|Use %d for integer in version_converter |#4182|Merged||
-|Extend parser to handle other types |#4136|Merged||
-|Define layer normalization as a function |#4076|Merged||
+|Fix a bug in _get_initializer_tensors() |[#4118](https://github.com/onnx/onnx/pull/4118)|Merged||
+|Fix bug of resizeShapeInference for Resize13 |[#4140](https://github.com/onnx/onnx/pull/4140)|Merged||
+|Fix bug in SCE function body |[#4038](https://github.com/onnx/onnx/pull/4038)|Merged||
+|Use correct pytest types in backend |[#3994](https://github.com/onnx/onnx/pull/3994)|Merged||
+|Checker should validate the node's inputs/outputs have names when its formal parameter is Variadic |[#3979](https://github.com/onnx/onnx/pull/3979)|Merged||
+|Loose NumPy requirement to grant more flexibility |[#4059](https://github.com/onnx/onnx/pull/4059)|Merged||
+|Fix crash: Skip unused value_info for version_converter |[#4079](https://github.com/onnx/onnx/pull/4079)|Merged||
+|Use %d for integer in version_converter |[#4182](https://github.com/onnx/onnx/pull/4182)|Merged||
+|Extend parser to handle other types |[#4136](https://github.com/onnx/onnx/pull/4136)|Merged||
+|Define layer normalization as a function |[#4076](https://github.com/onnx/onnx/pull/4076)|Merged||
 
 ### Documentation update
 | Description | PR | Status | Notes |      
