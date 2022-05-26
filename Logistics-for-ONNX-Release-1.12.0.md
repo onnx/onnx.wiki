@@ -8,9 +8,9 @@
 
 * 05/24 - Create [v1.12.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.12.0) with release schedule. (Done)
 * 05/24 - Document key v1.12.0 changes for the release in this wiki. (Done)
-* 05/27 - Code freeze. All PRs must be validated and merged by this date. 
-* 05/30 - Cut the release branch.
-* 06/30 - Create test packages.
+* 05/26 - Code freeze. All PRs must be validated and merged by this date. (Done)
+* 05/26 - Cut the release branch. (Done)
+* 06/27 - Create test packages.
 * 06/30 - Request partner validation of test packages. 
 * 06/03 - Create second test packages.
 * 06/03 - Request partner validation of the second test packages.
