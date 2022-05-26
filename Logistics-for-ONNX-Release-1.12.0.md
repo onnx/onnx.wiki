@@ -29,8 +29,6 @@
 |SequenceMap|Increasing SequenceMap version to 17||[#4133](https://github.com/onnx/onnx/pull/4133)|
 |Scan| Remove unused type constraint I for newer Scan (opset 9+)||[#4112](https://github.com/onnx/onnx/pull/4012)|
 
-### New functionality (TBD)
-
 ### Shape inference enhancements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
@@ -74,6 +72,7 @@
 | Clarify that op_type is case sensitive |[#4096](https://github.com/onnx/onnx/pull/4096)|Merged||
 
 ### Partner validation requests
+* [onnxruntime](https://github.com/microsoft/onnxruntime/issues/11640)
 * [pytorch](https://github.com/pytorch/pytorch/issues/TBD)
 * [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/TBD)
 * [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/TBD)
