@@ -82,12 +82,6 @@
 * [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/TBD)
 * [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/TBD)
 
-## ONNX v1.12.0 Release Notes (TBD)
-
-# Key Updates (TBD)
-
-# Notes (TBD)
-
 # Contributors
 Thanks to these individuals for their contributions in this release since last 1.11.0 release. (Contributor list obtained with: https://github.com/onnx/onnx/graphs/contributors?from=2022-02-08&to=2022-05-24&type=c): @jcwchen, @gramalingam, @xuzijian629, @garymm, @diyessi, @liqunfu, @jantonguirao, @daquexian, @fdwr, @andife, @wschin, @xadupre, @xkszltl, @snnn
 
