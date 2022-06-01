@@ -10,11 +10,9 @@
 * 05/24 - Document key v1.12.0 changes for the release in this wiki. (Done)
 * 05/26 - Code freeze. All PRs must be validated and merged by this date. (Done)
 * 05/26 - Cut the release branch. (Done)
-* 06/27 - Create test packages.
-* 06/30 - Request partner validation of test packages. 
-* 06/03 - Create second test packages.
-* 06/03 - Request partner validation of the second test packages.
-* 06/06 - ONNX v1.12.0 release and announcements.
+* 06/01 - Create test packages for v1.12.0rc1 (Done)
+* 06/02 - Request partner validation of v1.12.0rc1 test packages. 
+
 
 ### References
 * [Work items for ONNX 1.12.0](TBD)
