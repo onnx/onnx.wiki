@@ -11,7 +11,6 @@
 * 05/26 - Code freeze. All PRs must be validated and merged by this date. (Done)
 * 05/26 - Cut the release branch. (Done)
 * 06/01 - Create test packages for v1.12.0rc1 (Done)
-* 06/02 - Request partner validation of v1.12.0rc1 test packages. 
 
 
 ### References
