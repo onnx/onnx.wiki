@@ -2,7 +2,7 @@
 
 **Release Manager:** Ettore Tiotto
 
-**Target Release date**: Week of 05/31/2022
+**Target Release date**: Week of ~05/31/2022~ 06/20/2022
 
 ## Timetable
 
@@ -11,6 +11,7 @@
 * 05/26 - Code freeze. All PRs must be validated and merged by this date. (Done)
 * 05/26 - Cut the release branch. (Done)
 * 06/01 - Create test packages for v1.12.0rc1 (Done)
+* 06/13 - Create test packages for v1.12.0rc4 (Done)
 
 
 ### References
