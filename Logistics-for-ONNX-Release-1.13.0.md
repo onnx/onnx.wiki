@@ -48,12 +48,10 @@
 |GroupNormalization|New normalization function||[#4621](https://github.com/onnx/onnx/pull/4621)|
 
 ### Reference Python runtime
-Reference Python runtime dependent on only Python and numpy has been added.
-ONNX PR: https://github.com/onnx/onnx/pull/4483
+Reference Python runtime dependent on only Python and numpy has been added. [#4483](https://github.com/onnx/onnx/pull/4483)
 
 ### Python 3.11 support
-ONNX now supports Python 3.11.
-ONNX PR: https://github.com/onnx/onnx/pull/4490
+ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 
 ### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
