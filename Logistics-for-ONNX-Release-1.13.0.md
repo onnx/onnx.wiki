@@ -37,7 +37,7 @@
 |OptionalHasElement and OptionalGetElement|Accept tensor and sequence types||[#4421](https://github.com/onnx/onnx/pull/4421)|
 |ScatterElement and ScatterND|Add `max` and `min` as supported reduction attributes||[#4411](https://github.com/onnx/onnx/pull/4411)|
 |Split|Add support for uneven tensor splitting and new `num_outputs` attribute||[#4481](https://github.com/onnx/onnx/pull/4481)|
-|LpPool IN REVIEW|New attributes: `ceil_mode` and `dilations`||[#4534](https://github.com/onnx/onnx/pull/4534)|
+|LpPool|New attributes: `ceil_mode` and `dilations`||[#4534](https://github.com/onnx/onnx/pull/4534)|
 
 ### Function updates in ai.onnx opset 18
 #### all new and updated operators are to be validated by TBD
@@ -106,7 +106,7 @@ ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 |Make `check_model` with `full_check` always not modify the model in place|[#4456](https://github.com/onnx/onnx/pull/4456)|Merged||
 |Use `find_namespace_packages` to get needed subdirectories to silent lots of warnings|[#4457](https://github.com/onnx/onnx/pull/4457)|Merged||
 |Primary ops to function milestone 1|[#4458](https://github.com/onnx/onnx/pull/4458)|Merged||
-|Primary ops to function milestone 2|[#4512](https://github.com/onnx/onnx/pull/4512)|In review||
+|Primary ops to function milestone 2|[#4512](https://github.com/onnx/onnx/pull/4512)|Merged||
 |Use filesystem to load filename to prevent encoding issues on Windows|[#4470](https://github.com/onnx/onnx/pull/4470)|Merged||
 |Remove unnecessary import|[#4484](https://github.com/onnx/onnx/pull/4484)|Merged||
 |Reduces the number of ignored mypy errors|[#4495](https://github.com/onnx/onnx/pull/4495)|Merged||
@@ -129,6 +129,7 @@ ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 |Output missing last new line from coverage reporter|[#4636](https://github.com/onnx/onnx/pull/4636)|Merged||
 |provide macos universal2 wheel|[#4642](https://github.com/onnx/onnx/pull/4642)|Merged||
 |Fix backend test for ReferenceEvaluator with numpy 1.16.6|[#4658](https://github.com/onnx/onnx/pull/4658)|Merged||
+|Consider GraphInferenceContext in inference functions: InferenceContext|[#4632](https://github.com/onnx/onnx/pull/4632)|Merged||
 
 ### CI improvements
 | Description | PR | Status | Notes |      
@@ -198,6 +199,8 @@ ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 |Fix link to package documentation on README.md|[#4649](https://github.com/onnx/onnx/pull/4649)|Merged||
 |update docs for onnx.save_model|[#4662](https://github.com/onnx/onnx/pull/4662)|Merged||
 |Fixed Typo in concepts.rst|[#4661](https://github.com/onnx/onnx/pull/4661)|Merged||
+|Fix typo in python.rst|[#4667](https://github.com/onnx/onnx/pull/4667)|Merged||
+|Fixed some typos in python.rst|[#4668](https://github.com/onnx/onnx/pull/4668)|Merged||
 
 ### Security updates
 | Description | PR | Status | Notes |      
@@ -223,3 +226,5 @@ ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 
 # Contributors
 Thanks to these individuals for their contributions in this release since last 1.12.0 release: [Anand Krishna](https://github.com/AnandKri "AnandKri"), [Christian Bourjau](https://github.com/cbourjau "cbourjau"), [Chun-Wei Chen](https://github.com/jcwchen "jcwchen"), [G. Ramalingam](https://github.com/gramalingam "gramalingam"), [Gary Miguel](https://github.com/garymm "garymm"), [Gaétan Lepage](https://github.com/GaetanLepage "GaetanLepage"), [Ilya Lavrenov](https://github.com/ilya-lavrenov "ilya-lavrenov"), [Ivan Novikov](https://github.com/jnovikov "jnovikov"), [Jack·Boos·Yu](https://github.com/JackBoosY "JackBoosY"), [Jakub Bachurski](https://github.com/jbachurski "jbachurski"), [Jicheng Tang](https://github.com/tjich "tjich"), [Joaquin Anton](https://github.com/jantonguirao "jantonguirao"), [Justin Chu](https://github.com/justinchuby "justinchuby"), [Nat Kershaw (MSFT)](https://github.com/natke "natke"), [Philip Lassen](https://github.com/philass "philass"), [Prasanth Pulavarthi](https://github.com/prasanthpul "prasanthpul"), [Przemyslaw Wysocki](https://github.com/p-wysocki "p-wysocki"), [SpaceIm](https://github.com/SpaceIm "SpaceIm"), [Stephen Neuendorffer](https://github.com/stephenneuendorffer "stephenneuendorffer"), [Takeshi Watanabe](https://github.com/take-cheeze "take-cheeze"), [Teodora Sechkova](https://github.com/sechkova "sechkova"), [Thiago Crepaldi](https://github.com/thiagocrepaldi "thiagocrepaldi"), [Xavier Dupré](https://github.com/xadupre "xadupre"), [Yi Zhang](https://github.com/mszhanyi "mszhanyi"), [Yuan Yao](https://github.com/yuanyao-nv "yuanyao-nv"), [andife](https://github.com/andife "andife"), [daquexian](https://github.com/daquexian "daquexian"), [kylesayrs](https://github.com/kylesayrs "kylesayrs"), [liqun Fu](https://github.com/liqunfu "liqunfu"), [longlee0622](https://github.com/longlee0622 "longlee0622"), [sqhao](https://github.com/HSQ79815 "HSQ79815"), [williamberman](https://github.com/williamberman "williamberman"), [yanbc](https://github.com/YanBC "YanBC")
+
+The list has been acquired with a [script](https://gist.github.com/abock/30fc4e8b1fd1e879e113597ff536aa35) written by [Aaron Bockover](https://github.com/abock).
