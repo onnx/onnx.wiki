@@ -10,7 +10,7 @@
 * 10/13 - Document key v1.13.0 changes for the release in this wiki. (done)
 * 11/18 - Code freeze. All PRs must be validated and merged by this date. (done)
 * 11/21 - Cut the release branch. (done)
-* xx/xx - Create test packages for v1.13.0rc1
+* 11/30 - Create test packages for v1.13.0rc1 (done)
 
 
 ### References
@@ -214,15 +214,14 @@ ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 * ONNXIFI: ONNX Interface for Framework Integration has been deprecated [#4431](https://github.com/onnx/onnx/pull/4431)
 
 ### Partner validation requests
-* [onnxruntime](https://github.com/microsoft/onnxruntime/issues/TBD)
-* [pytorch](https://github.com/pytorch/pytorch/issues/TBD)
-* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/TBD)
-* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/TBD)
-* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues/TBD)
-* [onnxmltools](https://github.com/onnx/onnxmltools/issues/TBD)
-* [keras-onnx](https://github.com/onnx/keras-onnx/issues/TBD)
-* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/TBD)
-* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/TBD)
+* [onnxruntime](https://github.com/microsoft/onnxruntime/issues/13787)
+* [pytorch](https://github.com/pytorch/pytorch/issues/89920)
+* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues/1051)
+* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues/2089)
+* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues/948)
+* [onnxmltools](https://github.com/onnx/onnxmltools/issues/599)
+* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues/883)
+* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues/591)
 
 # Contributors
 Thanks to these individuals for their contributions in this release since last 1.12.0 release: [Anand Krishna](https://github.com/AnandKri "AnandKri"), [Christian Bourjau](https://github.com/cbourjau "cbourjau"), [Chun-Wei Chen](https://github.com/jcwchen "jcwchen"), [G. Ramalingam](https://github.com/gramalingam "gramalingam"), [Gary Miguel](https://github.com/garymm "garymm"), [Gaétan Lepage](https://github.com/GaetanLepage "GaetanLepage"), [Ilya Lavrenov](https://github.com/ilya-lavrenov "ilya-lavrenov"), [Ivan Novikov](https://github.com/jnovikov "jnovikov"), [Jack·Boos·Yu](https://github.com/JackBoosY "JackBoosY"), [Jakub Bachurski](https://github.com/jbachurski "jbachurski"), [Jicheng Tang](https://github.com/tjich "tjich"), [Joaquin Anton](https://github.com/jantonguirao "jantonguirao"), [Justin Chu](https://github.com/justinchuby "justinchuby"), [Nat Kershaw (MSFT)](https://github.com/natke "natke"), [Philip Lassen](https://github.com/philass "philass"), [Prasanth Pulavarthi](https://github.com/prasanthpul "prasanthpul"), [Przemyslaw Wysocki](https://github.com/p-wysocki "p-wysocki"), [SpaceIm](https://github.com/SpaceIm "SpaceIm"), [Stephen Neuendorffer](https://github.com/stephenneuendorffer "stephenneuendorffer"), [Takeshi Watanabe](https://github.com/take-cheeze "take-cheeze"), [Teodora Sechkova](https://github.com/sechkova "sechkova"), [Thiago Crepaldi](https://github.com/thiagocrepaldi "thiagocrepaldi"), [Xavier Dupré](https://github.com/xadupre "xadupre"), [Yi Zhang](https://github.com/mszhanyi "mszhanyi"), [Yuan Yao](https://github.com/yuanyao-nv "yuanyao-nv"), [andife](https://github.com/andife "andife"), [daquexian](https://github.com/daquexian "daquexian"), [kylesayrs](https://github.com/kylesayrs "kylesayrs"), [liqun Fu](https://github.com/liqunfu "liqunfu"), [longlee0622](https://github.com/longlee0622 "longlee0622"), [sqhao](https://github.com/HSQ79815 "HSQ79815"), [williamberman](https://github.com/williamberman "williamberman"), [yanbc](https://github.com/YanBC "YanBC")
