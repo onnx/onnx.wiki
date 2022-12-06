@@ -53,6 +53,9 @@ Reference Python runtime dependent on only Python and numpy has been added. [#44
 ### Python 3.11 support
 ONNX now supports Python 3.11. [#4490](https://github.com/onnx/onnx/pull/4490)
 
+### Apple Silicon support
+Support for M1/M2 ARM processors has been added. [#4642](https://github.com/onnx/onnx/pull/4642)
+
 ### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
