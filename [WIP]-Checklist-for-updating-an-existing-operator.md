@@ -1,3 +1,5 @@
+Maintainer @justinchuby
+
 - [ ] Update the opset in `defs.cc`
 - [ ] Move the old definition of `old.cc`
 - [ ] Create node tests
