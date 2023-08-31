@@ -1,12 +1,15 @@
 Maintainer @justinchuby
 
+```markdown
 - [ ] Update the opset in `defs.cc`
 - [ ] Move the old definition of `old.cc`
+- [ ] Add the operator to `onnx/defs/operator_sets.h`
 - [ ] Create node tests
 - [ ] Create reference implementation
 - [ ] Update version converter
 - [ ] Create shape inference and checker tests
 - [ ] Build docs
+```
 
 ## Reference
 
