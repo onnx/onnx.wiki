@@ -7,10 +7,10 @@
 ## Timetable (plan)
 
 * 09/07 - Create [v1.15.0 release wiki](https://github.com/onnx/onnx/wiki/Logistics-for-ONNX-Release-1.15.0) with release schedule. (done)
-* 09/22 - Document key v1.13.0 changes for the release in this wiki.
+* 09/22 - Document key v1.15.0 changes for the release in this wiki.
 * 09/22 - Code freeze. All PRs must be validated and merged by this date.
 * 09/22 - Cut the release branch.
-* 09/25 - Create test packages for v1.13.0rc1
+* 09/25 - Create test packages for v1.15.0rc1
 * 10/10 - 1.15.0 Release
 
 
