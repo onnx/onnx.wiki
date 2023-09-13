@@ -23,12 +23,23 @@
 #### all new operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
+|ImageDecoder|
+|RegexFullMatch|
+|StringConcat|
+|StringSplit|
+|AffineGrid|
+|Celu|
+
 TBD
 ### Operator updates in ai.onnx opset 20
 #### all updated operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-TBD
+|ConstantOfShape|:
+|GridSample|:
+|ReduceMax|:
+|ReduceMin|:
+
 
 ### Function updates in ai.onnx opset 20
 #### all new and updated operators are to be validated by
