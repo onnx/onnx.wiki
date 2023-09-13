@@ -40,6 +40,12 @@ TBD
 |ReduceMax|:
 |ReduceMin|:
 
+### New operators introduced in ai.onnx.ml opset 4
+#### all new operators are to be validated by TBD
+| Op Name | Description |Validation status | ONNX PR 
+|---------|:-------------------------:|:------------:|:------------:|
+|LabelEncoder|
+
 
 ### Function updates in ai.onnx opset 20
 #### all new and updated operators are to be validated by
