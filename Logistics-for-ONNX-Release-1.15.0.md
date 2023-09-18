@@ -10,7 +10,7 @@
 * 09/22 - merge https://github.com/onnx/onnx/pull/5588 (prepare for rel-1.15.0)
 * 09/22 - Document key v1.15.0 changes for the release in this wiki.
 * 09/22 - Code freeze. All PRs must be validated and merged by this date.
-* 09/22 - Cut the release branch.
+* 09/22 - Cut the release branch. VERSION_NUMBER->1.15.0rc1
 * 09/25 - Create test packages for v1.15.0rc1
 * 10/10 - 1.15.0 Release
 
