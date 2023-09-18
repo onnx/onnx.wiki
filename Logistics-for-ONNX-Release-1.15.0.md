@@ -13,7 +13,7 @@
 * 09/22 - Cut the release branch. branch name: rel-1.15.0, set VERSION_NUMBER content: 1.15.0rc1
 * 09/25 - Create test packages for v1.15.0rc1
 * 10/10 - 1.15.0 Release
-* post-release - Bump VERSION_NUMBER to 1.16.0
+* post-release - Bump VERSION_NUMBER to 1.16.0, opset version will be bumped up once new/updated ops are added (https://github.com/onnx/onnx/pull/5114)
 
 
 ### References
