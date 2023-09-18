@@ -47,7 +47,7 @@ TBD
 #### all new operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|LabelEncoder|adds keys_as_tensor and values_as_tensor attributes||https://github.com/onnx/onnx/pull/5453)|
+|LabelEncoder|adds keys_as_tensor and values_as_tensor attributes||[#5453](https://github.com/onnx/onnx/pull/5453)|
 
 
 ### Function updates in ai.onnx opset 20
