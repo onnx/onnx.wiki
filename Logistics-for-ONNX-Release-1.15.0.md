@@ -10,7 +10,8 @@
 * 09/22 - merge https://github.com/onnx/onnx/pull/5588 (prepare for rel-1.15.0)
 * 09/22 - Document key v1.15.0 changes for the release in this wiki.
 * 09/22 - Code freeze. All PRs must be validated and merged by this date.
-* 09/22 - Cut the release branch. branch name: rel-1.15.0, set VERSION_NUMBER content: 1.15.0rc1
+* 09/22 - Cut the release branch. branch name: rel-1.15.0
+* 09/22 - create a pr to set VERSION_NUMBER content: 1.15.0rc1 and merge to rel-1.15.0
 * 09/25 - Create test packages for v1.15.0rc1
 * 10/10 - 1.15.0 Release
 * post-release - Bump VERSION_NUMBER to 1.16.0, opset version will be bumped up once new/updated ops are added (https://github.com/onnx/onnx/pull/5114)
@@ -25,12 +26,12 @@
 #### all new operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|ImageDecoder|
-|RegexFullMatch|
-|StringConcat|
-|StringSplit|
-|AffineGrid|
-|Celu|
+|ImageDecoder|a new ImageDecoder operator to be used in preprocessing models||[#4190](https://github.com/onnx/onnx/pull/5294)|
+|RegexFullMatch|a new operator for regex matching that is commonly used in feature preprocessing||[#5401](https://github.com/onnx/onnx/pull/5401)|
+|StringConcat|takes two string tensors as input and returns the elementwise concatenation of the strings in each tensor||[#5350](https://github.com/onnx/onnx/issues/5350)|
+|StringSplit|takes a string tensor as input and splits each element based on a delimiter attribute and a maxsplit attribute.||[#5371](https://github.com/onnx/onnx/pull/5371)|
+|AffineGrid|Generates a 2D or 3D flow field (sampling grid), given a batch of affine matrices theta||[#5225](https://github.com/onnx/onnx/issues/5225)| 
+|Gelu|applies gaussian error linear units function or its approximation to input||[#5277](https://github.com/onnx/onnx/issues/5277)|
 
 TBD
 ### Operator updates in ai.onnx opset 20
