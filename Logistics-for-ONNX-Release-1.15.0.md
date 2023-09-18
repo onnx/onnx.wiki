@@ -38,16 +38,16 @@ TBD
 #### all updated operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|ConstantOfShape|:
-|GridSample|:
-|ReduceMax|:
-|ReduceMin|:
+|ConstantOfShape|with additional input types||[#5390](https://github.com/onnx/onnx/pull/5390)|:
+|GridSample|extends tp ND||[#5010](https://github.com/onnx/onnx/pull/5010)|:
+|ReduceMax|Support boolean||[#5539](https://github.com/onnx/onnx/pull/5539)|:
+|ReduceMin|Support boolean||[#5539](https://github.com/onnx/onnx/pull/5539)|:
 
 ### Operator updates in ai.onnx.ml opset 4
 #### all new operators are to be validated by TBD
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-|LabelEncoder|
+|LabelEncoder|adds keys_as_tensor and values_as_tensor attributes||https://github.com/onnx/onnx/pull/5453)|
 
 
 ### Function updates in ai.onnx opset 20
