@@ -42,6 +42,9 @@ TBD
 |GridSample|extends tp ND||[#5010](https://github.com/onnx/onnx/pull/5010)|:
 |ReduceMax|Support boolean||[#5539](https://github.com/onnx/onnx/pull/5539)|:
 |ReduceMin|Support boolean||[#5539](https://github.com/onnx/onnx/pull/5539)|:
+|IsNan|Support float types||[#5583](https://github.com/onnx/onnx/pull/5583)|:
+|IsInf|Support float types||[#5583](https://github.com/onnx/onnx/pull/5583)|:
+|DFT|Promote axis as input||[#5514](https://github.com/onnx/onnx/pull/5514)|:
 
 ### Operator updates in ai.onnx.ml opset 4
 #### all new operators are to be validated by TBD
