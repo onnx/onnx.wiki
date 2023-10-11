@@ -80,7 +80,7 @@ TBD
 
 ### Partner validation requests
 * [onnxruntime](issue to be created when rc is available https://github.com/microsoft/onnxruntime)
-* [pytorch](https://github.com/pytorch/pytorch)
+* [pytorch](https://github.com/pytorch/pytorch) validated ([https://github.com/pytorch/pytorch/pull/110663](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fpytorch%2Fpytorch%2Fpull%2F110663&data=05%7C01%7CLiqun.Fu%40microsoft.com%7Cb727256d33b84ada77f908dbca92505d%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638326502011167797%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=4I%2Fnfov7VfA%2Bak1UWJuBArfxC18tTAAMk9lYeR%2FRdik%3D&reserved=0))
 * [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues) https://github.com/onnx/onnx-tensorflow/issues/1068
 * [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues) https://github.com/onnx/tensorflow-onnx/issues/2254
 * [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues) https://github.com/onnx/sklearn-onnx/issues/1033
