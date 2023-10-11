@@ -81,12 +81,12 @@ TBD
 ### Partner validation requests
 * [onnxruntime](issue to be created when rc is available https://github.com/microsoft/onnxruntime)
 * [pytorch](https://github.com/pytorch/pytorch)
-* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues)
-* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues)
-* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues)
-* [onnxmltools](https://github.com/onnx/onnxmltools/issues)
-* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues)
-* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues)
+* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues) https://github.com/onnx/onnx-tensorflow/issues/1068
+* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues) https://github.com/onnx/tensorflow-onnx/issues/2254
+* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues) https://github.com/onnx/sklearn-onnx/issues/1033
+* [onnxmltools](https://github.com/onnx/onnxmltools/issues) https://github.com/onnx/onnxmltools/issues/659
+* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues) https://github.com/onnx/onnx-tensorrt/issues/942
+* [onnx-coreml](https://github.com/onnx/onnx-coreml/issues) this repo is archieved
 
 # Contributors
 Thanks to these individuals for their contributions in this release since last 1.14.0 release: TBD
