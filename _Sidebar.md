@@ -15,10 +15,10 @@
 
 ### Proposals
 
-- [Quantization-Support-In-ONNX](Quantization-Support-In-ONNX)
 - [Proposal-Adding-Function-into-ONNX](Proposal-Adding-Function-into-ONNX)
-- [ONNX Interface for Framework Integration: API Proposal](ONNX-Interface-for-Framework-Integration:-API-Proposal)
-- [NLP-in-ONNX:-A-Strategy-Proposal](NLP-in-ONNX:-A-Strategy-Proposal)
+- [Quantization-Support-In-ONNX](Quantization-Support-In-ONNX)
+- [ONNX Interface for Framework Integration: API Proposal](https://github.com/onnx/onnx/wiki/ONNX-Interface-for-Framework-Integration:-API-Proposal)
+- [NLP-in-ONNX:-A-Strategy-Proposal](https://github.com/onnx/onnx/wiki/NLP-in-ONNX:-A-Strategy-Proposal)
 
 ### Announcements
 
