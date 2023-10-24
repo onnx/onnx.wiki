@@ -1,9 +1,9 @@
-## Guides
+### Guides
 
 - [Update an operator](Checklist-for-updating-an-existing-operator)
 - [Managing Experimental Ops](Managing-Experimental-Ops)
 
-## Release logistics
+### Release logistics
 
 - [1.15](Logistics-for-ONNX-Release-1.15.0)
 - [1.14](Logistics-for-ONNX-Release-1.14.0)
@@ -13,6 +13,13 @@
 - [1.10](Logistics-for-ONNX-Release-1.10)
 - [1.9](Logistics-for-ONNX-Release-1.9)
 
-## Announcements
+### Proposals
+
+- [Quantization-Support-In-ONNX](Quantization-Support-In-ONNX)
+- [Proposal-Adding-Function-into-ONNX](Proposal-Adding-Function-into-ONNX)
+- [ONNX Interface for Framework Integration: API Proposal](ONNX-Interface-for-Framework-Integration:-API-Proposal)
+- [NLP-in-ONNX:-A-Strategy-Proposal](NLP-in-ONNX:-A-Strategy-Proposal)
+
+### Announcements
 
 - [Expanded ONNX Steering Committee Announced!](Expanded-ONNX-Steering-Committee-Announced!)
