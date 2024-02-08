@@ -1,5 +1,3 @@
-# ONNX Release 1.7 Postmortem
-
 ## Release timelines
 
 2/19/2020: first release team sync-up meeting, and set initial targeted release date: 3/2/2020
