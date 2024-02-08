@@ -12,6 +12,7 @@
 - [1.11](Logistics-for-ONNX-Release-1.11.0)
 - [1.10](Logistics-for-ONNX-Release-1.10)
 - [1.9](Logistics-for-ONNX-Release-1.9)
+- [1.7](ONNX-Release-1.7-Postmortem)
 
 ### Proposals
 
