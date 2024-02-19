@@ -5,6 +5,7 @@
 
 ### Release logistics
 
+- [1.16](Logistics-for-ONNX-Release-1.16.0)
 - [1.15](Logistics-for-ONNX-Release-1.15.0)
 - [1.14](Logistics-for-ONNX-Release-1.14.0)
 - [1.13](Logistics-for-ONNX-Release-1.13.0)
