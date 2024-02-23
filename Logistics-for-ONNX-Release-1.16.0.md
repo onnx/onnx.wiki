@@ -33,6 +33,26 @@
 ### Operator updates in ai.onnx opset 21
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
+| Cast | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| CastLike | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Constant | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| ConstantOfShape | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| DequantizeLinear | Support blocked quantization. Support int4, uint4, int16, and uint16. ||[#5812](https://github.com/onnx/onnx/pull/5812) [#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Flatten | float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4, and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| GroupNormalization | Add `stash_type` attribute ||[#5808](https://github.com/onnx/onnx/pull/5808)|:
+| Identity | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| If | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Loop | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Pad | Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| QLinearMatMul | Support bfloat16 and float16 scales. Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz quantized tensors. ||[#5473](https://github.com/onnx/onnx/pull/5473)|:
+| QuantizeLinear | Support blocked quantization. Support int4, uint4, int16, and uint16. ||[#5812](https://github.com/onnx/onnx/pull/5812) [#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Reshape | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Scan | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Shape | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Size | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Squeeze | Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Transpose | Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| Unsqueeze | Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 
 
 ### Operator updates in ai.onnx.ml opset 5
