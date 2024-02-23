@@ -28,7 +28,7 @@
 ### New operators introduced in ai.onnx opset 21
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-
+None
 
 ### Operator updates in ai.onnx opset 21
 | Op Name | Description |Validation status | ONNX PR 
@@ -37,9 +37,7 @@
 | CastLike | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 | Constant | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 | ConstantOfShape | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
-| DequantizeLinear | Support blocked quantization. Support int4, uint4, int16, and uint16. ||[#5812](https://github.com/onnx/onnx/pull/5812) [#5811](https://github.com/onnx/onnx/pull/5811)|:
-| Flatten | float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4, and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
-| GroupNormalization | Add `stash_type` attribute ||[#5808](https://github.com/onnx/onnx/pull/5808)|:
+| DequantizeLinear | Support blocked quantization. Support int4, uint4, int16, and uint16. ||[#5812](https://github.com/onnx/onnx/pull/5812) [#5811](https://github.com/onnx/onnx/pull/5811) [#5737](https://github.com/onnx/onnx/pull/5737) |:
 | Identity | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 | If | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 | Loop | Support int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
@@ -54,16 +52,22 @@
 | Transpose | Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 | Unsqueeze | Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
 
+### Function updates in ai.onnx opset 21
+| Function Name | Description |Validation status | ONNX PR 
+|---------|:-------------------------:|:------------:|:------------:|
+| Flatten | float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4, and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
+| GroupNormalization | Add `stash_type` attribute ||[#5808](https://github.com/onnx/onnx/pull/5808)|:
+
+### New operators introduced in ai.onnx.ml opset 5
+| Op Name | Description |Validation status | ONNX PR 
+|---------|:-------------------------:|:------------:|:------------:|
+| TreeEnsemble | Returns the regressed values for each input in a batch. Replaces deprecated TreeEnsembleClassifier and TreeEnsembleRegressor ||[#5874](https://github.com/onnx/onnx/pull/5874)|
 
 ### Operator updates in ai.onnx.ml opset 5
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-
-
-### Function updates in ai.onnx opset 21
-| Function Name | Description |Validation status | ONNX PR 
-|---------|:-------------------------:|:------------:|:------------:|
-
+| TreeEnsembleClassifier | DEPRECATED - Use [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#l-onnx-docai-onnx-ml-treeensemble) instead ||[#5874](https://github.com/onnx/onnx/pull/5874)|:
+| TreeEnsembleRegressor | DEPRECATED - Use [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#l-onnx-docai-onnx-ml-treeensemble) instead ||[#5874](https://github.com/onnx/onnx/pull/5874)|:
 
 ### Bugfixes and infrastructure improvements
 | Description | PR | Status | Notes |      
@@ -82,6 +86,9 @@
 |--------------------------------------|:------:|:------------:|:------------:|
 
 ### Deprecation notice
+* TreeEnsembleClassifier and TreeEnsembleRegressor ai.onnx.ml operators have been deprecated. 
+    * Use [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#l-onnx-docai-onnx-ml-treeensemble) instead.
+* Remove FormalParameter properties that were depreciated in ONNX 1.14 by [5074](https://github.com/onnx/onnx/issues/5074)
 
 ### Partner validation requests
 * [onnxruntime](issue to be created when rc is available https://github.com/microsoft/onnxruntime)
