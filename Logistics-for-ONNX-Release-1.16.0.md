@@ -25,6 +25,27 @@
 
 ## Changelog
 
+### Key Updates
+
+* ai.onnx Opset 21
+    * Update to support int4 and uint4:
+        * [Cast](https://onnx.ai/onnx/operators/onnx__Cast.html#cast-21), [CastLike](https://onnx.ai/onnx/operators/onnx__CastLike.html#CastLike-21), [Constant](https://onnx.ai/onnx/operators/onnx__Constant.html#Constant-21), [ConstantOfShape](https://onnx.ai/onnx/operators/onnx__ConstantOfShape.html#ConstantOfShape-21), [Identity](https://onnx.ai/onnx/operators/onnx__Identity.html#Identity-21), [If](https://onnx.ai/onnx/operators/onnx__If.html#If-21), [Loop](https://onnx.ai/onnx/operators/onnx__Loop.html#Loop-21), [Reshape](https://onnx.ai/onnx/operators/onnx__Reshape.html#Reshape-21), [Scan](https://onnx.ai/onnx/operators/onnx__Scan.html#Scan-21), [Shape](https://onnx.ai/onnx/operators/onnx__Shape.html#Shape-21), [Size](https://onnx.ai/onnx/operators/onnx__Size.html#Size-21)
+     * Update to support float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4:
+        * [Flatten](https://onnx.ai/onnx/operators/onnx__Flatten.html#Flatten-21), [Pad](https://onnx.ai/onnx/operators/onnx__Pad.html#Pad-21), [Squeeze](https://onnx.ai/onnx/operators/onnx__Squeeze.html#Squeeze-21), [Transpose](https://onnx.ai/onnx/operators/onnx__Transpose.html#Transpose-21), [Unsqueeze](https://onnx.ai/onnx/operators/onnx__Unsqueeze.html#Unsqueeze-21)
+    * Support blocked quantization. Support int4, uint4, int16, and uint16:
+        * [DequantizeLinear](https://onnx.ai/onnx/operators/onnx__DequantizeLinear.html#DequantizeLinear-21), [QuantizeLinear](https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html#QuantizeLinear-21),
+    * Support bfloat16 and float16 scales. Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz quantized tensors:
+        * [QLinearMatMul](https://onnx.ai/onnx/operators/onnx__QLinearMatMul.html#QLinearMatMul-21), 
+    * Add `stash_type` attribute to [GroupNormalization](https://onnx.ai/onnx/operators/onnx__GroupNormalization.html#GroupNormalization-21)
+* ai.onnx.ml Opset 4
+    * Addeded new  operator [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#treeensemble-5-ai-onnx-ml)
+    * Deprecated [TreeEnsembleClassifier](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleClassifier.html#l-onnx-opai-onnx-ml-treeensembleclassifier-5) and [TreeEnsembleRegressor](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleRegressor.html#l-onnx-opai-onnx-ml-treeensembleregressor-5)
+* IR Version 10
+    * Enabled UINT4, INT4 support
+* Support Python 3.12
+
+
+
 ### New operators introduced in ai.onnx opset 21
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
