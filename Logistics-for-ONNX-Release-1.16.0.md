@@ -242,7 +242,7 @@ None
 ### Security updates
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-| Fix path sanitization bypass leading to arbitrary read | [#5917](https://github.com/onnx/onnx/pull/5917) | | |
+| Fix path sanitization bypass leading to arbitrary read | [5917](https://github.com/onnx/onnx/pull/5917) | | |
 | Fix Out of bounds read due to lack of string termination in assert (#5918) | [5918](https://github.com/onnx/onnx/pull/5918) | | |
 
 
@@ -274,5 +274,5 @@ To get contributors:
 
 Thanks to these individuals for their contributions in this release since last 1.15.0 release:
 
-[Aditya Goel](https://github.com/adityagoel4512 "adityagoel4512"), [Adrian Lizarraga](https://github.com/adrianlizarraga "adrianlizarraga"), [Andreas Fehlner](https://github.com/andife "andife"), [Charles Volzka](https://github.com/cjvolzka "cjvolzka"), [Daniel Richard G](https://github.com/iskunk "iskunk"), [Danni](https://github.com/isdanni "isdanni"), [G. Ramalingam](https://github.com/gramalingam "gramalingam"), [Gal Hubara-Agam](https://github.com/galagam "galagam"), [Ilya Lavrenov](https://github.com/ilya-lavrenov "ilya-lavrenov"), [Justin Chu](https://github.com/justinchuby "justinchuby"), [Tabari Alexander](https://github.com/tehbone "tehbone"), [Takeshi Watanabe](https://github.com/take-cheeze "take-cheeze"), [WORLD PEACE](https://github.com/captainIT "captainIT"), [Wouter Deconinck](https://github.com/wdconinc "wdconinc"), [Xavier Dupré](https://github.com/xadupre "xadupre"), [Yuan Yao](https://github.com/yuanyao-nv "yuanyao-nv"), [dependabot[bot]](https://github.com/dependabot%5Bbot%5D "dependabot[bot]"), [galagam](https://github.com/galagam "galagam"), [jslap-ubi](https://github.com/jslap-ubi "jslap-ubi"), [liqun Fu](https://github.com/liqunfu "liqunfu")
+[Aditya Goel](https://github.com/adityagoel4512 "adityagoel4512"), [Adrian Lizarraga](https://github.com/adrianlizarraga "adrianlizarraga"), [Andreas Fehlner](https://github.com/andife "andife"), [Charles Volzka](https://github.com/cjvolzka "cjvolzka"), [Daniel Richard G](https://github.com/iskunk "iskunk"), [Danni](https://github.com/isdanni "isdanni"), [G. Ramalingam](https://github.com/gramalingam "gramalingam"), [Gal Hubara-Agam](https://github.com/galagam "galagam"), [Ilya Lavrenov](https://github.com/ilya-lavrenov "ilya-lavrenov"), [Justin Chu](https://github.com/justinchuby "justinchuby"), [Tabari Alexander](https://github.com/tehbone "tehbone"), [Takeshi Watanabe](https://github.com/take-cheeze "take-cheeze"), [WORLD PEACE](https://github.com/captainIT "captainIT"), [Wouter Deconinck](https://github.com/wdconinc "wdconinc"), [Xavier Dupré](https://github.com/xadupre "xadupre"), [Yuan Yao](https://github.com/yuanyao-nv "yuanyao-nv"), [galagam](https://github.com/galagam "galagam"), [jslap-ubi](https://github.com/jslap-ubi "jslap-ubi"), [liqun Fu](https://github.com/liqunfu "liqunfu")
 
