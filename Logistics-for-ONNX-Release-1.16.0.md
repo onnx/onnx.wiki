@@ -16,6 +16,7 @@
     * 02/26 - create a pr to bump VERSION_NUMBER to 1.17.0 in `main` branch
         * opset version will be bumped up once new/updated ops are added.
 * 02/27 - Create test packages for v1.16.0rc1
+* 03/06 - Create test packages for v1.16.0rc2
 * Once validation is completed: (dates tentative based validation completion)
     * 03/15 - create a pr to set VERSION_NUMBER content: 1.16.0 and merge to `rel-1.16.0` branch
     * 03/18 - 1.16.0 Official Release
