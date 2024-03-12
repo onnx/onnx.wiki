@@ -18,8 +18,8 @@
 * 02/27 - Create test packages for v1.16.0rc1
 * 03/06 - Create test packages for v1.16.0rc2
 * Once validation is completed: (dates tentative based validation completion)
-    * 03/15 - create a pr to set VERSION_NUMBER content: 1.16.0 and merge to `rel-1.16.0` branch
-    * 03/18 - 1.16.0 Official Release
+    * 03/?? - create a pr to set VERSION_NUMBER content: 1.16.0 and merge to `rel-1.16.0` branch
+    * 03/25 - 1.16.0 Official Release
 
 ### References
 * [Drafting ONNX Releases](https://github.com/onnx/onnx/blob/master/docs/OnnxReleases.md)
