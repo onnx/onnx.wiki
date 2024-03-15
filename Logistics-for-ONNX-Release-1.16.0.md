@@ -42,8 +42,12 @@
     * Addeded new  operator [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#treeensemble-5-ai-onnx-ml)
     * Deprecated [TreeEnsembleClassifier](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleClassifier.html#l-onnx-opai-onnx-ml-treeensembleclassifier-5) and [TreeEnsembleRegressor](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleRegressor.html#l-onnx-opai-onnx-ml-treeensembleregressor-5)
 * IR Version 10
-    * Enabled UINT4, INT4 support
+    * Added support for UINT4, INT4 types
+    * GraphProto, FunctionProto, NodeProto added `metadata_props` field
+    * FunctionProto added `value_info` field
+* Support registering custom OpSchemas via Python interface
 * Support Python 3.12
+* C++17 now required to compile ONNX
 
 
 
@@ -78,7 +82,7 @@ None
 | Function Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
 | Flatten | float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4, and uint4. ||[#5811](https://github.com/onnx/onnx/pull/5811)|:
-| GroupNormalization | Add `stash_type` attribute ||[#5808](https://github.com/onnx/onnx/pull/5808)|:
+| GroupNormalization | Add `stash_type` attribute and change input shape of `scale` and `bias` from (G) to (C)||[#5808](https://github.com/onnx/onnx/pull/5808)|:
 
 ### New operators introduced in ai.onnx.ml opset 5
 | Op Name | Description |Validation status | ONNX PR 
@@ -137,6 +141,7 @@ None
 | Update proto to add metadata props (#5938) | [5938](https://github.com/onnx/onnx/pull/5938) | |
 | The latest Cmake 3.28.3 is failing with "Could NOT find Protobuf (missing: Protobuf_LIBRARIES)". Use Cmake 3.27.9 (#5951) | [5951](https://github.com/onnx/onnx/pull/5951) | |
 | Fix ReferenceEvaluator when run from a subclass (#5936) | [5936](https://github.com/onnx/onnx/pull/5936) | |
+| Support register custom OpSchema by python (#5906) | [5936](https://github.com/onnx/onnx/pull/5906) | |
 
 
 ### Test improvements
@@ -150,64 +155,6 @@ None
 | Skip ssd_mobilenet_v1 due to subgraph shape inference enhancement (#5700) | [5700](https://github.com/onnx/onnx/pull/5700) | |
 | Clean up backend tests for ONNX Runtime (#5814) | [5814](https://github.com/onnx/onnx/pull/5814) | |
 | Skip some int4 test with old numpy version (#5858) | [5858](https://github.com/onnx/onnx/pull/5858) | |
-
-
-### CI improvements
-| Description | PR | Status | Notes |      
-|--------------------------------------|:------:|:------------:|:------------:|
-| Fix Windows weekly release CI failure (#5621) | [5621](https://github.com/onnx/onnx/pull/5621) | |
-| Catch untracked files by node test generation in CI (#5615) | [5615](https://github.com/onnx/onnx/pull/5615) | |
-| Bump types-protobuf from 4.24.0.1 to 4.24.0.2 (#5631) | [5631](https://github.com/onnx/onnx/pull/5631) | |
-| Bump clang-format from 16.0.6 to 17.0.1 (#5632) | [5632](https://github.com/onnx/onnx/pull/5632) | |
-| Bump black from 23.7.0 to 23.9.1 (#5633) | [5633](https://github.com/onnx/onnx/pull/5633) | |
-| Bump ruff from 0.0.289 to 0.0.291 (#5634) | [5634](https://github.com/onnx/onnx/pull/5634) | |
-| Bump docker/setup-qemu-action from 2.2.0 to 3.0.0 (#5635) | [5635](https://github.com/onnx/onnx/pull/5635) | |
-| Bump reviewdog/action-shellcheck from 1.18.1 to 1.19.0 (#5636) | [5636](https://github.com/onnx/onnx/pull/5636) | |
-| Bump ZedThree/clang-tidy-review from 0.13.3 to 0.13.4 (#5637) | [5637](https://github.com/onnx/onnx/pull/5637) | |
-| Bump reviewdog/action-cpplint from 1.0.0 to 1.1.0 (#5638) | [5638](https://github.com/onnx/onnx/pull/5638) | |
-| Bump actions/upload-artifact from 3.1.2 to 3.1.3 (#5639) | [5639](https://github.com/onnx/onnx/pull/5639) | |
-| Bump actions/checkout from 3.6.0 to 4.1.0 (#5640) | [5640](https://github.com/onnx/onnx/pull/5640) | |
-| Bump reviewdog/action-misspell from 1.13.1 to 1.14.0 (#5641) | [5641](https://github.com/onnx/onnx/pull/5641) | |
-| Disable non-const reference check from cpplint (#5627) | [5627](https://github.com/onnx/onnx/pull/5627) | |
-| Report coverage to codecov (#5660) | [5660](https://github.com/onnx/onnx/pull/5660) | |
-| Fix Windows Release CI failure due to unresolved external symbol (#5678) | [5678](https://github.com/onnx/onnx/pull/5678) | |
-| Update package-data to include pyi files (#5697) | [5697](https://github.com/onnx/onnx/pull/5697) | |
-| Fix std::tolower missing compile error in cl.exe (#5714) | [5714](https://github.com/onnx/onnx/pull/5714) | |
-| Bump ruff from 0.0.291 to 0.1.3 (#5723) | [5723](https://github.com/onnx/onnx/pull/5723) | |
-| Bump mypy from 1.5.1 to 1.6.1 (#5724) | [5724](https://github.com/onnx/onnx/pull/5724) | |
-| Bump clang-format from 17.0.1 to 17.0.3 (#5725) | [5725](https://github.com/onnx/onnx/pull/5725) | |
-| Bump ossf/scorecard-action from 2.2.0 to 2.3.1 (#5733) | [5733](https://github.com/onnx/onnx/pull/5733) | |
-| Bump actions/checkout from 4.1.0 to 4.1.1 (#5732) | [5732](https://github.com/onnx/onnx/pull/5732) | |
-| Bump ZedThree/clang-tidy-review from 0.13.4 to 0.14.0 (#5731) | [5731](https://github.com/onnx/onnx/pull/5731) | |
-| Bump actions/setup-python from 4.7.0 to 4.7.1 (#5729) | [5729](https://github.com/onnx/onnx/pull/5729) | |
-| Bump black from 23.9.1 to 23.10.1 (#5728) | [5728](https://github.com/onnx/onnx/pull/5728) | |
-| Bump editorconfig-checker from 2.7.2 to 2.7.3 (#5726) | [5726](https://github.com/onnx/onnx/pull/5726) | |
-| Bump stefanzweifel/git-auto-commit-action from 4.16.0 to 5.0.0 (#5730) | [5730](https://github.com/onnx/onnx/pull/5730) | |
-| Bump types-protobuf from 4.24.0.2 to 4.24.0.4 (#5727) | [5727](https://github.com/onnx/onnx/pull/5727) | |
-| Enable flake8-builtins rules (#5706) | [5706](https://github.com/onnx/onnx/pull/5706) | |
-| Bump actions/deploy-pages from 2.0.4 to 2.0.5 (#5785) | [5785](https://github.com/onnx/onnx/pull/5785) | |
-| Bump ruff from 0.1.3 to 0.1.6 (#5786) | [5786](https://github.com/onnx/onnx/pull/5786) | |
-| Bump black from 23.10.1 to 23.11.0 (#5787) | [5787](https://github.com/onnx/onnx/pull/5787) | |
-| Bump mypy from 1.6.1 to 1.7.1 (#5789) | [5789](https://github.com/onnx/onnx/pull/5789) | |
-| Bump clang-format from 17.0.3 to 17.0.6 (#5788) | [5788](https://github.com/onnx/onnx/pull/5788) | |
-| Use find_package() to locate googletest and benchmark dependencies (#5804) | [5804](https://github.com/onnx/onnx/pull/5804) | |
-| Bump actions/deploy-pages from 2.0.5 to 4.0.2 (#5835) | [5835](https://github.com/onnx/onnx/pull/5835) | |
-| Bump actions/upload-pages-artifact from 2.0.0 to 3.0.0 (#5831) | [5831](https://github.com/onnx/onnx/pull/5831) | |
-| Bump actions/stale from 8.0.0 to 9.0.0 (#5832) | [5832](https://github.com/onnx/onnx/pull/5832) | |
-| Bump mypy from 1.7.1 to 1.8.0 (#5839) | [5839](https://github.com/onnx/onnx/pull/5839) | |
-| Bump actions/configure-pages from 3.0.6 to 4.0.0 (#5833) | [5833](https://github.com/onnx/onnx/pull/5833) | |
-| Bump actions/setup-python from 4.7.1 to 5.0.0 (#5829) | [5829](https://github.com/onnx/onnx/pull/5829) | |
-| Bump ruff from 0.1.6 to 0.1.9 (#5836) | [5836](https://github.com/onnx/onnx/pull/5836) | |
-| Bump reviewdog/action-misspell from 1.14.0 to 1.15.0 (#5834) | [5834](https://github.com/onnx/onnx/pull/5834) | |
-| Bump black from 23.11.0 to 23.12.1 (#5837) | [5837](https://github.com/onnx/onnx/pull/5837) | |
-| Bump isort from 5.12.0 to 5.13.2 (#5838) | [5838](https://github.com/onnx/onnx/pull/5838) | |
-| Bump actions/upload-artifact from 3.1.3 to 4.0.0 (#5830) | [5830](https://github.com/onnx/onnx/pull/5830) | |
-| Revert "Bump actions/upload-artifact from 3.1.3 to 4.0.0" (#5845) | [5845](https://github.com/onnx/onnx/pull/5845) | |
-| unblock ci by skipping known ort test failures (#5896) | [5896](https://github.com/onnx/onnx/pull/5896) | |
-| Bump microsoft/setup-msbuild from 1.3.1 to 2.0.0 (#5892) | [5892](https://github.com/onnx/onnx/pull/5892) | |
-| Bump ruff from 0.1.9 to 0.2.1 (#5888) | [5888](https://github.com/onnx/onnx/pull/5888) | |
-| Add License/Copyright headers to azure yml files (#5923) | [5923](https://github.com/onnx/onnx/pull/5923) | |
-
 
 ### Documentation updates
 | Description | PR | Status | Notes |      
@@ -247,9 +194,11 @@ None
 
 
 ### Deprecation notice
+* C++14 is no longer supported for compling ONNX from source. Use C++17 instead [#5612](https://github.com/onnx/onnx/pull/5612)
 * TreeEnsembleClassifier and TreeEnsembleRegressor ai.onnx.ml operators have been deprecated. 
     * Use [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#l-onnx-docai-onnx-ml-treeensemble) instead.
 * Remove FormalParameter properties that were depreciated in ONNX 1.14 by [5074](https://github.com/onnx/onnx/issues/5074)
+
 
 ### Partner validation requests
 * [onnxruntime](issue to be created when rc is available https://github.com/microsoft/onnxruntime)
