@@ -28,7 +28,7 @@
 
 ### Key Updates
 
-* ai.onnx Opset 21
+* `ai.onnx` Opset 21
     * Update to support int4 and uint4:
         * [Cast](https://onnx.ai/onnx/operators/onnx__Cast.html#cast-21), [CastLike](https://onnx.ai/onnx/operators/onnx__CastLike.html#CastLike-21), [Constant](https://onnx.ai/onnx/operators/onnx__Constant.html#Constant-21), [ConstantOfShape](https://onnx.ai/onnx/operators/onnx__ConstantOfShape.html#ConstantOfShape-21), [Identity](https://onnx.ai/onnx/operators/onnx__Identity.html#Identity-21), [If](https://onnx.ai/onnx/operators/onnx__If.html#If-21), [Loop](https://onnx.ai/onnx/operators/onnx__Loop.html#Loop-21), [Reshape](https://onnx.ai/onnx/operators/onnx__Reshape.html#Reshape-21), [Scan](https://onnx.ai/onnx/operators/onnx__Scan.html#Scan-21), [Shape](https://onnx.ai/onnx/operators/onnx__Shape.html#Shape-21), [Size](https://onnx.ai/onnx/operators/onnx__Size.html#Size-21)
      * Update to support float8e4m3fnuz, float8e5m2, float8e5m2fnuz, int4 and uint4:
@@ -38,14 +38,14 @@
     * Support bfloat16 and float16 scales. Support float8e4m3fn, float8e4m3fnuz, float8e5m2, float8e5m2fnuz quantized tensors:
         * [QLinearMatMul](https://onnx.ai/onnx/operators/onnx__QLinearMatMul.html#QLinearMatMul-21), 
     * Add `stash_type` attribute to [GroupNormalization](https://onnx.ai/onnx/operators/onnx__GroupNormalization.html#GroupNormalization-21) and change input shape of scale and bias from (G) to (C).
-* ai.onnx.ml Opset 5
+* `ai.onnx.ml` Opset 5
     * Addeded new  operator [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#treeensemble-5-ai-onnx-ml)
     * Deprecated [TreeEnsembleClassifier](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleClassifier.html#l-onnx-opai-onnx-ml-treeensembleclassifier-5) and [TreeEnsembleRegressor](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleRegressor.html#l-onnx-opai-onnx-ml-treeensembleregressor-5)
 * IR Version 10
     * Added support for UINT4, INT4 types
     * GraphProto, FunctionProto, NodeProto added `metadata_props` field
     * FunctionProto added `value_info` field
-* Support registering custom OpSchemas via Python interface
+* Support registering custom `OpSchema`s via Python interface
 * Support Python 3.12
 * C++17 now required to compile ONNX
 
