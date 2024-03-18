@@ -201,13 +201,12 @@ None
 
 
 ### Partner validation requests
-* [onnxruntime](issue to be created when rc is available https://github.com/microsoft/onnxruntime)
-* [pytorch](https://github.com/pytorch/pytorch) validated ([https://github.com/pytorch/pytorch/pull/110663](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fpytorch%2Fpytorch%2Fpull%2F110663&data=05%7C01%7CLiqun.Fu%40microsoft.com%7Cb727256d33b84ada77f908dbca92505d%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638326502011167797%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=4I%2Fnfov7VfA%2Bak1UWJuBArfxC18tTAAMk9lYeR%2FRdik%3D&reserved=0))
-* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues) https://github.com/onnx/onnx-tensorflow/issues/1068
-* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues) https://github.com/onnx/tensorflow-onnx/issues/2254
-* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues) https://github.com/onnx/sklearn-onnx/issues/1033
-* [onnxmltools](https://github.com/onnx/onnxmltools/issues) https://github.com/onnx/onnxmltools/issues/659
-* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues) https://github.com/onnx/onnx-tensorrt/issues/942
+* [onnxruntime](https://github.com/microsoft/onnxruntime/pull/19745) Passed rc2: Most CIs passed. CIs not passing are with known issues (mostly with non-implementation of new ops)
+* [pytorch](https://github.com/pytorch/pytorch) validated ([https://github.com/pytorch/pytorch/pull/121097]* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues) https://github.com/onnx/onnx-tensorflow/issues/1068
+* [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues) https://github.com/onnx/tensorflow-onnx/issues/2318
+* [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues) https://github.com/onnx/sklearn-onnx/issues/1083
+* [onnxmltools](https://github.com/onnx/onnxmltools/issues) https://github.com/onnx/onnxmltools/issues/686
+* [onnx-tensort](https://github.com/onnx/onnx-tensorrt/issues) https://github.com/onnx/onnx-tensorrt/issues/958
 * [onnx-coreml](https://github.com/onnx/onnx-coreml/issues) this repo is archieved
 
 # Contributors
