@@ -201,7 +201,7 @@ None
 
 
 ### Partner validation requests
-* [onnxruntime](https://github.com/microsoft/onnxruntime/pull/19745) Passed rc2: Most CIs passed. CIs not passing are with known issues (mostly with non-implementation of new ops)
+* [onnxruntime](https://github.com/microsoft/onnxruntime) validated (https://github.com/microsoft/onnxruntime/pull/19745 Most CIs passed. CIs not passing are with known issues (mostly with non-implementation of new ops)
 * [pytorch](https://github.com/pytorch/pytorch) validated ([https://github.com/pytorch/pytorch/pull/121097]* [onnx-tensorflow](https://github.com/onnx/onnx-tensorflow/issues) https://github.com/onnx/onnx-tensorflow/issues/1068
 * [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx/issues) https://github.com/onnx/tensorflow-onnx/issues/2318
 * [sklearn-onnx](https://github.com/onnx/sklearn-onnx/issues) https://github.com/onnx/sklearn-onnx/issues/1083
