@@ -39,7 +39,7 @@
         * [QLinearMatMul](https://onnx.ai/onnx/operators/onnx__QLinearMatMul.html#QLinearMatMul-21), 
     * Add `stash_type` attribute to [GroupNormalization](https://onnx.ai/onnx/operators/onnx__GroupNormalization.html#GroupNormalization-21) and change input shape of scale and bias from (G) to (C).
 * `ai.onnx.ml` Opset 5
-    * Addeded new  operator [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#treeensemble-5-ai-onnx-ml)
+    * Added new  operator [TreeEnsemble](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsemble.html#treeensemble-5-ai-onnx-ml)
     * Deprecated [TreeEnsembleClassifier](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleClassifier.html#l-onnx-opai-onnx-ml-treeensembleclassifier-5) and [TreeEnsembleRegressor](https://onnx.ai/onnx/operators/onnx_aionnxml_TreeEnsembleRegressor.html#l-onnx-opai-onnx-ml-treeensembleregressor-5)
 * IR Version 10
     * Added support for UINT4, INT4 types
