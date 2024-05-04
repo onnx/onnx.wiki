@@ -1,7 +1,6 @@
 ### Guides
 
 - [Update an operator](Checklist-for-updating-an-existing-operator)
-- [Managing Experimental Ops](Managing-Experimental-Ops)
 
 ### Release logistics
 
