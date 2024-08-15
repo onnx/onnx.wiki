@@ -81,22 +81,40 @@ None
 | Enable additional ruff rules (#6032) | [6032](https://github.com/onnx/onnx/pull/6032) | |
 | Add missing shape inference check for DequantizeLinear (#6080) | [6080](https://github.com/onnx/onnx/pull/6080) | |
 | Add bfloat16 to all relevant ops (#6099) | [6099](https://github.com/onnx/onnx/pull/6099) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-
+| fix(ci): install python dependencies with --only-binary :all: in manylinux (#6120) | [6120](https://github.com/onnx/onnx/pull/6120) | |
+| fix: install google-re2 with --only-binary option (#6129) | [6129](https://github.com/onnx/onnx/pull/6129) | |
+| Specify axis parameter for DequantizeLinear when input rank is 1 (#6095) | [6095](https://github.com/onnx/onnx/pull/6095) | |
+| Pin onnxruntime to 1.17.3 for release CIs (#6143) | [6143](https://github.com/onnx/onnx/pull/6143) | |
+| Fix INT4 TensorProto byte size is 5x larger than expected with negative values (#6161) | [6161](https://github.com/onnx/onnx/pull/6161) | |
+| Mitigate tarball directory traversal risks (#6164) | [6164](https://github.com/onnx/onnx/pull/6164) | |
+| Fix reference implementation for ScatterND with 4D tensors (#6174) | [6174](https://github.com/onnx/onnx/pull/6174) | |
+| Addition of group > 1 in test and in backend for ConvTranspose (#6175) | [6175](https://github.com/onnx/onnx/pull/6175) | |
+| Support for bfloat16 for binary, unary operators in reference implementation (#6166) | [6166](https://github.com/onnx/onnx/pull/6166) | |
+| Refactor windows workflow to work on standard windows (#6190) | [6190](https://github.com/onnx/onnx/pull/6190) | |
+| Fix a few crashes while running shape inference (#6195) | [6195](https://github.com/onnx/onnx/pull/6195) | |
+| Update onnx to work with numpy>=2.0 (#6196) | [6196](https://github.com/onnx/onnx/pull/6196) | |
+| Use sets to improve performance of dfs search (#6213) | [6213](https://github.com/onnx/onnx/pull/6213) | |
+| Upgrade reuse to v4.0.0 (#6216) | [6216](https://github.com/onnx/onnx/pull/6216) | |
+| Makes to_array, from_array support custom numpy dtype, support float16 type in parser (#6170) | [6170](https://github.com/onnx/onnx/pull/6170) | |
+| Handle functions in external data helper (#6233) | [6233](https://github.com/onnx/onnx/pull/6233) | |
+| Refactor safe extract method to fix issue 6215 (#6222) | [6222](https://github.com/onnx/onnx/pull/6222) | |
+| move examples dir (#6230) | [6230](https://github.com/onnx/onnx/pull/6230) | |
+| Use MACOSX_DEPLOYMENT_TARGET=12.0 for macOS wheels (#6242) | [6242](https://github.com/onnx/onnx/pull/6242) | |
+| Handle the optional input in infer_node_outputs (#6250) | [6250](https://github.com/onnx/onnx/pull/6250) | |
+| Add check on dimensions in Gemm opset 6 (#6217) | [6217](https://github.com/onnx/onnx/pull/6217) | |
+| Update broken URLs (#6255) | [6255](https://github.com/onnx/onnx/pull/6255) | |
 
 ### Test improvements
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
 | Migrate CI to use Github Actions (#6075) | [6075](https://github.com/onnx/onnx/pull/6075) | |
 | Add shape inference test for custom op (#6068) | [6068](https://github.com/onnx/onnx/pull/6068) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-
+| chore(ci): build and test macOS universal2 wheels on macOS arm64 (#6117) | [6117](https://github.com/onnx/onnx/pull/6117) | |
+| Fix input names for quantize/dequantize ONNX backend tests (#6122) | [6122](https://github.com/onnx/onnx/pull/6122) | |
+| Verify model deletion after testing (#6127) | [6127](https://github.com/onnx/onnx/pull/6127) | |
+| Better name for Github Action and fix Windows build on CI (#6173) | [6173](https://github.com/onnx/onnx/pull/6173) | |
+| Fix CI on Windows 3.12 (#6179) | [6179](https://github.com/onnx/onnx/pull/6179) | |
+| Rename test name with duplicated names, add logic to check it does not happen again (#6194) | [6194](https://github.com/onnx/onnx/pull/6194) | |
 
 ### Documentation updates
 | Description | PR | Status | Notes |      
@@ -105,13 +123,18 @@ None
 | Add more partner projects to be notified about new releases (#6042) | [6042](https://github.com/onnx/onnx/pull/6042) | |
 | Update release process documentation (#6043) | [6043](https://github.com/onnx/onnx/pull/6043) | |
 | Update CI pipeline README (#6086) | [6086](https://github.com/onnx/onnx/pull/6086) | |
-| (#) | [](https://github.com/onnx/onnx/pull/) | |
-
+| Add/Format License/Copyright headers (#6128) | [6128](https://github.com/onnx/onnx/pull/6128) | |
+| Add alternative approach in ONNX converter section (#6188) | [6188](https://github.com/onnx/onnx/pull/6188) | |
+| Update minor reuse stuff (#6221) | [6221](https://github.com/onnx/onnx/pull/6221) | |
+| Handle functions in external data helper (#6233) | [](https://github.com/onnx/onnx/pull/6233) | |
+| typo: Update OnnxReleases.md (#6231) | [6231](https://github.com/onnx/onnx/pull/6231) | |
+| Add the missing python api docs (#6237) | [6237](https://github.com/onnx/onnx/pull/6237) | |
+| ExternalData - On Windows document proper offset for memory mapping support (#6247) | [](https://github.com/onnx/onnx/pull/6247) | |
 
 ### Security updates
 | Description | PR | Status | Notes |      
 |--------------------------------------|:------:|:------------:|:------------:|
-None
+| a) add license/Copyright header, b) add missing TopLevel Security (#6184) | [6184](https://github.com/onnx/onnx/pull/6184) | |
 
 ### Deprecation notice
 
