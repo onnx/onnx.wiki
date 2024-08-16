@@ -37,38 +37,54 @@ None
 ### Operator updates in ai.onnx opset 22
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-| Acos | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Acosh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Asin | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Asinh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Atan | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Atanh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Averagpool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Conv | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| ConvTranspose | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Cos | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Cosh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| DeformConv | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Det | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| Dropout | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| EyeLike | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| GRU | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| GlobalAveragePool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| GlobalLpPool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-| GlobalMaxPool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
-
-
-|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
-|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
-|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
-|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
-|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
-
+| Acos | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Acosh | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Asin | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Asinh | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Atan | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Atanh | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Averagpool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Bernoulli | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Conv | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| ConvTranspose | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Cos | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Cosh | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| DeformConv | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Det | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Dropout | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Elu | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| EyeLike | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GRU | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GlobalAveragePool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GlobalLpPool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GlobalMaxPool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GridSample | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| HardSigmoid | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| HardSwish | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| InstanceNormalization | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| LSTM | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| LpNormalization | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| LpPool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| MaxPool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| MaxRoiPool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| MaxUnpool | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Mish | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Multinomial | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| NegativeLogLikelihoodLoss | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| RNN | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| RandomNormal | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| RandomNormalLike | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| RandomUniform | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| RandomUniformLike | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| RoiAlign | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Round | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Selu | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Sin | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Sinh | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Softplus | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Softsign | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Tan | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| ThresholdedRelu | Support bfloat16 ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
 
 ### Function updates in ai.onnx opset 22
 | Function Name | Description |Validation status | ONNX PR 
