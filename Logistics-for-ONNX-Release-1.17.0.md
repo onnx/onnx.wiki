@@ -37,7 +37,38 @@ None
 ### Operator updates in ai.onnx opset 22
 | Op Name | Description |Validation status | ONNX PR 
 |---------|:-------------------------:|:------------:|:------------:|
-None
+| Acos | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Acosh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Asin | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Asinh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Atan | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Atanh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Averagpool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Conv | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| ConvTranspose | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Cos | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Cosh | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| DeformConv | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Det | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| Dropout | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| EyeLike | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GRU | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GlobalAveragePool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GlobalLpPool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+| GlobalMaxPool | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+|  | Add bfloat16 to all relevant ops ||[#6099](https://github.com/onnx/onnx/pull/6099)|:
+
+
+|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
+|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
+|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
+|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
+|  |  ||[#](https://github.com/onnx/onnx/pull/)|:
+
 
 ### Function updates in ai.onnx opset 22
 | Function Name | Description |Validation status | ONNX PR 
