@@ -1,4 +1,5 @@
 
+* 1.17 Intel: Raghavan Naresh Sarangapani
 * 1.16 IBM: Charles Volzka
 * 1.15 Liqun Fu
 * 1.14 Nvidia: yuanyao-nv
