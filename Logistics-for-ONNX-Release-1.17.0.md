@@ -12,13 +12,16 @@
 * 08/20 - Cut the release branch named `rel-1.17.0` from `main`
     * All PRs with [1.17 milestone](https://github.com/onnx/onnx/pulls?q=is%3Apr+is%3Aopen+milestone%3A1.17+) must be validated and merged by this date. (done)
     * Only bug / regression fixes allowed in `rel-1.17.0` after branch cut
-    * 08/20 - create a pr to set VERSION_NUMBER content: 1.17.0rc1 and merge to `rel-1.17.0` branch (in progress)
-    * 08/20 - create a pr to bump VERSION_NUMBER to 1.18.0 in `main` branch (in progress)
+    * 08/20 - create a pr to set VERSION_NUMBER content: 1.17.0rc1 and merge to `rel-1.17.0` branch (done)
+    * 08/20 - create a pr to bump VERSION_NUMBER to 1.18.0 in `main` branch (done)
         * opset version will be bumped up once new/updated ops are added.
-* 08/23 - Create test packages for v1.17.0rc1
+    * 09/04 - Resolve all test failures in `rel-1.17.0` branch . (done)
+
+* 09/05 - Create test packages for v1.17.0rc1 and upload to TestPyPi (in-progress)
+* 09/13 - Validation completion target for v1.17.0rc1.
 * Once validation is completed: (dates tentative based validation completion)
-    * 08/27 - create a pr to set VERSION_NUMBER content: 1.17.0 and merge to `rel-1.17.0` branch
-    * 08/27 - 1.17.0 Official Release
+    * 09/14 - create a pr to set VERSION_NUMBER content: 1.17.0 and merge to `rel-1.17.0` branch
+    * 09/20 - 1.17.0 Official Release
 
 ### References
 * [Drafting ONNX Releases](https://github.com/onnx/onnx/blob/master/docs/OnnxReleases.md)
