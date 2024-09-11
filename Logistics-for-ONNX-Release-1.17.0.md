@@ -152,6 +152,8 @@ None
 | Handle the optional input in infer_node_outputs (#6250) | [6250](https://github.com/onnx/onnx/pull/6250) | |
 | Add check on dimensions in Gemm opset 6 (#6217) | [6217](https://github.com/onnx/onnx/pull/6217) | |
 | Update broken URLs (#6255) | [6255](https://github.com/onnx/onnx/pull/6255) | |
+| The latest protobuf pkg 5.28.0 is failing on Windows. use the one pre… (#6342) | [6342](https://github.com/onnx/onnx/pull/6342) | |
+| Remove unused variables (#6303) | [6303](https://github.com/onnx/onnx/pull/6303) | |
 
 ### Test improvements
 | Description | PR | Status | Notes |      
@@ -179,6 +181,7 @@ None
 | typo: Update OnnxReleases.md (#6231) | [6231](https://github.com/onnx/onnx/pull/6231) | |
 | Add the missing python api docs (#6237) | [6237](https://github.com/onnx/onnx/pull/6237) | |
 | ExternalData - On Windows document proper offset for memory mapping support (#6247) | [6247](https://github.com/onnx/onnx/pull/6247) | |
+| Fix main url checks (#6312) | [6312](https://github.com/onnx/onnx/pull/6312) | |
 
 ### Security updates
 | Description | PR | Status | Notes |      
