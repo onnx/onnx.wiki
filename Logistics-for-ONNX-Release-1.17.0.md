@@ -18,7 +18,7 @@
     * 09/04 - Resolve all test failures in `rel-1.17.0` branch . (done)
 
 * 09/10 - Create test packages for v1.17.0rc1 and upload to TestPyPi (done)
-* 09/12 - Open issues on external repos for v1.17.0rc1 integration and testing (in-progress)
+* 09/12 - Open issues on external repos for v1.17.0rc1 integration and testing (done)
 * 09/27 - Validation completion target for v1.17.0rc1. (in-progress)
 * Once validation is completed: (dates tentative based validation completion)
     * 09/28 - create a pr to set VERSION_NUMBER content: 1.17.0 and merge to `rel-1.17.0` branch
@@ -203,9 +203,9 @@ None
 | [tensorrt](https://github.com/onnx/onnx-tensorrt) | [996](https://github.com/onnx/onnx-tensorrt/issues/996) | Filed |
 | [sklearn-onnx](https://github.com/onnx/sklearn-onnx) | [1126](https://github.com/onnx/sklearn-onnx/issues/1126) | Filed |
 | [onnxconverter-common](https://github.com/microsoft/onnxconverter-common) | [302](https://github.com/microsoft/onnxconverter-common/issues/302) | Filed |
-| []() | []() | Filed |
-| []() | []() | Filed |
-| []() | []() | Filed |
+| [onnxmltools](https://github.com/onnx/onnxmltools) | [700](https://github.com/onnx/onnxmltools/issues/700) | Filed |
+| [quantco/spox](https://github.com/Quantco/spox) | [179](https://github.com/Quantco/spox/issues/179) | Filed |
+| [onnx-feedstock](https://github.com/conda-forge/onnx-feedstock) | TBA | TBA |
 
 # Contributors
 To get contributors: 
@@ -218,5 +218,5 @@ To get contributors:
     v1.16.0
     ```
 
-Thanks to these individuals for their contributions in this release since last 1.16.0 release:
+Thanks to these individuals for their contributions in this release since last 1.17.0 release: TBA
 
