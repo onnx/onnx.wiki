@@ -198,8 +198,11 @@ None
 | Repository | Issue Link | Validation status  
 |---------|:-------------------------:|:------------:|
 | [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | Filed |
-| []() | []() | Filed |
-| []() | []() | Filed |
+| [pytorch](https://github.com/pytorch/pytorch) | [135919](https://github.com/pytorch/pytorch/issues/135919) | Filed |
+| [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx) | [2358](https://github.com/onnx/tensorflow-onnx/issues/2358) | Filed |
+| [tensorrt](https://github.com/onnx/onnx-tensorrt) | [996](https://github.com/onnx/onnx-tensorrt/issues/996) | Filed |
+| [sklearn-onnx](https://github.com/onnx/sklearn-onnx) | [1126](https://github.com/onnx/sklearn-onnx/issues/1126) | Filed |
+| [onnxconverter-common](https://github.com/microsoft/onnxconverter-common) | [302](https://github.com/microsoft/onnxconverter-common/issues/302) | Filed |
 | []() | []() | Filed |
 | []() | []() | Filed |
 | []() | []() | Filed |
