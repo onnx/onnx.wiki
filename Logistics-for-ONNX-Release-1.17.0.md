@@ -2,7 +2,7 @@
 
 **Release Manager:** Raghavan Naresh Sarangapani
 
-**Target Release date**: 09/22/2024
+**Target Release date**: 09/30/2024
 
 ## Timetable (plan)
 
@@ -18,10 +18,11 @@
     * 09/04 - Resolve all test failures in `rel-1.17.0` branch . (done)
 
 * 09/10 - Create test packages for v1.17.0rc1 and upload to TestPyPi (done)
-* 09/20 - Validation completion target for v1.17.0rc1. (in-progress)
+* 09/12 - Open issues on external repos for v1.17.0rc1 integration and testing (in-progress)
+* 09/27 - Validation completion target for v1.17.0rc1. (in-progress)
 * Once validation is completed: (dates tentative based validation completion)
-    * 09/20 - create a pr to set VERSION_NUMBER content: 1.17.0 and merge to `rel-1.17.0` branch
-    * 09/22 - 1.17.0 Official Release
+    * 09/28 - create a pr to set VERSION_NUMBER content: 1.17.0 and merge to `rel-1.17.0` branch
+    * 09/30 - 1.17.0 Official Release
 
 ### References
 * [Drafting ONNX Releases](https://github.com/onnx/onnx/blob/master/docs/OnnxReleases.md)
