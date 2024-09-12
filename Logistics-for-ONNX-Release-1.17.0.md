@@ -195,6 +195,14 @@ None
 ### Deprecation notice
 
 ### Partner validation requests
+| Repository | Issue Link | Validation status  
+|---------|:-------------------------:|:------------:|
+| [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | Filed |
+| []() | []() | Filed |
+| []() | []() | Filed |
+| []() | []() | Filed |
+| []() | []() | Filed |
+| []() | []() | Filed |
 
 # Contributors
 To get contributors: 
