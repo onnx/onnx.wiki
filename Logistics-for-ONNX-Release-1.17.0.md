@@ -195,6 +195,7 @@ None
 ### Deprecation notice
 
 ### Partner validation requests
+#### Status updated on 09/23/2024 - 18:20 GMT
 | Repository | Issue Link | PR Link | Validation status  
 |---------|:-------------------------:|:------------:|:------------:|
 | [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | [21897](https://github.com/microsoft/onnxruntime/pull/21897) | PR in progress |
@@ -204,7 +205,7 @@ None
 | [sklearn-onnx](https://github.com/onnx/sklearn-onnx) | [1126](https://github.com/onnx/sklearn-onnx/issues/1126) | | Filed |
 | [onnxconverter-common](https://github.com/microsoft/onnxconverter-common) | [302](https://github.com/microsoft/onnxconverter-common/issues/302) | | Filed |
 | [onnxmltools](https://github.com/onnx/onnxmltools) | [700](https://github.com/onnx/onnxmltools/issues/700) | | Filed |
-| [quantco/spox](https://github.com/Quantco/spox) | [179](https://github.com/Quantco/spox/issues/179) | | Filed |
+| [quantco/spox](https://github.com/Quantco/spox) | [179](https://github.com/Quantco/spox/issues/179) | | Validated |
 | [onnx-feedstock](https://github.com/conda-forge/onnx-feedstock) | TBA | TBA | TBA |
 
 # Contributors
