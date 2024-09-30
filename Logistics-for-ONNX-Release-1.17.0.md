@@ -199,7 +199,7 @@ None
 | Repository | Issue Link | PR Link | Validation status  
 |---------|:-------------------------:|:------------:|:------------:|
 | [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | [21897](https://github.com/microsoft/onnxruntime/pull/21897) | PR in progress |
-| [pytorch](https://github.com/pytorch/pytorch) | [135919](https://github.com/pytorch/pytorch/issues/135919) | [136476]https://github.com/pytorch/pytorch/pull/136476 | Validated |
+| [pytorch](https://github.com/pytorch/pytorch) | [135919](https://github.com/pytorch/pytorch/issues/135919) | [136476](https://github.com/pytorch/pytorch/pull/136476) | Validated |
 | [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx) | [2358](https://github.com/onnx/tensorflow-onnx/issues/2358) | | Filed |
 | [tensorrt](https://github.com/onnx/onnx-tensorrt) | [996](https://github.com/onnx/onnx-tensorrt/issues/996) | | Filed |
 | [sklearn-onnx](https://github.com/onnx/sklearn-onnx) | [1126](https://github.com/onnx/sklearn-onnx/issues/1126) | | Filed |
