@@ -195,7 +195,7 @@ None
 ### Deprecation notice
 
 ### Partner validation requests
-#### Status updated on 09/23/2024 - 18:20 GMT
+#### Status updated on 09/30/2024 - 18:20 GMT
 | Repository | Issue Link | PR Link | Validation status  
 |---------|:-------------------------:|:------------:|:------------:|
 | [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | [21897](https://github.com/microsoft/onnxruntime/pull/21897) | PR in progress |
