@@ -210,7 +210,7 @@ None
 
 # Contributors
 Thanks to these individuals for their contributions in this release since last 1.17.0 release:
-[Aditya Goel](https://github.com/adityagoel4512 "adityagoel4512"), [Adrian Lizarraga](https://github.com/adrianlizarraga "adrianlizarraga"), [Aman K. Shihab](https://github.com/amankshihab "amankshihab"), [Andreas Fehlner](https://github.com/andife "andife"), [Charles Volzka](https://github.com/cjvolzka "cjvolzka"), [Christian Bourjau](https://github.com/cbourjau "cbourjau"), [Danni](https://github.com/isdanni "isdanni"), [G. Ramalingam](https://github.com/gramalingam "gramalingam"), [Justin Chu](https://github.com/justinchuby "justinchuby"), [Kyle Sayers](https://github.com/kylesayrs "kylesayrs"), [Matthieu Darbois](https://github.com/mayeut "mayeut"), [Raghavan Naresh Sarangapani](https://github.com/roborags "roborags"), [Ramakrishnan Sivakumar](https://github.com/ramkrishna2910 "ramkrishna2910"), [RoboSchmied](https://github.com/RoboSchmied "RoboSchmied"), [Thiago Crepaldi](https://github.com/thiagocrepaldi "thiagocrepaldi"), [Xavier Dupré](https://github.com/xadupre "xadupre"), [dependabot[bot]](https://github.com/dependabot%5Bbot%5D "dependabot[bot]"), [ivberg](https://github.com/ivberg "ivberg"), [liqun Fu](https://github.com/liqunfu "liqunfu"), [sunflowersxu](https://github.com/sunflowersxu "sunflowersxu"), [uint256_t](https://github.com/maekawatoshiki "maekawatoshiki"), [yancong](https://github.com/ice-tong "ice-tong")
+[Aditya Goel](https://github.com/adityagoel4512 "adityagoel4512"), [Adrian Lizarraga](https://github.com/adrianlizarraga "adrianlizarraga"), [Aman K. Shihab](https://github.com/amankshihab "amankshihab"), [Andreas Fehlner](https://github.com/andife "andife"), [Charles Volzka](https://github.com/cjvolzka "cjvolzka"), [Christian Bourjau](https://github.com/cbourjau "cbourjau"), [Danni](https://github.com/isdanni "isdanni"), [G. Ramalingam](https://github.com/gramalingam "gramalingam"), [Justin Chu](https://github.com/justinchuby "justinchuby"), [Kyle Sayers](https://github.com/kylesayrs "kylesayrs"), [Matthieu Darbois](https://github.com/mayeut "mayeut"), [Raghavan Naresh Sarangapani](https://github.com/roborags "roborags"), [Ramakrishnan Sivakumar](https://github.com/ramkrishna2910 "ramkrishna2910"), [RoboSchmied](https://github.com/RoboSchmied "RoboSchmied"), [Thiago Crepaldi](https://github.com/thiagocrepaldi "thiagocrepaldi"), [Xavier Dupré](https://github.com/xadupre "xadupre"), [ivberg](https://github.com/ivberg "ivberg"), [liqun Fu](https://github.com/liqunfu "liqunfu"), [sunflowersxu](https://github.com/sunflowersxu "sunflowersxu"), [uint256_t](https://github.com/maekawatoshiki "maekawatoshiki"), [yancong](https://github.com/ice-tong "ice-tong")
 
 To get contributors: 
 * Use [script](https://gist.github.com/abock/30fc4e8b1fd1e879e113597ff536aa35) written by [Aaron Bockover](https://github.com/abock).
@@ -221,6 +221,3 @@ To get contributors:
     GITHUB_TOKEN="YOUR_TOKEN" python contributor-list.py --github-repo-owner onnx --github-repo-name onnx --git-branch rel-1.17.0 --since-ref 
     v1.16.0
     ```
-
-
-
