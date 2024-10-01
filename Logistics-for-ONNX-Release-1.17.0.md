@@ -199,9 +199,10 @@ None
 ### Deprecation notice
 
 ### Partner validation requests
-#### Status updated on 09/30/2024 - 18:20 GMT
+#### Status updated on 10/01/2024 - 22:45 GMT
 | Repository | Issue Link | PR Link | Validation status  
 |---------|:-------------------------:|:------------:|:------------:|
+| [conda-forge/onnx-feedstock](https://github.com/conda-forge/onnx-feedstock) | | [123](https://github.com/conda-forge/onnx-feedstock/pull/123) | PR checks progress |
 | [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | [21897](https://github.com/microsoft/onnxruntime/pull/21897) | PR in progress |
 | [pytorch](https://github.com/pytorch/pytorch) | [135919](https://github.com/pytorch/pytorch/issues/135919) | [136476](https://github.com/pytorch/pytorch/pull/136476) | Validated |
 | [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx) | [2358](https://github.com/onnx/tensorflow-onnx/issues/2358) | | Filed |
