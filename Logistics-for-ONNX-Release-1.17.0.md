@@ -211,7 +211,6 @@ None
 | [onnxconverter-common](https://github.com/microsoft/onnxconverter-common) | [302](https://github.com/microsoft/onnxconverter-common/issues/302) | | Filed |
 | [onnxmltools](https://github.com/onnx/onnxmltools) | [700](https://github.com/onnx/onnxmltools/issues/700) | | Filed |
 | [quantco/spox](https://github.com/Quantco/spox) | [179](https://github.com/Quantco/spox/issues/179) | | Validated |
-| [onnx-feedstock](https://github.com/conda-forge/onnx-feedstock) | TBA | TBA | TBA |
 
 # Contributors
 Thanks to these individuals for their contributions in this release since last 1.17.0 release:
