@@ -2,7 +2,7 @@
 
 **Release Manager:** Raghavan Naresh Sarangapani
 
-**Target Release date**: 10/01/2024
+**Release date**: 10/01/2024
 
 ## Timetable (plan)
 
@@ -199,15 +199,15 @@ None
 ### Deprecation notice
 
 ### Partner validation requests
-#### Status updated on 10/01/2024 - 22:45 GMT
+#### Status updated on 10/03/2024 - 16:15 GMT
 | Repository | Issue Link | PR Link | Validation status  
 |---------|:-------------------------:|:------------:|:------------:|
-| [conda-forge/onnx-feedstock](https://github.com/conda-forge/onnx-feedstock) | | [123](https://github.com/conda-forge/onnx-feedstock/pull/123) | PR checks progress |
+| [conda-forge/onnx-feedstock](https://github.com/conda-forge/onnx-feedstock) | | [123](https://github.com/conda-forge/onnx-feedstock/pull/123) | PR checks passed , awaiting review and merge |
 | [onnxruntime](https://github.com/microsoft/onnxruntime) | [22083](https://github.com/microsoft/onnxruntime/issues/22083) | [21897](https://github.com/microsoft/onnxruntime/pull/21897) | PR in progress |
 | [pytorch](https://github.com/pytorch/pytorch) | [135919](https://github.com/pytorch/pytorch/issues/135919) | [136476](https://github.com/pytorch/pytorch/pull/136476) | Validated |
 | [tensorflow-onnx](https://github.com/onnx/tensorflow-onnx) | [2358](https://github.com/onnx/tensorflow-onnx/issues/2358) | | Filed |
 | [tensorrt](https://github.com/onnx/onnx-tensorrt) | [996](https://github.com/onnx/onnx-tensorrt/issues/996) | | Filed |
-| [sklearn-onnx](https://github.com/onnx/sklearn-onnx) | [1126](https://github.com/onnx/sklearn-onnx/issues/1126) | | Filed |
+| [sklearn-onnx](https://github.com/onnx/sklearn-onnx) | [1126](https://github.com/onnx/sklearn-onnx/issues/1126) | [1130](https://github.com/onnx/sklearn-onnx/pull/1130) | Validated |
 | [onnxconverter-common](https://github.com/microsoft/onnxconverter-common) | [302](https://github.com/microsoft/onnxconverter-common/issues/302) | | Filed |
 | [onnxmltools](https://github.com/onnx/onnxmltools) | [700](https://github.com/onnx/onnxmltools/issues/700) | | Filed |
 | [quantco/spox](https://github.com/Quantco/spox) | [179](https://github.com/Quantco/spox/issues/179) | | Validated |
