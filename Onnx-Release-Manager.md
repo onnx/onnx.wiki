@@ -1,6 +1,7 @@
 
-| Release    | Company | Manager |
+| Release | Company | Manager |
 | -------- | ------- | ------ |
+| 1.18 | AMD | Krishna | 
 | 1.17 | Intel | Raghavan Naresh Sarangapani |
 | 1.16 | IBM | Charles Volzka |
 | 1.15 | Microsoft | Liqun Fu |
