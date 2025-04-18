@@ -19,3 +19,7 @@
 * Experimental support for 3.13t for some os (Windows, Mac)
 * Deprecate Python 3.8
 * Bumped minimum protobuf version
+
+## Partner Repo issues:
+
+- [Onnxruntime](https://github.com/microsoft/onnxruntime/issues/24468), 
