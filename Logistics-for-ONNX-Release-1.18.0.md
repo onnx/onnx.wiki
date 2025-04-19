@@ -17,9 +17,9 @@
 * IR Version 11
 * Added FLOAT4E2M1 and multi-device configuration support.
 * Support Python 3.13
-* Experimental support for 3.13t for some os (Windows, Mac)
+* Experimental support for 3.13t (Windows, Mac)
 * Deprecate Python 3.8
-* Bumped minimum protobuf version
+* Minimum protobuf version is upgraded to v25.1 
 
 ## Partner Repo issues:
 
