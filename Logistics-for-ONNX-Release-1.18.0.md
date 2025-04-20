@@ -21,7 +21,7 @@
 * Added FLOAT4E2M1 and multi-device configuration support.
 * Support Python 3.13
 * Experimental support for 3.13t (Windows, Mac)
-* Deprecate Python 3.8
+* Removed support for Python 3.8
 * Minimum protobuf version is upgraded to v25.1 
 
 ## Partner Repo issues:
