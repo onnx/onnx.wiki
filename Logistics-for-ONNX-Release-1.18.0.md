@@ -18,6 +18,7 @@
 
 ## Key Updates:
 * IR Version 11
+* Opset 23
 * Added FLOAT4E2M1 and multi-device configuration support.
 * Support Python 3.13
 * Experimental support for 3.13t (Windows, Mac)
