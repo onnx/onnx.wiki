@@ -20,9 +20,10 @@
 * IR Version 11
   * Added FLOAT4E2M1 and multi-device configuration support
 * Opset 23
-* Support Python 3.13
-* Experimental support for 3.13t (Windows, Mac)
-* Removed support for Python 3.8
+* Python support
+  * Support Python 3.13
+  * Experimental support for 3.13t (Windows, Mac)
+  * Removed support for Python 3.8
 * Minimum protobuf version is upgraded to v25.1
 * GroupNormalization-18 is now deprecated and replaced by GroupNormalization-23 due to an incorrect definition ([#6358](https://github.com/onnx/onnx/pull/6358))
 
