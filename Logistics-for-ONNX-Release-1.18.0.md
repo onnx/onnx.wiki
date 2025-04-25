@@ -14,7 +14,7 @@
 
 
 ## Updated Op list:
-[Attention](https://onnx.ai/onnx/operators/onnx__Attention.html#attention-23), [Cast](https://onnx.ai/onnx/operators/onnx__Cast.html#cast-23), [CastLike](https://onnx.ai/onnx/operators/onnx__CastLike.html#castlike-23), [Constant](https://onnx.ai/onnx/operators/onnx__Constant.html#constant-23), [ConstantOfShape](https://onnx.ai/onnx/operators/onnx__ConstantOfShape.html#constantofshape-23), [DequantizeLinear](https://onnx.ai/onnx/operators/onnx__DequantizeLinear.html#dequantizelinear-23), [Flatten](https://onnx.ai/onnx/operators/onnx__Flatten.html#flatten-23), [Identity](https://onnx.ai/onnx/operators/onnx__Identity.html#identity-23), [If](https://onnx.ai/onnx/operators/onnx__If.html#if-23), [Loop](https://onnx.ai/onnx/operators/onnx__Loop.html#loop-23), [Pad](https://onnx.ai/onnx/operators/onnx__Pad.html#pad-23), [QuantizeLinear](https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html#quantizelinear-23), [RMSNormalization](https://onnx.ai/onnx/operators/onnx__RMSNormalization.html#rmsnormalization-23), [Reshape](https://onnx.ai/onnx/operators/onnx__Reshape.html#reshape-23), [RotaryEmbedding](https://onnx.ai/onnx/operators/onnx__RotaryEmbedding.html#rotaryembedding-23), [Scan](https://onnx.ai/onnx/operators/onnx__Scan.html#scan-23), [Shape](https://onnx.ai/onnx/operators/onnx__Shape.html#shape-23), [Size](https://onnx.ai/onnx/operators/onnx__Size.html#size-23), [Squeeze](https://onnx.ai/onnx/operators/onnx__Squeeze.html#squeeze-23), [Transpose](https://onnx.ai/onnx/operators/onnx__Transpose.html#transpose-23), [Unsqueeze](https://onnx.ai/onnx/operators/onnx__Unsqueeze.html#unsqueeze-23), 
+[Attention](https://onnx.ai/onnx/operators/onnx__Attention.html#attention-23), [Cast](https://onnx.ai/onnx/operators/onnx__Cast.html#cast-23), [CastLike](https://onnx.ai/onnx/operators/onnx__CastLike.html#castlike-23), [Constant](https://onnx.ai/onnx/operators/onnx__Constant.html#constant-23), [ConstantOfShape](https://onnx.ai/onnx/operators/onnx__ConstantOfShape.html#constantofshape-23), [DequantizeLinear](https://onnx.ai/onnx/operators/onnx__DequantizeLinear.html#dequantizelinear-23), [Flatten](https://onnx.ai/onnx/operators/onnx__Flatten.html#flatten-23), [Identity](https://onnx.ai/onnx/operators/onnx__Identity.html#identity-23), [If](https://onnx.ai/onnx/operators/onnx__If.html#if-23), [Loop](https://onnx.ai/onnx/operators/onnx__Loop.html#loop-23), [Pad](https://onnx.ai/onnx/operators/onnx__Pad.html#pad-23), [QuantizeLinear](https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html#quantizelinear-23), [RMSNormalization](https://onnx.ai/onnx/operators/onnx__RMSNormalization.html#rmsnormalization-23), [Reshape](https://onnx.ai/onnx/operators/onnx__Reshape.html#reshape-23), [RotaryEmbedding](https://onnx.ai/onnx/operators/onnx__RotaryEmbedding.html#rotaryembedding-23), [Scan](https://onnx.ai/onnx/operators/onnx__Scan.html#scan-23), [Shape](https://onnx.ai/onnx/operators/onnx__Shape.html#shape-23), [Size](https://onnx.ai/onnx/operators/onnx__Size.html#size-23), [Squeeze](https://onnx.ai/onnx/operators/onnx__Squeeze.html#squeeze-23), [Transpose](https://onnx.ai/onnx/operators/onnx__Transpose.html#transpose-23), [Unsqueeze](https://onnx.ai/onnx/operators/onnx__Unsqueeze.html#unsqueeze-23)
 
 ## Key Updates:
 * IR Version 11
@@ -22,7 +22,8 @@
 * Support Python 3.13
 * Experimental support for 3.13t (Windows, Mac)
 * Removed support for Python 3.8
-* Minimum protobuf version is upgraded to v25.1 
+* Minimum protobuf version is upgraded to v25.1
+* GroupNormalization-18 is now deprecated and replaced by GroupNormalization-23 due to an incorrect definition (https://github.com/onnx/onnx/pull/6358)
 
 ## Partner Repo issues:
 
