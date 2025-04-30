@@ -9,6 +9,7 @@
 * Next - Document key v1.18.0 changes for the release in this wiki
 * 4/09 - 1.18.0rc1 is at https://test.pypi.org/project/onnx/ (done)
 * 4/18 - Issues at partner repos (done)
+* 4/29 - 1.18.0rc2 is at https://test.pypi.org/project/onnx/ (done)
 * tbd: 5/2 - Validation completion target for v1.18.0rc1. 
 
 
