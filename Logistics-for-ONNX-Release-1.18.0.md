@@ -37,6 +37,7 @@
 
 ### Python API
 * onnx.save now raise when an external data file already exists (https://github.com/onnx/onnx/pull/6497)
+* All type casting functions are deprecated (https://github.com/onnx/onnx/pull/6639)
 
 ## Partner Repo issues:
 
