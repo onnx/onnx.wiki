@@ -33,10 +33,10 @@
 
 ### Build
 * Minimum protobuf version is upgraded to v25.1
-* A new option ONNX_BUILD_CUSTOM_PROTOBUF was added for CMAKE (https://github.com/onnx/onnx/pull/6495)
+* A new option ONNX_BUILD_CUSTOM_PROTOBUF is added for CMAKE (https://github.com/onnx/onnx/pull/6495)
 
 ### Python API
-* onnx.save now raise when an external data file already exists (https://github.com/onnx/onnx/pull/6497)
+* onnx.save now raises when an external data file already exists (https://github.com/onnx/onnx/pull/6497)
 * All type casting functions are deprecated (https://github.com/onnx/onnx/pull/6639)
 
 ## Partner Repo issues:
