@@ -28,12 +28,15 @@
   * Removed support for Python 3.8
   * Windows Arm64
 
-### Deprecations
+### Operator deprecation
 * GroupNormalization-18 is now deprecated and replaced by GroupNormalization-23 due to an incorrect definition ([#6358](https://github.com/onnx/onnx/pull/6358))
 
 ### Build
 * Minimum protobuf version is upgraded to v25.1
 * A new option ONNX_BUILD_CUSTOM_PROTOBUF was added for CMAKE (https://github.com/onnx/onnx/pull/6495)
+
+### Python API
+* onnx.save now raise when an external data file already exists (https://github.com/onnx/onnx/pull/6497)
 
 ## Partner Repo issues:
 
