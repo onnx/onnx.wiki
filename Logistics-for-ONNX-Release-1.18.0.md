@@ -27,8 +27,13 @@
   * Experimental support for Python 3.13t (Windows, Mac)
   * Removed support for Python 3.8
   * Windows Arm64
-* Minimum protobuf version is upgraded to v25.1
+
+### Deprecations
 * GroupNormalization-18 is now deprecated and replaced by GroupNormalization-23 due to an incorrect definition ([#6358](https://github.com/onnx/onnx/pull/6358))
+
+### Build
+* Minimum protobuf version is upgraded to v25.1
+* A new option ONNX_BUILD_CUSTOM_PROTOBUF was added for CMAKE (https://github.com/onnx/onnx/pull/6495)
 
 ## Partner Repo issues:
 
