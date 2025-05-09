@@ -20,6 +20,7 @@
 ## Key Updates:
 * IR Version 11
   * Added FLOAT4E2M1 and multi-device configuration support
+  * Relaxed naming requirements (https://github.com/onnx/onnx/pull/6652)
 * Opset 23
 * Python support
   * Support Python 3.13
