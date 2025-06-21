@@ -1,6 +1,7 @@
 
 | Release | Company | Manager |
 | -------- | ------- | ------ |
+| 1.19 | Nvidia | yuanyao-nv |
 | 1.18 | AMD | Krishna | 
 | 1.17 | Intel | Raghavan Naresh Sarangapani |
 | 1.16 | IBM | Charles Volzka |
