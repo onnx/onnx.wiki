@@ -1,4 +1,4 @@
-# ONNX Release 1.18.0
+# ONNX Release 1.19.0
 
 **Release Manager:** Yuan Yao (Nvidia)
 
