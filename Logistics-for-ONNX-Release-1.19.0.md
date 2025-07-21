@@ -1,0 +1,30 @@
+# ONNX Release 1.18.0
+
+**Release Manager:** Yuan Yao (Nvidia)
+
+## Timetable (plan)
+
+* 7/21 - Create v1.19.0 release wiki (done)
+* TBD - Cut the release branch named `rel-1.19.0` from `main`
+* TBD - Document key v1.19.0 changes for the release in this wiki
+* TBD - 1.19.0rc1 is at https://test.pypi.org/project/onnx/
+* TBD - Issues at partner repos
+* TBD - 1.19.0rc2 is at https://test.pypi.org/project/onnx/
+* TBD - Validation completion target for v1.19.0rc1. 
+
+
+
+## Updated Op list:
+
+## Key Updates:
+* IR Version 12
+  * Added FLOAT8E8M0 type
+
+
+### Operator deprecation
+
+### Build
+
+### Python API
+
+## Partner Repo issues:
