@@ -20,6 +20,9 @@
 * IR Version 12
   * Added FLOAT8E8M0 type
 
+### Deprecated
+
+https://github.com/onnx/onnx/pull/6987
 
 ### Operator deprecation
 
