@@ -5,7 +5,7 @@
 ## Timetable (plan)
 
 * 7/21 - Create v1.19.0 release wiki (done)
-* 7/31 - Cut the release branch named `rel-1.19.0` from `main`
+* 7/31 - Cut the release branch named `rel-1.19.0` from `main` (done)
 * TBD - Document key v1.19.0 changes for the release in this wiki
 * TBD - 1.19.0rc1 is at https://test.pypi.org/project/onnx/
 * TBD - Issues at partner repos
