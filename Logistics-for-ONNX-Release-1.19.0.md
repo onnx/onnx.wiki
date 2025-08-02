@@ -27,14 +27,4 @@
   * Added dependency on ml-dtypes
 
 
-### Deprecated
-
-https://github.com/onnx/onnx/pull/6987
-
-### Operator deprecation
-
-### Build
-
-### Python API
-
 ## Partner Repo issues:
