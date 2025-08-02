@@ -19,6 +19,13 @@
 ## Key Updates:
 * IR Version 12
   * Added FLOAT8E8M0 type
+* Opset 24
+  * Added Swish op
+  * Added TensorScatter op and updated Attention op for in-place KV caching
+* Other
+  * Python 3.14 support
+  * Added dependency on ml-dtypes
+
 
 ### Deprecated
 
