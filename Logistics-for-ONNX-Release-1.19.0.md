@@ -28,3 +28,13 @@
 
 
 ## Partner Repo issues:
+* onnxruntime: https://github.com/microsoft/onnxruntime/issues/25648
+* PyTorch: https://github.com/pytorch/pytorch/issues/159783
+* tensorflow-onnx: https://github.com/onnx/tensorflow-onnx/issues/2406
+* onnx-tensorrt: https://github.com/onnx/onnx-tensorrt/issues/1033
+* sklearn-onnx: https://github.com/onnx/sklearn-onnx/issues/1207
+* onnxconverter-common: https://github.com/microsoft/onnxconverter-common/issues/317
+* onnxmltools: https://github.com/onnx/onnxmltools/issues/727
+* spox: https://github.com/Quantco/spox/issues/241
+* onnx-feedstock: https://github.com/conda-forge/onnx-feedstock/issues/133
+
