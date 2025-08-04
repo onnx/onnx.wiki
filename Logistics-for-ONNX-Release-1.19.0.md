@@ -22,6 +22,7 @@
 * Opset 24
   * Added Swish op
   * Added TensorScatter op and updated Attention op for in-place KV caching
+  * Enabled FLOAT8E8M0 for QuantizeLinear, DequantizeLinear, and various other ops
 * Other
   * Python 3.14 support
   * Added dependency on ml-dtypes
