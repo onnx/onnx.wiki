@@ -8,7 +8,7 @@
 * 7/31 - Cut the release branch named `rel-1.19.0` from `main` (done)
 * 8/1 - Document key v1.19.0 changes for the release in this wiki (done)
 * 8/1 - 1.19.0rc1 is at https://test.pypi.org/project/onnx/ (done)
-* TBD - Issues at partner repos
+* TBD - Issues at partner repos (done)
 * TBD - 1.19.0rc2 is at https://test.pypi.org/project/onnx/
 * TBD - Validation completion target for v1.19.0rc1. 
 
