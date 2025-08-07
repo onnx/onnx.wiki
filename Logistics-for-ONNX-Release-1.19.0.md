@@ -26,6 +26,7 @@
 * Other
   * Python 3.14 support
   * Added dependency on ml-dtypes
+  * `BUILD_ONNX_PYTHON` symbol is removed. Please, use `ONNX_BUILD_PYTHON` instead.
 
 
 ## Partner Repo issues:
