@@ -15,6 +15,7 @@
 
 
 ## Updated Op list:
+Attention, Cast, CastLike, Constant, ConstantOfShape, DequantizeLinear, Flatten, Identity, If, Loop, Pad, QuantizeLinear, Reshape, Scan, Shape, Size, SplitToSequence, Squeeze, Swish, TensorScatter, TopK, Transpose, Unsqueeze.
 
 ## Key Updates:
 * IR Version 12
