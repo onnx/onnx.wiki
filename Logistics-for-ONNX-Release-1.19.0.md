@@ -22,7 +22,8 @@
 * Opset 24
   * Added Swish op
   * Added TensorScatter op and updated Attention op for in-place KV caching
-  * Enabled FLOAT8E8M0 for QuantizeLinear, DequantizeLinear, and various other ops
+  * Enabled FLOAT8E8M0 for QuantizeLinear, DequantizeLinear, Cast, CastLike, Constant, ConstantOfShape, Identity, Reshape, Shape, Size, If, Loop, Scan, Flatten, Pad, Squeeze, Unsqueeze, Transpose.
+  * Enabled BF16 for TopK and SplitToSequence.
 * Other
   * Python 3.14 support
   * Added dependency on ml-dtypes
