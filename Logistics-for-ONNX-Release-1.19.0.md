@@ -28,7 +28,7 @@ Attention, Cast, CastLike, Constant, ConstantOfShape, DequantizeLinear, Flatten,
 * Other
   * Python 3.14 support
   * Added dependency on ml-dtypes
-  * `BUILD_ONNX_PYTHON` symbol is removed. Please, use `ONNX_BUILD_PYTHON` instead.
+  * `BUILD_ONNX_PYTHON` symbol is deprecated (we be removed for 1.20). Please, use `ONNX_BUILD_PYTHON` instead.
 
 
 ## Partner Repo issues:
