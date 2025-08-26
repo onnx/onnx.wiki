@@ -26,7 +26,6 @@ Attention, Cast, CastLike, Constant, ConstantOfShape, DequantizeLinear, Flatten,
   * Enabled FLOAT8E8M0 for QuantizeLinear, DequantizeLinear, Cast, CastLike, Constant, ConstantOfShape, Identity, Reshape, Shape, Size, If, Loop, Scan, Flatten, Pad, Squeeze, Unsqueeze, Transpose.
   * Enabled BF16 for TopK and SplitToSequence.
 * Other
-  * Python 3.14 support
   * Added dependency on ml-dtypes
   * `BUILD_ONNX_PYTHON` symbol is deprecated (we be removed for 1.20). Please, use `ONNX_BUILD_PYTHON` instead.
 
