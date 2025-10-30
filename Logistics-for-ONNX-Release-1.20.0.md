@@ -22,11 +22,11 @@
 ## Key Updates:
 
 ### Breaking Changes and Deprecations
-* Update manylinux_2014 -> manylinux_2_28 (#7151)
+* Update manylinux_2014 -> manylinux_2_28 ([#7151](https://github.com/onnx/onnx/pull/7151))
 * Update attention gqa to use repeat interleave within repeat kv ([#7274](https://github.com/onnx/onnx/pull/7274))
 * Update required Python version to 3.10 and related fixes ([#7220](https://github.com/onnx/onnx/pull/7220))
-* remove python 3.9 wheel build ([](https://github.com/onnx/onnx/pull/7217))
-* Remove deprecated methods ([](https://github.com/onnx/onnx/pull/7214))
+* Remove Python 3.9 wheel build ([#7217](https://github.com/onnx/onnx/pull/7217))
+* Remove deprecated methods ([#7214](https://github.com/onnx/onnx/pull/7214))
 
 ### Spec and Operator
 * bump version to 1.20.0, opset to 25 (#7197)
