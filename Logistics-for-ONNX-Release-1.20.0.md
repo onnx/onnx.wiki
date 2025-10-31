@@ -29,7 +29,6 @@
 * Remove deprecated methods ([#7214](https://github.com/onnx/onnx/pull/7214))
 
 ### Spec and Operator
-* Bump version to 1.20.0, opset to 25 ([#7197](https://github.com/onnx/onnx/pull/7197))
 * Fix handling of empty inputs for the Softmax operator ([#7206](https://github.com/onnx/onnx/pull/7206))
 * Fix OneHotEncoder segfault due to missing input shape validation ([#7302](https://github.com/onnx/onnx/pull/7302))
 * Fix Attention backend test: correct dimension of Range input ([#7300](https://github.com/onnx/onnx/pull/7300))
