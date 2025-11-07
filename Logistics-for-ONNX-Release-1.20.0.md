@@ -16,8 +16,7 @@
 
 ## Updated Op list:
 
-> [!NOTE]
-> There is no opset version update in v1.20.0
+[Cast](https://onnx.ai/onnx/operators/onnx__Cast.html#cast-25), [CastLike](https://onnx.ai/onnx/operators/onnx__CastLike.html#castlike-25), [Constant](https://onnx.ai/onnx/operators/onnx__Constant.html#constant-25), [ConstantOfShape](https://onnx.ai/onnx/operators/onnx__ConstantOfShape.html#constantofshape-25), [DequantizeLinear](https://onnx.ai/onnx/operators/onnx__DequantizeLinear.html#dequantizelinear-25), [Flatten](https://onnx.ai/onnx/operators/onnx__Flatten.html#flatten-25), [Identity](https://onnx.ai/onnx/operators/onnx__Identity.html#identity-25), [If](https://onnx.ai/onnx/operators/onnx__If.html#if-25), [Loop](https://onnx.ai/onnx/operators/onnx__Loop.html#loop-25), [Pad](https://onnx.ai/onnx/operators/onnx__Pad.html#pad-25), [QuantizeLinear](https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html#quantizelinear-25), [Reshape](https://onnx.ai/onnx/operators/onnx__Reshape.html#reshape-25), [Scan](https://onnx.ai/onnx/operators/onnx__Scan.html#scan-25), [Shape](https://onnx.ai/onnx/operators/onnx__Shape.html#shape-25), [Size](https://onnx.ai/onnx/operators/onnx__Size.html#size-25), [Squeeze](https://onnx.ai/onnx/operators/onnx__Squeeze.html#squeeze-25), [Transpose](https://onnx.ai/onnx/operators/onnx__Transpose.html#transpose-25), [Unsqueeze](https://onnx.ai/onnx/operators/onnx__Unsqueeze.html#unsqueeze-25)
 
 ## Key Updates:
 
@@ -29,6 +28,7 @@
 * Remove deprecated methods ([#7214](https://github.com/onnx/onnx/pull/7214))
 
 ### Spec and Operator
+* Add 2 bit support to onnx ([#7446](https://github.com/onnx/onnx/pull/7446))
 * Fix handling of empty inputs for the Softmax operator ([#7206](https://github.com/onnx/onnx/pull/7206))
 * Fix OneHotEncoder segfault due to missing input shape validation ([#7302](https://github.com/onnx/onnx/pull/7302))
 * Fix Attention backend test: correct dimension of Range input ([#7300](https://github.com/onnx/onnx/pull/7300))
