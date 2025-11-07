@@ -112,3 +112,6 @@
 * Update `RELEASE-MANAGEMENT.md` ([#7216](https://github.com/onnx/onnx/pull/7216))
 
 ## Partner Repo issues:
+* onnxruntime: https://github.com/microsoft/onnxruntime/issues/26520
+* PyTorch: https://github.com/pytorch/pytorch/issues/167284
+* spox: https://github.com/Quantco/spox/issues/257
