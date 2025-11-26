@@ -9,8 +9,8 @@
 * 10/30 - Document key v1.20.0 changes for the release in this wiki
 * 11/06 - 1.20.0rc1 is at https://pypi.org/project/onnx/
 * 11/06 - Issues at partner repos
-* TBD - 1.20.0rc2 is at https://pypi.org/project/onnx/
-* TBD - Validation completion target for v1.20.0rc1. 
+* 11/25 - 1.20.0rc2 is at https://pypi.org/project/onnx/
+* TBD - Validation completion target for v1.20.0. 
 
 
 
