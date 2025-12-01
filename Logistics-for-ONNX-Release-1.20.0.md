@@ -10,7 +10,7 @@
 * 11/06 - 1.20.0rc1 is at https://pypi.org/project/onnx/
 * 11/06 - Issues at partner repos
 * 11/25 - 1.20.0rc2 is at https://pypi.org/project/onnx/
-* TBD - Validation completion target for v1.20.0. 
+* 12/1 - Validation completion target for v1.20.0. 
 
 
 
@@ -29,6 +29,7 @@
 
 ### Spec and Operator
 * Add 2 bit support to onnx ([#7446](https://github.com/onnx/onnx/pull/7446))
+* Remove enforcement to node determinism attribute ([#7473](https://github.com/onnx/onnx/pull/7473))
 * Fix handling of empty inputs for the Softmax operator ([#7206](https://github.com/onnx/onnx/pull/7206))
 * Fix OneHotEncoder segfault due to missing input shape validation ([#7302](https://github.com/onnx/onnx/pull/7302))
 * Fix Attention backend test: correct dimension of Range input ([#7300](https://github.com/onnx/onnx/pull/7300))
