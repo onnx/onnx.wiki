@@ -1,7 +1,7 @@
 
 | Release | Company | Manager |
 | -------- | ------- | ------ |
-| 1.21 | | |
+| 1.21 | IBM | Sunny Anand |
 | 1.20 | Microsoft |  |
 | 1.19 | Nvidia | yuanyao-nv |
 | 1.18 | AMD | Krishna | 
