@@ -21,6 +21,7 @@
 ### Proposals
 
 - [Quantization-Support-In-ONNX](Quantization-Support-In-ONNX)
+- [archpve file](https://github.com/onnx/onnx/wiki/%5BDraft%5D-Proposal-for-ONNX-archive-file-format)
 
 ### Announcements
 
