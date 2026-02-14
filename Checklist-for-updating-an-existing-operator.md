@@ -5,7 +5,6 @@ Maintainer @justinchuby
 - [ ] Move the old definition of `old.cc`
 - [ ] Add the operator to `onnx/defs/operator_sets.h` or `onnx/defs/operator_sets_ml.h`
 - [ ] Create node tests
-- [ ] Disable the tests in `test_backend_onnxruntime.py`
 - [ ] Create reference implementation
 - [ ] Update version converter
 - [ ] Create shape inference and checker tests
