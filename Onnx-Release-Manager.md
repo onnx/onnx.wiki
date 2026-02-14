@@ -2,7 +2,7 @@
 | Release | Company | Manager |
 | -------- | ------- | ------ |
 | 1.21 | IBM | Sunny Anand |
-| 1.20 | Microsoft |  |
+| 1.20 | Microsoft | Ti-Tai Wang |
 | 1.19 | Nvidia | yuanyao-nv |
 | 1.18 | AMD | Krishna | 
 | 1.17 | Intel | Raghavan Naresh Sarangapani |
