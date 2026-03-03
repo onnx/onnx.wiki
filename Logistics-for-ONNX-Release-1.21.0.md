@@ -26,7 +26,9 @@
 * Remove deprecated methods ([#7214](https://github.com/onnx/onnx/pull/7214))
 
 ### Spec and Operator
-* Add 2 bit support to onnx ([#7446](https://github.com/onnx/onnx/pull/7446))
+* Clarify DFT behavior when inverse=True and onesided=True (irfft) ([#7574](https://github.com/onnx/onnx/pull/7574))
+
+Add 2 bit support to onnx ([#7446](https://github.com/onnx/onnx/pull/7446))
 * Remove enforcement to node determinism attribute ([#7473](https://github.com/onnx/onnx/pull/7473))
 * Fix handling of empty inputs for the Softmax operator ([#7206](https://github.com/onnx/onnx/pull/7206))
 * Fix OneHotEncoder segfault due to missing input shape validation ([#7302](https://github.com/onnx/onnx/pull/7302))
@@ -36,6 +38,7 @@
 * Add additional test cases for MatMul operator ([#7407](https://github.com/onnx/onnx/pull/7407))
 * Fix ScatterND spec ([#7406](https://github.com/onnx/onnx/pull/7406))
 * Add node determinism attribute to operator schemas ([#7176](https://github.com/onnx/onnx/pull/7176))
+
 
 ### Reference Implementation
 * Vectorize sigmoid op implementation ([7556](https://github.com/onnx/onnx/pull/7556))
