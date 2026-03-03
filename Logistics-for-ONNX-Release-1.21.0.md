@@ -38,7 +38,10 @@
 * Add node determinism attribute to operator schemas ([#7176](https://github.com/onnx/onnx/pull/7176))
 
 ### Reference Implementation
-* Fix division for integer dtype in reference implementation ([#7203](https://github.com/onnx/onnx/pull/7203))
+* Vectorize sigmoid op implementation ([7556](https://github.com/onnx/onnx/pull/7556))
+
+
+Fix division for integer dtype in reference implementation ([#7203](https://github.com/onnx/onnx/pull/7203))
 * Fix noop_with_empty_axes in Reduce ops ([#7394](https://github.com/onnx/onnx/pull/7394))
 * Fix warnings in testing ([#7367](https://github.com/onnx/onnx/pull/7367))
 * Throw TypeError for invalid input types ([#7366](https://github.com/onnx/onnx/pull/7366))
