@@ -27,6 +27,14 @@
 
 ### Spec and Operator
 * Clarify DFT behavior when inverse=True and onesided=True (irfft) ([#7574](https://github.com/onnx/onnx/pull/7574))
+* Fix Div integer semantics to use trunc division ([#7585](https://github.com/onnx/onnx/pull/7585))
+* Fix default attribute values in shape inference ([#7602](https://github.com/onnx/onnx/pull/7602))
+* Specify 0/0 case in LpNormalization ([#7618](https://github.com/onnx/onnx/pull/7618))
+* Clarify NonMaxSuppression IoU threshold uses strict comparison ([#7619](https://github.com/onnx/onnx/pull/7619))
+* Relax model domain requirement from MUST to SHOULD ([#7668](https://github.com/onnx/onnx/pull/7668))
+* shape_inference: Validate expected size of scalar tensor in ParseData ([#7675](https://github.com/onnx/onnx/pull/7675))
+* Add version converter adapters for opset 15, 16, 17, 18 ([#7677](https://github.com/onnx/onnx/pull/7677))
+
 
 Add 2 bit support to onnx ([#7446](https://github.com/onnx/onnx/pull/7446))
 * Remove enforcement to node determinism attribute ([#7473](https://github.com/onnx/onnx/pull/7473))
@@ -44,13 +52,6 @@ Add 2 bit support to onnx ([#7446](https://github.com/onnx/onnx/pull/7446))
 * Vectorize sigmoid op implementation ([7556](https://github.com/onnx/onnx/pull/7556))
 
 
-Fix division for integer dtype in reference implementation ([#7203](https://github.com/onnx/onnx/pull/7203))
-* Fix noop_with_empty_axes in Reduce ops ([#7394](https://github.com/onnx/onnx/pull/7394))
-* Fix warnings in testing ([#7367](https://github.com/onnx/onnx/pull/7367))
-* Throw TypeError for invalid input types ([#7366](https://github.com/onnx/onnx/pull/7366))
-* Rename variables in RotaryEmbedding reference for clarity ([#7316](https://github.com/onnx/onnx/pull/7316))
-* Reference evaluator: treat empty axes as empty ([#7244](https://github.com/onnx/onnx/pull/7244))
-* Clean up reference evaluator tests ([#7238](https://github.com/onnx/onnx/pull/7238))
 
 ### Utilities and Tools
 * Fix `IsOnnxStaticRegistrationDisabled()` inline function breaking schema registration in external modules ([#7409](https://github.com/onnx/onnx/pull/7409))
@@ -62,7 +63,9 @@ Fix division for integer dtype in reference implementation ([#7203](https://gith
 
 
 ### Build, CI and Tests
-* Create `CPPLINT.cfg` ([#7198](https://github.com/onnx/onnx/pull/7198))
+* Fix create_releases.yml ([#7605](https://github.com/onnx/onnx/pull/7605))
+
+Create `CPPLINT.cfg` ([#7198](https://github.com/onnx/onnx/pull/7198))
 * Lift minimum Protobuf version for Python 3.14+ on macOS ([#7419](https://github.com/onnx/onnx/pull/7419))
 * Downgrade `reuse.yml` ([#7395](https://github.com/onnx/onnx/pull/7395))
 * Add CMake test ([#7387](https://github.com/onnx/onnx/pull/7387))
