@@ -11,6 +11,7 @@
 * 03/14 - Issues at partner repos
 * 03/20 - 1.21.0rc2 is at https://pypi.org/project/onnx/
 * 04/1 - Validation completion target for v1.21.0. 
+* 04/10 - ONNX 1.21.0 release
 
 ## Updated Op list:
 
