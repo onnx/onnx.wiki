@@ -192,6 +192,12 @@
 
 
 ## Partner Repo issues:
-* onnxruntime: https://github.com/microsoft/onnxruntime/issues/26520
-* PyTorch: https://github.com/pytorch/pytorch/issues/167284
-* spox: https://github.com/Quantco/spox/issues/257
+* https://github.com/microsoft/onnxruntime/issues/27586 — onnxruntime issue
+* https://github.com/pytorch/pytorch/issues/176815 — PyTorch issue
+* https://github.com/onnx/tensorflow-onnx/issues/2446 - Tensorflow-onnx
+* https://github.com/onnx/onnx-tensorrt/issues/1049 - onnx-tensorrt
+* https://github.com/onnx/sklearn-onnx/issues/1245 - sklearn-onnx
+* https://github.com/microsoft/onnxconverter-common/issues/332 - onnxconverter-common
+* https://github.com/onnx/onnxmltools/issues/760 - onnxmltools
+* https://github.com/Quantco/spox/issues/283 - spox
+* https://github.com/conda-forge/onnx-feedstock/issues/142 - onnx-feedstock
