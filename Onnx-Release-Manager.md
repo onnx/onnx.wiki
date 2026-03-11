@@ -1,6 +1,7 @@
 
 | Release | Company | Manager |
 | -------- | ------- | ------ |
+| 1.22 | | |
 | 1.21 | IBM | Sunny Anand |
 | 1.20 | Microsoft | Ti-Tai Wang |
 | 1.19 | Nvidia | yuanyao-nv |
@@ -15,5 +16,5 @@
 | 1.10 | Nvidia | Rajeev Rao |
 | 1.9 | Intel | Michal Karzynski |
 | 1.8 | Microsoft | jcwchen |
-| 1.7 | chinhuang007 |
-| 1.6 | kevinch |
+| 1.7 | | chinhuang007 |
+| 1.6 | | kevinch |
