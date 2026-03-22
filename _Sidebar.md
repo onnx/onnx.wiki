@@ -3,7 +3,7 @@
 - [Update an operator](Checklist-for-updating-an-existing-operator)
 
 ### Release logistics
-
+- [Release Manager](Onnx-Release-Manager)
 - [1.21](Logistics-for-ONNX-Release-1.21.0)
 - [1.20](Logistics-for-ONNX-Release-1.20.0)
 - [1.19](Logistics-for-ONNX-Release-1.19.0)
