@@ -10,15 +10,14 @@
 * 03/09 - 1.21.0rc1 is at https://pypi.org/project/onnx/
 * 03/14 - Issues at partner repos
 * 03/20 - 1.21.0rc2 is at https://pypi.org/project/onnx/
-* 04/1 - Validation completion target for v1.21.0. 
-* 04/10 - ONNX 1.21.0 release
+* 03/26 - Validation completion target for v1.21.0. 
+* 03/27 - ONNX 1.21.0 release
 
 ## Updated Op list:
 
 [BitCast](https://onnx.ai/onnx/operators/onnx__BitCast.html#bitcast-26), [CumProd](https://onnx.ai/onnx/operators/onnx__CumProd.html#cumprod-26)
 
 ## Key Updates:
-
 ### Breaking Changes and Deprecations
 * Remove defunct model hub integration  by @andife in https://github.com/onnx/onnx/pull/7678
 ### Spec and Operator
@@ -76,8 +75,9 @@
 * Fixes pr checks by @andife in https://github.com/onnx/onnx/pull/7630
 * improve condition in github workflows by @andife in https://github.com/onnx/onnx/pull/7658
 * Add ONNX_INSTALL option to disable CMake installations by @Shadows-of-Fire in https://github.com/onnx/onnx/pull/7653
-* Add update into main.yml by @titaiwangms in https://github.com/onnx/onnx/pull/7687
-* Update check_urls.yml by @andife in https://github.com/onnx/onnx/pull/7716
+* fix windows build ; upload by @andife in https://github.com/onnx/onnx/pull/7727
+* Update VERSION_NUMBER to rc4 by @andife in https://github.com/onnx/onnx/pull/7759
+* Update VERSION_NUMBER to final release version by @andife in https://github.com/onnx/onnx/pull/7772
 ### Documentation
 * Update RELEASE-MANAGEMENT.md (time for release cut 1.21) by @andife in https://github.com/onnx/onnx/pull/7466
 * Update rc version publish process by @andife in https://github.com/onnx/onnx/pull/7440
@@ -89,10 +89,12 @@
 * fix wrong cmake version in Update RELEASE-MANAGEMENT.md by @andife in https://github.com/onnx/onnx/pull/7662
 * Revise security vulnerability reporting guidelines by @andife in https://github.com/onnx/onnx/pull/7674
 * update version in main for next release and also add missing version … by @Sunny-Anand in https://github.com/onnx/onnx/pull/7680
-* bump VERSION_NUMBER in main branch by @Sunny-Anand in https://github.com/onnx/onnx/pull/7712
-* remove link for check_urls action by @Sunny-Anand in https://github.com/onnx/onnx/pull/7713
-* bump version for defs operator and schema after  main version bump by @Sunny-Anand in https://github.com/onnx/onnx/pull/7715
-* Add Security Assurance Case document by @andife in https://github.com/onnx/onnx/pull/7679
+* [Cherry-Pick] Merge commits from main for security fixes by @Sunny-Anand in https://github.com/onnx/onnx/pull/7688
+* update release branch version to 1.21.0rc1 by @Sunny-Anand in https://github.com/onnx/onnx/pull/7714
+* Cherry pick commits into the release branch by @Sunny-Anand in https://github.com/onnx/onnx/pull/7718
+* update release to rc2 by @Sunny-Anand in https://github.com/onnx/onnx/pull/7732
+* Cherry pick commit by @Sunny-Anand in https://github.com/onnx/onnx/pull/7740
+* update version to rc3 by @Sunny-Anand in https://github.com/onnx/onnx/pull/7743
 ### Other Changes
 * Bump main to v1.21.0 by @titaiwangms in https://github.com/onnx/onnx/pull/7437
 * Bump ruff from 0.13.3 to 0.14.3 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7447
@@ -178,18 +180,19 @@
 * Update CODEOWNERS by @andife in https://github.com/onnx/onnx/pull/7669
 * Update release logistics instructions in OnnxReleases.md by @andife in https://github.com/onnx/onnx/pull/7676
 * IR: Fix use after free in eraseInitializerAndInput by @take-cheeze in https://github.com/onnx/onnx/pull/7614
-* Improve external data file handling by @titaiwangms in https://github.com/onnx/onnx/pull/7686
-* Bump zizmorcore/zizmor-action from 0.4.1 to 0.5.0 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7709
-* Bump actions/stale from 10.1.1 to 10.2.0 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7710
-* Bump parkerbxyz/suggest-changes from 3.0.3 to 3.0.4 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7708
-* Bump actions/dependency-review-action from 98884d411b0f1c583e5ee579e7e897d4623019c2 to 57a3d46a7be2c2e259fa3284ffc501296337f2ac by @dependabot[bot] in https://github.com/onnx/onnx/pull/7706
-* Bump github/codeql-action from 4.31.9 to 4.32.4 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7705
-* Bump prefix-dev/setup-pixi from 0.9.3 to 0.9.4 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7707
-* Bump types-protobuf from 6.32.1.20251210 to 6.32.1.20260221 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7704
-* Extend parser/printer to support quoted strings as symbolic dims by @Copilot in https://github.com/onnx/onnx/pull/7699
-* Bump ruff from 0.14.14 to 0.15.2 by @dependabot[bot] in https://github.com/onnx/onnx/pull/7703
-* Improve external data file handling - onnx.load by @titaiwangms in https://github.com/onnx/onnx/pull/7717
+* [rel-1.21.0] Cherry-pick bug and security fixes for RC4 (#7737, #7751) by @Sunny-Anand in https://github.com/onnx/onnx/pull/7758
 
+## New Contributors
+* @vraspar made their first contribution in https://github.com/onnx/onnx/pull/7446
+* @aoguntayo made their first contribution in https://github.com/onnx/onnx/pull/7485
+* @Raghul-M made their first contribution in https://github.com/onnx/onnx/pull/7509
+* @hmaarrfk made their first contribution in https://github.com/onnx/onnx/pull/7532
+* @rothej made their first contribution in https://github.com/onnx/onnx/pull/7493
+* @MagellaX made their first contribution in https://github.com/onnx/onnx/pull/7531
+* @simonbyrne made their first contribution in https://github.com/onnx/onnx/pull/7574
+* @sumit2303 made their first contribution in https://github.com/onnx/onnx/pull/7654
+* @alexkvitkevich made their first contribution in https://github.com/onnx/onnx/pull/7677
+* @VedantMadane made their first contribution in https://github.com/onnx/onnx/pull/7684
 
 ## Partner Repo issues:
 * https://github.com/microsoft/onnxruntime/issues/27586 — onnxruntime issue
