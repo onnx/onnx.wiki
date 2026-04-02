@@ -1,7 +1,8 @@
 
 | Release | Company | Manager |
 | -------- | ------- | ------ |
-| 1.22 | | |
+| 1.23 | Intel | Sahar Fatima | 
+| 1.22 | QuantCo| Christian  Bourjau|
 | 1.21 | IBM | Sunny Anand |
 | 1.20 | Microsoft | Ti-Tai Wang |
 | 1.19 | Nvidia | yuanyao-nv |
