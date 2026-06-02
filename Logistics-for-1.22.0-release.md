@@ -8,6 +8,7 @@
 * 06/02 - Create v1.22.0 release wiki
 * 06/02 - Create Draft release notes with change log
 * 06/02 - 1.22.0rc1 is at https://pypi.org/project/onnx/
+* 06/02 - Notified partner projects
 
 
 ## Partner Repo issues:
