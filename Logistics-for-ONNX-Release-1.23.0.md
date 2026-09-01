@@ -10,9 +10,16 @@
 
 ## Updated Op list:
 
-[Celu](https://onnx.ai/onnx/operators/onnx__Celu.html#celu-28), [SwiGLU](https://onnx.ai/onnx/operators/onnx__SwiGLU.html#swiglu-28)
+```
+BitShift, Cast, Celu, Compress, DepthToSpace, DequantizeLinear, Einsum, Mod,
+OneHot, Optional, OptionalGetElement, OptionalHasElement, QuantizeLinear,
+ReduceLogSum, ReduceLogSumExp, ReverseSequence, SpaceToDepth, SwiGLU, Unique
+```
 
 ## Key Updates:
+### IR Version 14
+IR is bumped from **13->14**
+
 ### Spec and Operators
 
 * Fix heap buffer over-read in Conv/Pool shape inference for weight rank mismatch by @Copilot in https://github.com/onnx/onnx/pull/8037
@@ -70,6 +77,18 @@
 * fix: guard ExtendSupportedTypes against missing output in version converter by @andife in https://github.com/onnx/onnx/pull/8274
 * Fix inconsistent indentation in OperatorStatus enum by @andife in https://github.com/onnx/onnx/pull/8357
 * fix(shape_inference): validate TreeEnsemble leaf weight rank by @arcz in https://github.com/onnx/onnx/pull/8336
+* Fix encodeTensor missing FLOAT8E8M0 case in IR pb converter by @andife in https://github.com/onnx/onnx/pull/8369
+* Attention (opset 23/24): fix bf16 type mismatch in causal-mask and padding-mask paths by @Copilot in https://github.com/onnx/onnx/pull/7840
+* feat: add FLOAT6E2M3 and FLOAT6E3M2 quantization data types by @andife in https://github.com/onnx/onnx/pull/8349
+* feat(defs): support bfloat16 in Compress and related ops by @Copilot in https://github.com/onnx/onnx/pull/8078
+* Add `mode` attribute (DCR/CRD) to SpaceToDepth in opset 28, add function bodies to SpaceToDepth and DepthToSpace by @Copilot in https://github.com/onnx/onnx/pull/7848
+* Allow float input to Mod when fmod=0 by @Copilot in https://github.com/onnx/onnx/pull/7521
+* Add Einsum-28 with bfloat16 support by @mcollinswisc in https://github.com/onnx/onnx/pull/8313
+* Add BitShift-28 with signed integer type support by @mcollinswisc in https://github.com/onnx/onnx/pull/8270
+* refactor(defs): centralize shared schema docs by @justinchuby in https://github.com/onnx/onnx/pull/8387
+* fix(checker): reject non-canonical FLOAT6 encodings by @justinchuby in https://github.com/onnx/onnx/pull/8386
+* feat(defs): support all IR14 types in Optional ops by @youzow3 in https://github.com/onnx/onnx/pull/8176
+* fix(defs): restrict ReduceLogSum operators to float types in opset 28 by @malakazlan in https://github.com/onnx/onnx/pull/8384
 
 ### Utilities and Test
 
@@ -104,6 +123,12 @@
 * Add Value/Node::hasUsesInCurrentGraph(): O(1) alternative to uses()/hasUses() by @take-cheeze in https://github.com/onnx/onnx/pull/8346
 * Fix Mingw/Windows build failure from OPTIONAL macro clash in path.h by @pujitha24 in https://github.com/onnx/onnx/pull/8361
 * fix(version_converter): validate Captured node outputs by @arcz in https://github.com/onnx/onnx/pull/8329
+* Update shape inference test to use check type option by @gramalingam in https://github.com/onnx/onnx/pull/8323
+* fix(version_converter): validate Reshape output in Softmax downgrade by @arcz in https://github.com/onnx/onnx/pull/8326
+* fix(shape_inference): prevent use-after-scope during node inference by @arcz in https://github.com/onnx/onnx/pull/8330
+* fix(inliner): handle Constant nodes without outputs by @arcz in https://github.com/onnx/onnx/pull/8325
+* fix(shape_inference): reject Split nodes with no outputs by @arcz in https://github.com/onnx/onnx/pull/8328
+* fix(shape_inference): prevent Einsum ellipsis-rank segfault by @Mohit-Ak in https://github.com/onnx/onnx/pull/8273
 
 ### Reference Implementation
 
@@ -126,6 +151,9 @@
 * Add local_window_size attribute to Attention opset 25 by @FuZoe in https://github.com/onnx/onnx/pull/8108
 * fix(reference): reject out-of-range Concat axes by @arcz in https://github.com/onnx/onnx/pull/8327
 * Fix TensorScatter circular mode wrapping non-sequence coordinates by @justinchuby in https://github.com/onnx/onnx/pull/8353
+* Runtime checks of shape annotations in reference evaluator by @gramalingam in https://github.com/onnx/onnx/pull/8307
+* fix(reference): use accurate exponential functions by @Copilot in https://github.com/onnx/onnx/pull/8355
+* perf(reference): vectorize Conv implementation by @Copilot in https://github.com/onnx/onnx/pull/8366
 
 ### Build CI and Tests
 
@@ -198,6 +226,11 @@
 * Update roadmap with new dates and task adjustments by @andife in https://github.com/onnx/onnx/pull/8295
 * docs(community): add GitHub Organization Seat Policy by @andife in https://github.com/onnx/onnx/pull/8223
 * docs: add llms.txt for AI-agent discoverability by @andife in https://github.com/onnx/onnx/pull/8348
+* Precut Version Update for Release 1.23.0 by @sfatimar in https://github.com/onnx/onnx/pull/8368
+* ci: add a clang-cl Windows job to catch MSVC-only permissive extensions by @andife in https://github.com/onnx/onnx/pull/8280
+* Pin ml_dtypes==0.5.4 in numpy<2.0 CI test jobs by @andife in https://github.com/onnx/onnx/pull/8378
+* Improve STFT operator documentation by @Copilot in https://github.com/onnx/onnx/pull/7905
+* RFC Proposal for Grouped MatMul operator by @gramalingam in https://github.com/onnx/onnx/pull/8193
 
 ### New Contributors
 
