@@ -255,3 +255,14 @@ IR is bumped from **13->14**
 * @BW-SK made their first contribution in https://github.com/onnx/onnx/pull/8335
 * @pujitha24 made their first contribution in https://github.com/onnx/onnx/pull/8361
 
+## Partner Repo issues:
+* https://github.com/microsoft/onnxruntime/issues/32390 — onnxruntime issue
+* https://github.com/pytorch/pytorch/issues/195729 — PyTorch issue
+* https://github.com/onnx/tensorflow-onnx/issues/2499 - Tensorflow-onnx
+* https://github.com/onnx/onnx-tensorrt/issues/1062 - onnx-tensorrt
+* https://github.com/onnx/sklearn-onnx/issues/1265 - sklearn-onnx
+* https://github.com/microsoft/onnxconverter-common/issues/336 - onnxconverter-common
+* https://github.com/onnx/onnxmltools/issues/799 - onnxmltools
+* https://github.com/Quantco/spox/issues/325 - spox
+* https://github.com/conda-forge/onnx-feedstock/issues/156 - onnx-feedstock
+* https://github.com/openvinotoolkit/openvino/issues/37860 - OpenVINO Toolkit
