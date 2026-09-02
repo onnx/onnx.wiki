@@ -5,7 +5,7 @@
 ### Release logistics
 - [Release Manager](Onnx-Release-Manager)
 - [1.23](Logistics-for-ONNX-Release-1.23.0)
-- [1.22](Logistics-for-1.22.0-release)
+- [1.22](Logistics-for-ONNX-1.22.0-release)
 - [1.21](Logistics-for-ONNX-Release-1.21.0)
 - [1.20](Logistics-for-ONNX-Release-1.20.0)
 - [1.19](Logistics-for-ONNX-Release-1.19.0)
