@@ -10,6 +10,7 @@
 * 09/2 - RC1 Package pushed to PyPi.org
 * 09/2 - Partner Repo Issues Created
 * 09/18 - Release 1.23. Confirmed
+* 09/29 - Release 1.23.1 Bug Fix Release
 
 ## Updated Op list:
 
